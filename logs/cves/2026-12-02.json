@@ -1,0 +1,682 @@
+[Wed Dec  2 01:46:21 UTC 2026] Latest CVEs:
+[
+  {
+    "id": "PYSEC-2025-19",
+    "modified": "2027-07-09T15:54:00+00:00",
+    "published": "2025-03-03T19:15:34+00:00",
+    "aliases": [
+      "CVE-2025-1889",
+      "GHSA-769v-p64c-89pr"
+    ],
+    "details": "picklescan before 0.0.22 only considers standard pickle file extensions in the scope for its vulnerability scan. An attacker could craft a malicious model that uses Pickle and include a malicious pickle file with a non-standard file extension. Because the malicious pickle file inclusion is not considered as part of the scope of picklescan, the file would pass security checks and appear to be safe, when it could instead prove to be problematic.",
+    "affected": [
+      {
+        "package": {
+          "ecosystem": "PyPI",
+          "name": "picklescan",
+          "purl": "pkg:pypi/picklescan"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "0.0.22"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "0.0.1",
+          "0.0.10",
+          "0.0.11",
+          "0.0.12",
+          "0.0.13",
+          "0.0.14",
+          "0.0.15",
+          "0.0.16",
+          "0.0.17",
+          "0.0.18",
+          "0.0.19",
+          "0.0.2",
+          "0.0.20",
+          "0.0.21",
+          "0.0.3",
+          "0.0.4",
+          "0.0.5",
+          "0.0.6",
+          "0.0.7",
+          "0.0.8",
+          "0.0.9"
+        ]
+      }
+    ],
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      }
+    ],
+    "references": [
+      {
+        "type": "EVIDENCE",
+        "url": "https://sites.google.com/sonatype.com/vulnerabilities/cve-2025-1889"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://github.com/advisories/GHSA-769v-p64c-89pr"
+      }
+    ],
+    "containers": {
+      "cna": {
+        "x_gcve": [
+          {
+            "vulnId": "pysec-2025-19",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "PYSEC-2024-115",
+    "details": "A vulnerability in the GraphCypherQAChain class of langchain-ai/langchain-community version 0.2.5 allows for SQL injection through prompt injection. This vulnerability can lead to unauthorized data manipulation, data exfiltration, denial of service (DoS) by deleting all data, breaches in multi-tenant security environments, and data integrity issues. Attackers can create, update, or delete nodes and relationships without proper authorization, extract sensitive data, disrupt services, access data across different tenants, and compromise the integrity of the database.",
+    "aliases": [
+      "CVE-2024-8309",
+      "GHSA-45pg-36p6-83v9"
+    ],
+    "modified": "2027-07-09T15:45:00Z",
+    "published": "2024-11-05T16:04:14Z",
+    "references": [
+      {
+        "type": "EVIDENCE",
+        "url": "https://huntr.com/bounties/8f4ad910-7fdc-4089-8f0a-b5df5f32e7c5"
+      },
+      {
+        "type": "WEB",
+        "url": "https://huntr.com/bounties/8f4ad910-7fdc-4089-8f0a-b5df5f32e7c5"
+      },
+      {
+        "type": "FIX",
+        "url": "https://github.com/langchain-ai/langchain/commit/c2a3021bb0c5f54649d380b42a0684ca5778c255"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://github.com/advisories/GHSA-45pg-36p6-83v9"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "langchain-community",
+          "ecosystem": "PyPI",
+          "purl": "pkg:pypi/langchain-community"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0.2.0"
+              },
+              {
+                "fixed": "0.3.0"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "0.2.0",
+          "0.2.1",
+          "0.2.2",
+          "0.2.3",
+          "0.2.4",
+          "0.2.5",
+          "0.2.6",
+          "0.2.7",
+          "0.2.9",
+          "0.2.10",
+          "0.2.11",
+          "0.2.12",
+          "0.2.13",
+          "0.2.15",
+          "0.2.16",
+          "0.2.17",
+          "0.2.18",
+          "0.2.14",
+          "0.3.0.dev1",
+          "0.3.0.dev2",
+          "0.2.19"
+        ]
+      }
+    ],
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      }
+    ],
+    "containers": {
+      "cna": {
+        "x_gcve": [
+          {
+            "vulnId": "pysec-2024-115",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "dataType": "CVE_RECORD",
+    "dataVersion": "5.2",
+    "cveMetadata": {
+      "cveId": "CVE-2026-141590",
+      "assignerOrgId": "83251b91-4cc7-4094-a5c7-464a1b83ea10",
+      "state": "PUBLISHED",
+      "assignerShortName": "VulnCheck",
+      "dateReserved": "2026-12-02T00:12:00.641Z",
+      "datePublished": "2026-12-02T01:08:31.341Z",
+      "dateUpdated": "2026-12-02T01:08:31.341Z"
+    },
+    "containers": {
+      "cna": {
+        "providerMetadata": {
+          "orgId": "83251b91-4cc7-4094-a5c7-464a1b83ea10",
+          "shortName": "VulnCheck",
+          "dateUpdated": "2026-12-02T01:08:31.341Z"
+        },
+        "datePublic": "2026-11-09T00:00:00.000Z",
+        "title": "LimeSurvey 6.16.0 before 7.10.0 Authorization Bypass via Participant Table Restore oldtable",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "LimeSurvey 6.16.0 before 7.10.0 contains an authorization bypass vulnerability in the participant table restore function of Tokens.php that allows authenticated users to copy other surveys' participant tables. Attackers can post restoretable=Y with oldtable set to tokens_<victim survey id> to steal names, emails, attributes and valid access tokens for submitting responses."
+          }
+        ],
+        "problemTypes": [
+          {
+            "descriptions": [
+              {
+                "lang": "en",
+                "description": "Authorization Bypass Through User-Controlled Key",
+                "cweId": "CWE-639",
+                "type": "CWE"
+              }
+            ]
+          }
+        ],
+        "affected": [
+          {
+            "vendor": "LimeSurvey",
+            "product": "LimeSurvey",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "6.16.0",
+                "lessThan": "7.10.0",
+                "status": "affected",
+                "versionType": "semver"
+              }
+            ],
+            "packageURL": "pkg:composer/limesurvey/limesurvey",
+            "repo": "https://github.com/LimeSurvey/LimeSurvey"
+          }
+        ],
+        "cpeApplicability": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:limesurvey:limesurvey:*:*:*:*:*:*:*:*",
+                    "versionStartIncluding": "6.16.0",
+                    "versionEndExcluding": "7.10.0"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "metrics": [
+          {
+            "format": "CVSS",
+            "cvssV4_0": {
+              "version": "4.0",
+              "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+              "attackVector": "NETWORK",
+              "attackComplexity": "LOW",
+              "attackRequirements": "NONE",
+              "privilegesRequired": "LOW",
+              "userInteraction": "NONE",
+              "vulnConfidentialityImpact": "HIGH",
+              "vulnIntegrityImpact": "HIGH",
+              "vulnAvailabilityImpact": "NONE",
+              "subConfidentialityImpact": "NONE",
+              "subIntegrityImpact": "NONE",
+              "subAvailabilityImpact": "NONE",
+              "baseScore": 8.6,
+              "baseSeverity": "HIGH"
+            }
+          },
+          {
+            "format": "CVSS",
+            "cvssV3_1": {
+              "version": "3.1",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+              "attackVector": "NETWORK",
+              "attackComplexity": "LOW",
+              "privilegesRequired": "LOW",
+              "userInteraction": "NONE",
+              "scope": "UNCHANGED",
+              "confidentialityImpact": "HIGH",
+              "integrityImpact": "HIGH",
+              "availabilityImpact": "NONE",
+              "baseScore": 8.1,
+              "baseSeverity": "HIGH"
+            }
+          }
+        ],
+        "references": [
+          {
+            "url": "https://github.com/LimeSurvey/LimeSurvey/pull/5531",
+            "tags": [
+              "issue-tracking",
+              "patch"
+            ]
+          },
+          {
+            "url": "https://github.com/LimeSurvey/LimeSurvey/commit/4bf220e41b62754b595fdf15147f7115e3013c15",
+            "tags": [
+              "patch"
+            ]
+          },
+          {
+            "url": "https://github.com/LimeSurvey/LimeSurvey/blob/7.9.1%2B261102/application/controllers/admin/Tokens.php#L3085-L3089",
+            "tags": [
+              "technical-description"
+            ]
+          },
+          {
+            "url": "https://www.vulncheck.com/advisories/limesurvey-6.16.0-before-7.10.0-authorization-bypass-via-participant-table-restore-oldtable",
+            "name": "VulnCheck Advisory: LimeSurvey 6.16.0 before 7.10.0 Authorization Bypass via Participant Table Restore oldtable",
+            "tags": [
+              "third-party-advisory"
+            ]
+          }
+        ],
+        "credits": [
+          {
+            "lang": "en",
+            "value": "korosuke587",
+            "type": "finder"
+          },
+          {
+            "lang": "en",
+            "value": "Carsten Schmitz",
+            "type": "remediation developer"
+          }
+        ],
+        "x_generator": {
+          "engine": "vulncheck-endgame"
+        },
+        "x_gcve": [
+          {
+            "vulnId": "cve-2026-141590",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "dataType": "CVE_RECORD",
+    "dataVersion": "5.2",
+    "cveMetadata": {
+      "cveId": "CVE-2026-141591",
+      "assignerOrgId": "83251b91-4cc7-4094-a5c7-464a1b83ea10",
+      "state": "PUBLISHED",
+      "assignerShortName": "VulnCheck",
+      "dateReserved": "2026-12-02T00:12:06.001Z",
+      "datePublished": "2026-12-02T01:08:29.353Z",
+      "dateUpdated": "2026-12-02T01:08:29.353Z"
+    },
+    "containers": {
+      "cna": {
+        "providerMetadata": {
+          "orgId": "83251b91-4cc7-4094-a5c7-464a1b83ea10",
+          "shortName": "VulnCheck",
+          "dateUpdated": "2026-12-02T01:08:29.353Z"
+        },
+        "datePublic": "2026-11-30T00:00:00.000Z",
+        "title": "mcp-fetch-server 1.1.0 before 1.2.0 SSRF Protection Bypass via IPv4-Mapped IPv6",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "mcp-fetch-server 1.1.0 before 1.2.0 contains a server-side request forgery vulnerability in validateUrl and validateResolvedIp that fails to block IPv4-mapped IPv6 addresses. Attackers controlling URLs passed to fetch tools can use hex-form IPv6 literals, trailing-dot localhost, or *.localhost names to reach loopback services, internal hosts, and cloud metadata endpoints."
+          }
+        ],
+        "problemTypes": [
+          {
+            "descriptions": [
+              {
+                "lang": "en",
+                "description": "Server-Side Request Forgery (SSRF)",
+                "cweId": "CWE-918",
+                "type": "CWE"
+              }
+            ]
+          }
+        ],
+        "affected": [
+          {
+            "vendor": "zcaceres",
+            "product": "mcp-fetch-server",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "1.1.0",
+                "lessThan": "1.2.0",
+                "status": "affected",
+                "versionType": "semver"
+              }
+            ],
+            "packageURL": "pkg:npm/mcp-fetch-server",
+            "repo": "https://github.com/zcaceres/fetch-mcp"
+          }
+        ],
+        "metrics": [
+          {
+            "format": "CVSS",
+            "cvssV4_0": {
+              "version": "4.0",
+              "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N",
+              "attackVector": "NETWORK",
+              "attackComplexity": "LOW",
+              "attackRequirements": "NONE",
+              "privilegesRequired": "NONE",
+              "userInteraction": "NONE",
+              "vulnConfidentialityImpact": "HIGH",
+              "vulnIntegrityImpact": "NONE",
+              "vulnAvailabilityImpact": "NONE",
+              "subConfidentialityImpact": "HIGH",
+              "subIntegrityImpact": "NONE",
+              "subAvailabilityImpact": "NONE",
+              "baseScore": 9.2,
+              "baseSeverity": "CRITICAL"
+            }
+          },
+          {
+            "format": "CVSS",
+            "cvssV3_1": {
+              "version": "3.1",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+              "attackVector": "NETWORK",
+              "attackComplexity": "LOW",
+              "privilegesRequired": "NONE",
+              "userInteraction": "NONE",
+              "scope": "CHANGED",
+              "confidentialityImpact": "HIGH",
+              "integrityImpact": "NONE",
+              "availabilityImpact": "NONE",
+              "baseScore": 8.6,
+              "baseSeverity": "HIGH"
+            }
+          }
+        ],
+        "references": [
+          {
+            "url": "https://github.com/zcaceres/fetch-mcp/security/advisories/GHSA-rmj9-628v-jcc7",
+            "tags": [
+              "vendor-advisory"
+            ],
+            "name": "GitHub Security Advisory (GHSA-rmj9-628v-jcc7)"
+          },
+          {
+            "url": "https://github.com/zcaceres/fetch-mcp/commit/47a5ddc5c15a54b2c0993036fe4639b3e948c3d4",
+            "tags": [
+              "patch"
+            ]
+          },
+          {
+            "url": "https://github.com/zcaceres/fetch-mcp/releases/tag/v1.2.0",
+            "tags": [
+              "release-notes"
+            ],
+            "name": "mcp-fetch-server v1.2.0 Release Notes"
+          },
+          {
+            "url": "https://github.com/zcaceres/fetch-mcp/blob/687d46a2ffb98dd193c5dabb41d897b35a6d6632/src/Fetcher.ts#L19-L50",
+            "tags": [
+              "technical-description"
+            ]
+          },
+          {
+            "url": "https://www.vulncheck.com/advisories/mcp-fetch-server-1.1.0-before-1.2.0-ssrf-protection-bypass-via-ipv4-mapped-ipv6",
+            "name": "VulnCheck Advisory: mcp-fetch-server 1.1.0 before 1.2.0 SSRF Protection Bypass via IPv4-Mapped IPv6",
+            "tags": [
+              "third-party-advisory"
+            ]
+          }
+        ],
+        "credits": [
+          {
+            "lang": "en",
+            "value": "Shmulik Cohen (shmulc8)",
+            "type": "finder"
+          },
+          {
+            "lang": "en",
+            "value": "zhijiewong",
+            "type": "finder"
+          },
+          {
+            "lang": "en",
+            "value": "jaideeppyne",
+            "type": "finder"
+          },
+          {
+            "lang": "en",
+            "value": "annatchijova",
+            "type": "finder"
+          },
+          {
+            "lang": "en",
+            "value": "Woojisoo0425",
+            "type": "finder"
+          },
+          {
+            "lang": "en",
+            "value": "Erfouni",
+            "type": "finder"
+          },
+          {
+            "lang": "en",
+            "value": "Ech333",
+            "type": "finder"
+          },
+          {
+            "lang": "en",
+            "value": "zcaceres",
+            "type": "remediation developer"
+          }
+        ],
+        "x_generator": {
+          "engine": "vulncheck-endgame"
+        },
+        "x_gcve": [
+          {
+            "vulnId": "cve-2026-141591",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "dataType": "CVE_RECORD",
+    "dataVersion": "5.2",
+    "cveMetadata": {
+      "cveId": "CVE-2026-141592",
+      "assignerOrgId": "83251b91-4cc7-4094-a5c7-464a1b83ea10",
+      "state": "PUBLISHED",
+      "assignerShortName": "VulnCheck",
+      "dateReserved": "2026-12-02T00:12:06.791Z",
+      "datePublished": "2026-12-02T01:08:27.335Z",
+      "dateUpdated": "2026-12-02T01:08:27.335Z"
+    },
+    "containers": {
+      "cna": {
+        "providerMetadata": {
+          "orgId": "83251b91-4cc7-4094-a5c7-464a1b83ea10",
+          "shortName": "VulnCheck",
+          "dateUpdated": "2026-12-02T01:08:27.335Z"
+        },
+        "datePublic": "2026-11-25T00:00:00.000Z",
+        "title": "Kangas before 2.4.12 Code Execution via DataGrid About Text Sandbox Escape",
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Kangas before 2.4.12 contains an eval injection vulnerability that allows attackers to execute Python code by embedding malicious .show() arguments in DataGrid About text. Attackers can distribute crafted .datagrid files whose About text or filter expressions escape the replaced __builtins__ sandbox via attribute traversal in parse_args_kwargs(), running code as the Kangas server process."
+          }
+        ],
+        "problemTypes": [
+          {
+            "descriptions": [
+              {
+                "lang": "en",
+                "description": "Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')",
+                "cweId": "CWE-95",
+                "type": "CWE"
+              }
+            ]
+          }
+        ],
+        "affected": [
+          {
+            "vendor": "comet-ml",
+            "product": "Kangas",
+            "defaultStatus": "unaffected",
+            "versions": [
+              {
+                "version": "0",
+                "lessThan": "2.4.12",
+                "status": "affected",
+                "versionType": "semver"
+              }
+            ],
+            "packageURL": "pkg:pypi/kangas",
+            "repo": "https://github.com/comet-ml/kangas"
+          }
+        ],
+        "metrics": [
+          {
+            "format": "CVSS",
+            "cvssV4_0": {
+              "version": "4.0",
+              "vectorString": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+              "attackVector": "LOCAL",
+              "attackComplexity": "LOW",
+              "attackRequirements": "NONE",
+              "privilegesRequired": "NONE",
+              "userInteraction": "PASSIVE",
+              "vulnConfidentialityImpact": "HIGH",
+              "vulnIntegrityImpact": "HIGH",
+              "vulnAvailabilityImpact": "HIGH",
+              "subConfidentialityImpact": "NONE",
+              "subIntegrityImpact": "NONE",
+              "subAvailabilityImpact": "NONE",
+              "baseScore": 8.5,
+              "baseSeverity": "HIGH"
+            }
+          },
+          {
+            "format": "CVSS",
+            "cvssV3_1": {
+              "version": "3.1",
+              "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+              "attackVector": "LOCAL",
+              "attackComplexity": "LOW",
+              "privilegesRequired": "NONE",
+              "userInteraction": "REQUIRED",
+              "scope": "UNCHANGED",
+              "confidentialityImpact": "HIGH",
+              "integrityImpact": "HIGH",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.8,
+              "baseSeverity": "HIGH"
+            }
+          }
+        ],
+        "references": [
+          {
+            "url": "https://github.com/comet-ml/kangas/issues/132",
+            "tags": [
+              "issue-tracking"
+            ]
+          },
+          {
+            "url": "https://github.com/comet-ml/kangas/security/advisories/GHSA-x495-684r-696h",
+            "tags": [
+              "vendor-advisory"
+            ],
+            "name": "GitHub Security Advisory (GHSA-x495-684r-696h)"
+          },
+          {
+            "url": "https://github.com/comet-ml/kangas/commit/42df8ed795bbf9490df902153668c1b157416404",
+            "tags": [
+              "patch"
+            ]
+          },
+          {
+            "url": "https://github.com/comet-ml/kangas/releases/tag/2.4.12",
+            "tags": [
+              "release-notes"
+            ],
+            "name": "Kangas 2.4.12 Release Notes"
+          },
+          {
+            "url": "https://github.com/comet-ml/kangas/blob/0dde16161058281b569c013c3f5f7355161ee17b/backend/kangas/server/utils.py#L141-L146",
+            "tags": [
+              "technical-description"
+            ]
+          },
+          {
+            "url": "https://www.vulncheck.com/advisories/kangas-before-2.4.12-code-execution-via-datagrid-about-text-sandbox-escape",
+            "name": "VulnCheck Advisory: Kangas before 2.4.12 Code Execution via DataGrid About Text Sandbox Escape",
+            "tags": [
+              "third-party-advisory"
+            ]
+          }
+        ],
+        "credits": [
+          {
+            "lang": "en",
+            "value": "Dilanka Kaushal Hewage (r3vpwnx)",
+            "type": "finder"
+          },
+          {
+            "lang": "en",
+            "value": "dsblank",
+            "type": "remediation developer"
+          }
+        ],
+        "x_generator": {
+          "engine": "vulncheck-endgame"
+        },
+        "x_gcve": [
+          {
+            "vulnId": "cve-2026-141592",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  }
+]
