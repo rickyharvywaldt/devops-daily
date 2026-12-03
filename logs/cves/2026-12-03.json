@@ -1,0 +1,4364 @@
+[Thu Dec  3 06:42:25 UTC 2026] Latest CVEs:
+[
+  {
+    "id": "PYSEC-2025-19",
+    "modified": "2027-07-09T15:54:00+00:00",
+    "published": "2025-03-03T19:15:34+00:00",
+    "aliases": [
+      "CVE-2025-1889",
+      "GHSA-769v-p64c-89pr"
+    ],
+    "details": "picklescan before 0.0.22 only considers standard pickle file extensions in the scope for its vulnerability scan. An attacker could craft a malicious model that uses Pickle and include a malicious pickle file with a non-standard file extension. Because the malicious pickle file inclusion is not considered as part of the scope of picklescan, the file would pass security checks and appear to be safe, when it could instead prove to be problematic.",
+    "affected": [
+      {
+        "package": {
+          "ecosystem": "PyPI",
+          "name": "picklescan",
+          "purl": "pkg:pypi/picklescan"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "0.0.22"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "0.0.1",
+          "0.0.10",
+          "0.0.11",
+          "0.0.12",
+          "0.0.13",
+          "0.0.14",
+          "0.0.15",
+          "0.0.16",
+          "0.0.17",
+          "0.0.18",
+          "0.0.19",
+          "0.0.2",
+          "0.0.20",
+          "0.0.21",
+          "0.0.3",
+          "0.0.4",
+          "0.0.5",
+          "0.0.6",
+          "0.0.7",
+          "0.0.8",
+          "0.0.9"
+        ]
+      }
+    ],
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      }
+    ],
+    "references": [
+      {
+        "type": "EVIDENCE",
+        "url": "https://sites.google.com/sonatype.com/vulnerabilities/cve-2025-1889"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://github.com/advisories/GHSA-769v-p64c-89pr"
+      }
+    ],
+    "containers": {
+      "cna": {
+        "x_gcve": [
+          {
+            "vulnId": "pysec-2025-19",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "PYSEC-2024-115",
+    "details": "A vulnerability in the GraphCypherQAChain class of langchain-ai/langchain-community version 0.2.5 allows for SQL injection through prompt injection. This vulnerability can lead to unauthorized data manipulation, data exfiltration, denial of service (DoS) by deleting all data, breaches in multi-tenant security environments, and data integrity issues. Attackers can create, update, or delete nodes and relationships without proper authorization, extract sensitive data, disrupt services, access data across different tenants, and compromise the integrity of the database.",
+    "aliases": [
+      "CVE-2024-8309",
+      "GHSA-45pg-36p6-83v9"
+    ],
+    "modified": "2027-07-09T15:45:00Z",
+    "published": "2024-11-05T16:04:14Z",
+    "references": [
+      {
+        "type": "EVIDENCE",
+        "url": "https://huntr.com/bounties/8f4ad910-7fdc-4089-8f0a-b5df5f32e7c5"
+      },
+      {
+        "type": "WEB",
+        "url": "https://huntr.com/bounties/8f4ad910-7fdc-4089-8f0a-b5df5f32e7c5"
+      },
+      {
+        "type": "FIX",
+        "url": "https://github.com/langchain-ai/langchain/commit/c2a3021bb0c5f54649d380b42a0684ca5778c255"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://github.com/advisories/GHSA-45pg-36p6-83v9"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "langchain-community",
+          "ecosystem": "PyPI",
+          "purl": "pkg:pypi/langchain-community"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0.2.0"
+              },
+              {
+                "fixed": "0.3.0"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "0.2.0",
+          "0.2.1",
+          "0.2.2",
+          "0.2.3",
+          "0.2.4",
+          "0.2.5",
+          "0.2.6",
+          "0.2.7",
+          "0.2.9",
+          "0.2.10",
+          "0.2.11",
+          "0.2.12",
+          "0.2.13",
+          "0.2.15",
+          "0.2.16",
+          "0.2.17",
+          "0.2.18",
+          "0.2.14",
+          "0.3.0.dev1",
+          "0.3.0.dev2",
+          "0.2.19"
+        ]
+      }
+    ],
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      }
+    ],
+    "containers": {
+      "cna": {
+        "x_gcve": [
+          {
+            "vulnId": "pysec-2024-115",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "document": {
+      "aggregate_severity": {
+        "namespace": "https://access.redhat.com/security/updates/classification/",
+        "text": "Important"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+        "text": "Copyright © Red Hat, Inc. All rights reserved.",
+        "tlp": {
+          "label": "WHITE",
+          "url": "https://www.first.org/tlp/"
+        }
+      },
+      "lang": "en",
+      "notes": [
+        {
+          "category": "summary",
+          "text": "An update for host-metering is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+          "title": "Topic"
+        },
+        {
+          "category": "general",
+          "text": "Host metering service\n\nSecurity Fix(es):\n\n* crypto/x509: golang: crypto/x509: Man-in-the-middle attacks via untrusted intermediate certificates (CVE-2026-111943)\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.",
+          "title": "Details"
+        },
+        {
+          "category": "legal_disclaimer",
+          "text": "This content is licensed under the Creative Commons Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/). If you distribute this content, or a modified version of it, you must provide attribution to Red Hat Inc. and provide a link to the original.",
+          "title": "Terms of Use"
+        }
+      ],
+      "publisher": {
+        "category": "vendor",
+        "contact_details": "https://access.redhat.com/security/team/contact/",
+        "issuing_authority": "Red Hat Product Security is responsible for vulnerability handling across all Red Hat products and services.",
+        "name": "Red Hat Product Security",
+        "namespace": "https://www.redhat.com"
+      },
+      "references": [
+        {
+          "category": "self",
+          "summary": "https://access.redhat.com/errata/RHSA-2026:99613",
+          "url": "https://access.redhat.com/errata/RHSA-2026:99613"
+        },
+        {
+          "category": "external",
+          "summary": "https://access.redhat.com/security/updates/classification/#important",
+          "url": "https://access.redhat.com/security/updates/classification/#important"
+        },
+        {
+          "category": "external",
+          "summary": "2556068",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2556068"
+        },
+        {
+          "category": "self",
+          "summary": "Canonical URL",
+          "url": "https://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_99613.json"
+        }
+      ],
+      "title": "Red Hat Security Advisory: host-metering security update",
+      "tracking": {
+        "current_release_date": "2026-12-03T06:01:19+00:00",
+        "generator": {
+          "date": "2026-12-03T06:01:19+00:00",
+          "engine": {
+            "name": "Red Hat SDEngine",
+            "version": "5.5.6"
+          }
+        },
+        "id": "RHSA-2026:99613",
+        "initial_release_date": "2026-11-12T11:52:15+00:00",
+        "revision_history": [
+          {
+            "date": "2026-11-12T11:52:15+00:00",
+            "number": "1",
+            "summary": "Initial version"
+          },
+          {
+            "date": "2026-11-12T11:52:15+00:00",
+            "number": "2",
+            "summary": "Last updated version"
+          },
+          {
+            "date": "2026-12-03T06:01:19+00:00",
+            "number": "3",
+            "summary": "Last generated version"
+          }
+        ],
+        "status": "final",
+        "version": "3"
+      }
+    },
+    "product_tree": {
+      "branches": [
+        {
+          "branches": [
+            {
+              "branches": [
+                {
+                  "category": "product_name",
+                  "name": "Red Hat Enterprise Linux Server (v. 7 ELS)",
+                  "product": {
+                    "name": "Red Hat Enterprise Linux Server (v. 7 ELS)",
+                    "product_id": "7Server-ELS",
+                    "product_identification_helper": {
+                      "cpe": "cpe:/o:redhat:rhel_els:7"
+                    }
+                  }
+                }
+              ],
+              "category": "product_family",
+              "name": "Red Hat Enterprise Linux"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "host-metering-0:1.4.0-10.el7_9.src",
+                  "product": {
+                    "name": "host-metering-0:1.4.0-10.el7_9.src",
+                    "product_id": "host-metering-0:1.4.0-10.el7_9.src",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/host-metering@1.4.0-10.el7_9?arch=src"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "src"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "host-metering-0:1.4.0-10.el7_9.ppc64le",
+                  "product": {
+                    "name": "host-metering-0:1.4.0-10.el7_9.ppc64le",
+                    "product_id": "host-metering-0:1.4.0-10.el7_9.ppc64le",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/host-metering@1.4.0-10.el7_9?arch=ppc64le"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "host-metering-debugsource-0:1.4.0-10.el7_9.ppc64le",
+                  "product": {
+                    "name": "host-metering-debugsource-0:1.4.0-10.el7_9.ppc64le",
+                    "product_id": "host-metering-debugsource-0:1.4.0-10.el7_9.ppc64le",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/host-metering-debugsource@1.4.0-10.el7_9?arch=ppc64le"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "host-metering-debuginfo-0:1.4.0-10.el7_9.ppc64le",
+                  "product": {
+                    "name": "host-metering-debuginfo-0:1.4.0-10.el7_9.ppc64le",
+                    "product_id": "host-metering-debuginfo-0:1.4.0-10.el7_9.ppc64le",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/host-metering-debuginfo@1.4.0-10.el7_9?arch=ppc64le"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "ppc64le"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "host-metering-0:1.4.0-10.el7_9.x86_64",
+                  "product": {
+                    "name": "host-metering-0:1.4.0-10.el7_9.x86_64",
+                    "product_id": "host-metering-0:1.4.0-10.el7_9.x86_64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/host-metering@1.4.0-10.el7_9?arch=x86_64"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "host-metering-debugsource-0:1.4.0-10.el7_9.x86_64",
+                  "product": {
+                    "name": "host-metering-debugsource-0:1.4.0-10.el7_9.x86_64",
+                    "product_id": "host-metering-debugsource-0:1.4.0-10.el7_9.x86_64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/host-metering-debugsource@1.4.0-10.el7_9?arch=x86_64"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "host-metering-debuginfo-0:1.4.0-10.el7_9.x86_64",
+                  "product": {
+                    "name": "host-metering-debuginfo-0:1.4.0-10.el7_9.x86_64",
+                    "product_id": "host-metering-debuginfo-0:1.4.0-10.el7_9.x86_64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/host-metering-debuginfo@1.4.0-10.el7_9?arch=x86_64"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "x86_64"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "host-metering-selinux-0:1.4.0-10.el7_9.noarch",
+                  "product": {
+                    "name": "host-metering-selinux-0:1.4.0-10.el7_9.noarch",
+                    "product_id": "host-metering-selinux-0:1.4.0-10.el7_9.noarch",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/host-metering-selinux@1.4.0-10.el7_9?arch=noarch"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "noarch"
+            }
+          ],
+          "category": "vendor",
+          "name": "Red Hat"
+        }
+      ],
+      "relationships": [
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "host-metering-0:1.4.0-10.el7_9.ppc64le as a component of Red Hat Enterprise Linux Server (v. 7 ELS)",
+            "product_id": "7Server-ELS:host-metering-0:1.4.0-10.el7_9.ppc64le"
+          },
+          "product_reference": "host-metering-0:1.4.0-10.el7_9.ppc64le",
+          "relates_to_product_reference": "7Server-ELS"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "host-metering-0:1.4.0-10.el7_9.src as a component of Red Hat Enterprise Linux Server (v. 7 ELS)",
+            "product_id": "7Server-ELS:host-metering-0:1.4.0-10.el7_9.src"
+          },
+          "product_reference": "host-metering-0:1.4.0-10.el7_9.src",
+          "relates_to_product_reference": "7Server-ELS"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "host-metering-0:1.4.0-10.el7_9.x86_64 as a component of Red Hat Enterprise Linux Server (v. 7 ELS)",
+            "product_id": "7Server-ELS:host-metering-0:1.4.0-10.el7_9.x86_64"
+          },
+          "product_reference": "host-metering-0:1.4.0-10.el7_9.x86_64",
+          "relates_to_product_reference": "7Server-ELS"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "host-metering-debuginfo-0:1.4.0-10.el7_9.ppc64le as a component of Red Hat Enterprise Linux Server (v. 7 ELS)",
+            "product_id": "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.ppc64le"
+          },
+          "product_reference": "host-metering-debuginfo-0:1.4.0-10.el7_9.ppc64le",
+          "relates_to_product_reference": "7Server-ELS"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "host-metering-debuginfo-0:1.4.0-10.el7_9.x86_64 as a component of Red Hat Enterprise Linux Server (v. 7 ELS)",
+            "product_id": "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.x86_64"
+          },
+          "product_reference": "host-metering-debuginfo-0:1.4.0-10.el7_9.x86_64",
+          "relates_to_product_reference": "7Server-ELS"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "host-metering-debugsource-0:1.4.0-10.el7_9.ppc64le as a component of Red Hat Enterprise Linux Server (v. 7 ELS)",
+            "product_id": "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.ppc64le"
+          },
+          "product_reference": "host-metering-debugsource-0:1.4.0-10.el7_9.ppc64le",
+          "relates_to_product_reference": "7Server-ELS"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "host-metering-debugsource-0:1.4.0-10.el7_9.x86_64 as a component of Red Hat Enterprise Linux Server (v. 7 ELS)",
+            "product_id": "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.x86_64"
+          },
+          "product_reference": "host-metering-debugsource-0:1.4.0-10.el7_9.x86_64",
+          "relates_to_product_reference": "7Server-ELS"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "host-metering-selinux-0:1.4.0-10.el7_9.noarch as a component of Red Hat Enterprise Linux Server (v. 7 ELS)",
+            "product_id": "7Server-ELS:host-metering-selinux-0:1.4.0-10.el7_9.noarch"
+          },
+          "product_reference": "host-metering-selinux-0:1.4.0-10.el7_9.noarch",
+          "relates_to_product_reference": "7Server-ELS"
+        }
+      ]
+    },
+    "vulnerabilities": [
+      {
+        "cve": "CVE-2026-78669",
+        "cwe": {
+          "id": "CWE-770",
+          "name": "Allocation of Resources Without Limits or Throttling"
+        },
+        "discovery_date": "2026-10-08T23:01:28.964317+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2548344"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in the Go net/http package. This flaw allows a remote attacker to cause a Denial of Service (DoS) by triggering excessive CPU consumption on an affected client or server. By opening a large number of HTTP/2 streams and repeatedly sending small configuration (SETTINGS) frames that modify window sizes, an attacker forces the system into intensive state processing. This resource exhaustion degrades performance and can render the service unresponsive.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "A flaw was found in the Go net/http package and the golang.org/x/net/http2 module. A malicious HTTP/2 peer can cause excessive CPU consumption by opening a large number of HTTP/2 streams and then sending many small SETTINGS frames containing SETTINGS_INITIAL_WINDOW_SIZE values. Each SETTINGS frame forces the server or client to iterate over all open streams to adjust their flow-control windows, resulting in quadratic CPU usage and denial of service.\n\nThis vulnerability affects all Go programs that serve or consume HTTP/2 traffic using net/http or golang.org/x/net/http2.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "7Server-ELS:host-metering-0:1.4.0-10.el7_9.ppc64le",
+            "7Server-ELS:host-metering-0:1.4.0-10.el7_9.src",
+            "7Server-ELS:host-metering-0:1.4.0-10.el7_9.x86_64",
+            "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.ppc64le",
+            "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.x86_64",
+            "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.ppc64le",
+            "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.x86_64",
+            "7Server-ELS:host-metering-selinux-0:1.4.0-10.el7_9.noarch"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-78669"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2548344",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548344"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-78669",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-78669"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-78669",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78669"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/847186",
+            "url": "https://go.dev/cl/847186"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/847308",
+            "url": "https://go.dev/cl/847308"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/81742",
+            "url": "https://go.dev/issue/81742"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI",
+            "url": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs",
+            "url": "https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-6611",
+            "url": "https://pkg.go.dev/vuln/GO-2026-6611"
+          }
+        ],
+        "release_date": "2026-10-08T22:53:59.530000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-12T11:52:15+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.src",
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-selinux-0:1.4.0-10.el7_9.noarch"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:99613"
+          },
+          {
+            "category": "workaround",
+            "details": "In case you consume HTTP2, upgrade to a patched version of the http module.\n\nVerify:\n```\ngo version\ngo list -m golang.org/x/net\ngovulncheck ./...\n```",
+            "product_ids": [
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.src",
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-selinux-0:1.4.0-10.el7_9.noarch"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.src",
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-selinux-0:1.4.0-10.el7_9.noarch"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames"
+      },
+      {
+        "cve": "CVE-2026-94440",
+        "cwe": {
+          "id": "CWE-770",
+          "name": "Allocation of Resources Without Limits or Throttling"
+        },
+        "discovery_date": "2026-10-08T23:01:17.316758+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2548341"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in the mime/multipart and net/textproto packages in Go. A remote attacker could exploit this vulnerability by submitting a crafted multipart form request that bypasses configured memory limits when the remaining boundary limit is small. This issue allows the application to read an arbitrarily long line into memory, leading to excessive resource consumption and a Denial of Service (DoS).",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "net/textproto: mime/multipart: golang: golang: Denial of Service via memory limit bypass in multipart form parsing",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This vulnerability is rated as having a Moderate severity for Red Hat products because, while an unauthenticated remote attacker can trigger excessive memory consumption leading to a denial of service, exploitation cannot lead to code execution or information disclosure. The issue specifically threatens Go-based services and daemons that accept and process incoming multipart HTTP form payloads. Applications built with Go that do not expose web interfaces or parse multipart request streams are unaffected by this flaw.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "7Server-ELS:host-metering-0:1.4.0-10.el7_9.ppc64le",
+            "7Server-ELS:host-metering-0:1.4.0-10.el7_9.src",
+            "7Server-ELS:host-metering-0:1.4.0-10.el7_9.x86_64",
+            "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.ppc64le",
+            "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.x86_64",
+            "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.ppc64le",
+            "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.x86_64",
+            "7Server-ELS:host-metering-selinux-0:1.4.0-10.el7_9.noarch"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-94440"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2548341",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548341"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-94440",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-94440"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-94440",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94440"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/847307",
+            "url": "https://go.dev/cl/847307"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/81741",
+            "url": "https://go.dev/issue/81741"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI",
+            "url": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-6608",
+            "url": "https://pkg.go.dev/vuln/GO-2026-6608"
+          }
+        ],
+        "release_date": "2026-10-08T22:53:58.959000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-12T11:52:15+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.src",
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-selinux-0:1.4.0-10.el7_9.noarch"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:99613"
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.src",
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-selinux-0:1.4.0-10.el7_9.noarch"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Moderate"
+          }
+        ],
+        "title": "net/textproto: mime/multipart: golang: golang: Denial of Service via memory limit bypass in multipart form parsing"
+      },
+      {
+        "cve": "CVE-2026-97031",
+        "cwe": {
+          "id": "CWE-770",
+          "name": "Allocation of Resources Without Limits or Throttling"
+        },
+        "discovery_date": "2026-10-08T23:00:59.284728+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2548336"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in crypto/tls. A remote attacker can trigger this vulnerability by sending a specially crafted packet containing multiple Encrypted Client Hello (ECH) outer extension references to a server. Processing these unauthorized references leads to excessive memory consumption, causing a Denial of Service (DoS) through server crashes or unresponsiveness.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "crypto/tls: golang: crypto/tls: Denial of Service via multiple ECH outer extension references",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This vulnerability is rated as an Important severity flaw because an unauthenticated remote attacker can trigger memory exhaustion and crash server processes without requiring privileges or user interaction. Go applications that terminate TLS connections and accept Encrypted Client Hello configurations are vulnerable to resource amplification during the initial handshake. While the flaw does not facilitate arbitrary code execution or compromise data confidentiality, the resulting denial of service can disrupt critical network services.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "7Server-ELS:host-metering-0:1.4.0-10.el7_9.ppc64le",
+            "7Server-ELS:host-metering-0:1.4.0-10.el7_9.src",
+            "7Server-ELS:host-metering-0:1.4.0-10.el7_9.x86_64",
+            "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.ppc64le",
+            "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.x86_64",
+            "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.ppc64le",
+            "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.x86_64",
+            "7Server-ELS:host-metering-selinux-0:1.4.0-10.el7_9.noarch"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-97031"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2548336",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548336"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-97031",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-97031"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-97031",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97031"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/847312",
+            "url": "https://go.dev/cl/847312"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/81855",
+            "url": "https://go.dev/issue/81855"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI",
+            "url": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-6607",
+            "url": "https://pkg.go.dev/vuln/GO-2026-6607"
+          }
+        ],
+        "release_date": "2026-10-08T22:53:58.775000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-12T11:52:15+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.src",
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-selinux-0:1.4.0-10.el7_9.noarch"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:99613"
+          },
+          {
+            "category": "workaround",
+            "details": "Mitigation for this issue is either not available or the currently available options do not meet the Red Hat Product Security criteria comprising ease of use and deployment, applicability to widespread installation base, or stability.",
+            "product_ids": [
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.src",
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-selinux-0:1.4.0-10.el7_9.noarch"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.src",
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-selinux-0:1.4.0-10.el7_9.noarch"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "crypto/tls: golang: crypto/tls: Denial of Service via multiple ECH outer extension references"
+      },
+      {
+        "cve": "CVE-2026-111943",
+        "cwe": {
+          "id": "CWE-295",
+          "name": "Improper Certificate Validation"
+        },
+        "discovery_date": "2026-10-20T09:38:36.160000+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2556068"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in Go's crypto/x509 package. The certificate verification process fails to block trust in intermediate certificates associated with a compromised Certificate Authority (CA). A remote attacker presenting a certificate signed by these intermediate authorities can impersonate legitimate servers during secure connections. This flaw can enable an attacker to conduct a man-in-the-middle (MitM) attack to intercept or alter confidential communications.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "crypto/x509: golang: crypto/x509: Man-in-the-middle attacks via untrusted intermediate certificates",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This vulnerability is rated Important because Go applications validating TLS certificates could accept unauthorized certificates issued by distrusted intermediate Certificate Authorities, potentially compromising the integrity and confidentiality of secure network communications. Any Go-based client or server relying on standard certificate verification may be exposed to man-in-the-middle attacks if an attacker intercepts traffic using certificates derived from these intermediate keys. Exploitation requires specific network positioning and certificates generated by the untrusted intermediate authorities, limiting opportunistic widespread abuse.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "7Server-ELS:host-metering-0:1.4.0-10.el7_9.ppc64le",
+            "7Server-ELS:host-metering-0:1.4.0-10.el7_9.src",
+            "7Server-ELS:host-metering-0:1.4.0-10.el7_9.x86_64",
+            "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.ppc64le",
+            "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.x86_64",
+            "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.ppc64le",
+            "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.x86_64",
+            "7Server-ELS:host-metering-selinux-0:1.4.0-10.el7_9.noarch"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-111943"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2556068",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2556068"
+          },
+          {
+            "category": "external",
+            "summary": "RHSB-2026-012",
+            "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-012"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-111943",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-111943"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-111943",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111943"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/golang/go/issues/82345",
+            "url": "https://github.com/golang/go/issues/82345"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-nuts/c/K22sG2AYnKU",
+            "url": "https://groups.google.com/g/golang-nuts/c/K22sG2AYnKU"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-6809",
+            "url": "https://pkg.go.dev/vuln/GO-2026-6809"
+          }
+        ],
+        "release_date": "2026-10-20T02:00:00+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-12T11:52:15+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.src",
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-selinux-0:1.4.0-10.el7_9.noarch"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:99613"
+          },
+          {
+            "category": "workaround",
+            "details": "See the security bulletin for a detailed mitigation procedure.",
+            "product_ids": [
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.src",
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-selinux-0:1.4.0-10.el7_9.noarch"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "HIGH",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "NONE",
+              "baseScore": 6.8,
+              "baseSeverity": "MEDIUM",
+              "confidentialityImpact": "HIGH",
+              "integrityImpact": "HIGH",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "REQUIRED",
+              "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N",
+              "version": "3.1"
+            },
+            "products": [
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.src",
+              "7Server-ELS:host-metering-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-debuginfo-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.ppc64le",
+              "7Server-ELS:host-metering-debugsource-0:1.4.0-10.el7_9.x86_64",
+              "7Server-ELS:host-metering-selinux-0:1.4.0-10.el7_9.noarch"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "crypto/x509: golang: crypto/x509: Man-in-the-middle attacks via untrusted intermediate certificates"
+      }
+    ],
+    "containers": {
+      "cna": {
+        "x_gcve": [
+          {
+            "vulnId": "rhsa-2026:99613",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "document": {
+      "aggregate_severity": {
+        "namespace": "https://access.redhat.com/security/updates/classification/",
+        "text": "Important"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+        "text": "Copyright © Red Hat, Inc. All rights reserved.",
+        "tlp": {
+          "label": "WHITE",
+          "url": "https://www.first.org/tlp/"
+        }
+      },
+      "lang": "en",
+      "notes": [
+        {
+          "category": "summary",
+          "text": "An update for go-fdo-client is now available for Red Hat Enterprise Linux 10.2 Extended Update Support.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+          "title": "Topic"
+        },
+        {
+          "category": "general",
+          "text": "go-fdo-client is the device-side implementation of FIDO Device Onboard specification in Go. It provides an FDO client that interacts with FDO manufacturer and owner servers to perform device on-boarding.\n\nSecurity Fix(es):\n\n* net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames (CVE-2026-78669)\n\n* crypto/x509: golang: crypto/x509: Man-in-the-middle attacks via untrusted intermediate certificates (CVE-2026-111943)\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.",
+          "title": "Details"
+        },
+        {
+          "category": "legal_disclaimer",
+          "text": "This content is licensed under the Creative Commons Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/). If you distribute this content, or a modified version of it, you must provide attribution to Red Hat Inc. and provide a link to the original.",
+          "title": "Terms of Use"
+        }
+      ],
+      "publisher": {
+        "category": "vendor",
+        "contact_details": "https://access.redhat.com/security/team/contact/",
+        "issuing_authority": "Red Hat Product Security is responsible for vulnerability handling across all Red Hat products and services.",
+        "name": "Red Hat Product Security",
+        "namespace": "https://www.redhat.com"
+      },
+      "references": [
+        {
+          "category": "self",
+          "summary": "https://access.redhat.com/errata/RHSA-2026:99087",
+          "url": "https://access.redhat.com/errata/RHSA-2026:99087"
+        },
+        {
+          "category": "external",
+          "summary": "https://access.redhat.com/security/updates/classification/#important",
+          "url": "https://access.redhat.com/security/updates/classification/#important"
+        },
+        {
+          "category": "external",
+          "summary": "2548344",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548344"
+        },
+        {
+          "category": "external",
+          "summary": "2556068",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2556068"
+        },
+        {
+          "category": "self",
+          "summary": "Canonical URL",
+          "url": "https://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_99087.json"
+        }
+      ],
+      "title": "Red Hat Security Advisory: go-fdo-client security update",
+      "tracking": {
+        "current_release_date": "2026-12-03T06:01:18+00:00",
+        "generator": {
+          "date": "2026-12-03T06:01:18+00:00",
+          "engine": {
+            "name": "Red Hat SDEngine",
+            "version": "5.5.6"
+          }
+        },
+        "id": "RHSA-2026:99087",
+        "initial_release_date": "2026-11-11T18:15:55+00:00",
+        "revision_history": [
+          {
+            "date": "2026-11-11T18:15:55+00:00",
+            "number": "1",
+            "summary": "Initial version"
+          },
+          {
+            "date": "2026-11-11T18:15:55+00:00",
+            "number": "2",
+            "summary": "Last updated version"
+          },
+          {
+            "date": "2026-12-03T06:01:18+00:00",
+            "number": "3",
+            "summary": "Last generated version"
+          }
+        ],
+        "status": "final",
+        "version": "3"
+      }
+    },
+    "product_tree": {
+      "branches": [
+        {
+          "branches": [
+            {
+              "branches": [
+                {
+                  "category": "product_name",
+                  "name": "Red Hat Enterprise Linux AppStream EUS (v.10.2)",
+                  "product": {
+                    "name": "Red Hat Enterprise Linux AppStream EUS (v.10.2)",
+                    "product_id": "AppStream-10.2.Z.E2S",
+                    "product_identification_helper": {
+                      "cpe": "cpe:/o:redhat:enterprise_linux_eus:10.2"
+                    }
+                  }
+                }
+              ],
+              "category": "product_family",
+              "name": "Red Hat Enterprise Linux"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "go-fdo-client-0:1.0.0-4.el10_2.9.src",
+                  "product": {
+                    "name": "go-fdo-client-0:1.0.0-4.el10_2.9.src",
+                    "product_id": "go-fdo-client-0:1.0.0-4.el10_2.9.src",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/go-fdo-client@1.0.0-4.el10_2.9?arch=src"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "src"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "go-fdo-client-0:1.0.0-4.el10_2.9.aarch64",
+                  "product": {
+                    "name": "go-fdo-client-0:1.0.0-4.el10_2.9.aarch64",
+                    "product_id": "go-fdo-client-0:1.0.0-4.el10_2.9.aarch64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/go-fdo-client@1.0.0-4.el10_2.9?arch=aarch64"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.aarch64",
+                  "product": {
+                    "name": "go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.aarch64",
+                    "product_id": "go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.aarch64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/go-fdo-client-debugsource@1.0.0-4.el10_2.9?arch=aarch64"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.aarch64",
+                  "product": {
+                    "name": "go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.aarch64",
+                    "product_id": "go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.aarch64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/go-fdo-client-debuginfo@1.0.0-4.el10_2.9?arch=aarch64"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "aarch64"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "go-fdo-client-0:1.0.0-4.el10_2.9.x86_64",
+                  "product": {
+                    "name": "go-fdo-client-0:1.0.0-4.el10_2.9.x86_64",
+                    "product_id": "go-fdo-client-0:1.0.0-4.el10_2.9.x86_64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/go-fdo-client@1.0.0-4.el10_2.9?arch=x86_64"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.x86_64",
+                  "product": {
+                    "name": "go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.x86_64",
+                    "product_id": "go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.x86_64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/go-fdo-client-debugsource@1.0.0-4.el10_2.9?arch=x86_64"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.x86_64",
+                  "product": {
+                    "name": "go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.x86_64",
+                    "product_id": "go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.x86_64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/go-fdo-client-debuginfo@1.0.0-4.el10_2.9?arch=x86_64"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "x86_64"
+            }
+          ],
+          "category": "vendor",
+          "name": "Red Hat"
+        }
+      ],
+      "relationships": [
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "go-fdo-client-0:1.0.0-4.el10_2.9.aarch64 as a component of Red Hat Enterprise Linux AppStream EUS (v.10.2)",
+            "product_id": "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.aarch64"
+          },
+          "product_reference": "go-fdo-client-0:1.0.0-4.el10_2.9.aarch64",
+          "relates_to_product_reference": "AppStream-10.2.Z.E2S"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "go-fdo-client-0:1.0.0-4.el10_2.9.src as a component of Red Hat Enterprise Linux AppStream EUS (v.10.2)",
+            "product_id": "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.src"
+          },
+          "product_reference": "go-fdo-client-0:1.0.0-4.el10_2.9.src",
+          "relates_to_product_reference": "AppStream-10.2.Z.E2S"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "go-fdo-client-0:1.0.0-4.el10_2.9.x86_64 as a component of Red Hat Enterprise Linux AppStream EUS (v.10.2)",
+            "product_id": "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.x86_64"
+          },
+          "product_reference": "go-fdo-client-0:1.0.0-4.el10_2.9.x86_64",
+          "relates_to_product_reference": "AppStream-10.2.Z.E2S"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.aarch64 as a component of Red Hat Enterprise Linux AppStream EUS (v.10.2)",
+            "product_id": "AppStream-10.2.Z.E2S:go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.aarch64"
+          },
+          "product_reference": "go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.aarch64",
+          "relates_to_product_reference": "AppStream-10.2.Z.E2S"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.x86_64 as a component of Red Hat Enterprise Linux AppStream EUS (v.10.2)",
+            "product_id": "AppStream-10.2.Z.E2S:go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.x86_64"
+          },
+          "product_reference": "go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.x86_64",
+          "relates_to_product_reference": "AppStream-10.2.Z.E2S"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.aarch64 as a component of Red Hat Enterprise Linux AppStream EUS (v.10.2)",
+            "product_id": "AppStream-10.2.Z.E2S:go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.aarch64"
+          },
+          "product_reference": "go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.aarch64",
+          "relates_to_product_reference": "AppStream-10.2.Z.E2S"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.x86_64 as a component of Red Hat Enterprise Linux AppStream EUS (v.10.2)",
+            "product_id": "AppStream-10.2.Z.E2S:go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.x86_64"
+          },
+          "product_reference": "go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.x86_64",
+          "relates_to_product_reference": "AppStream-10.2.Z.E2S"
+        }
+      ]
+    },
+    "vulnerabilities": [
+      {
+        "cve": "CVE-2026-78669",
+        "cwe": {
+          "id": "CWE-770",
+          "name": "Allocation of Resources Without Limits or Throttling"
+        },
+        "discovery_date": "2026-10-08T23:01:28.964317+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2548344"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in the Go net/http package. This flaw allows a remote attacker to cause a Denial of Service (DoS) by triggering excessive CPU consumption on an affected client or server. By opening a large number of HTTP/2 streams and repeatedly sending small configuration (SETTINGS) frames that modify window sizes, an attacker forces the system into intensive state processing. This resource exhaustion degrades performance and can render the service unresponsive.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "A flaw was found in the Go net/http package and the golang.org/x/net/http2 module. A malicious HTTP/2 peer can cause excessive CPU consumption by opening a large number of HTTP/2 streams and then sending many small SETTINGS frames containing SETTINGS_INITIAL_WINDOW_SIZE values. Each SETTINGS frame forces the server or client to iterate over all open streams to adjust their flow-control windows, resulting in quadratic CPU usage and denial of service.\n\nThis vulnerability affects all Go programs that serve or consume HTTP/2 traffic using net/http or golang.org/x/net/http2.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.aarch64",
+            "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.src",
+            "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.x86_64",
+            "AppStream-10.2.Z.E2S:go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.aarch64",
+            "AppStream-10.2.Z.E2S:go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.x86_64",
+            "AppStream-10.2.Z.E2S:go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.aarch64",
+            "AppStream-10.2.Z.E2S:go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-78669"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2548344",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548344"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-78669",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-78669"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-78669",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78669"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/847186",
+            "url": "https://go.dev/cl/847186"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/847308",
+            "url": "https://go.dev/cl/847308"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/81742",
+            "url": "https://go.dev/issue/81742"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI",
+            "url": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs",
+            "url": "https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-6611",
+            "url": "https://pkg.go.dev/vuln/GO-2026-6611"
+          }
+        ],
+        "release_date": "2026-10-08T22:53:59.530000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-11T18:15:55+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.aarch64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.src",
+              "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.x86_64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.aarch64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.x86_64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.aarch64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:99087"
+          },
+          {
+            "category": "workaround",
+            "details": "In case you consume HTTP2, upgrade to a patched version of the http module.\n\nVerify:\n```\ngo version\ngo list -m golang.org/x/net\ngovulncheck ./...\n```",
+            "product_ids": [
+              "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.aarch64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.src",
+              "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.x86_64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.aarch64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.x86_64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.aarch64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.x86_64"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.aarch64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.src",
+              "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.x86_64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.aarch64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.x86_64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.aarch64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames"
+      },
+      {
+        "cve": "CVE-2026-111943",
+        "cwe": {
+          "id": "CWE-295",
+          "name": "Improper Certificate Validation"
+        },
+        "discovery_date": "2026-10-20T09:38:36.160000+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2556068"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in Go's crypto/x509 package. The certificate verification process fails to block trust in intermediate certificates associated with a compromised Certificate Authority (CA). A remote attacker presenting a certificate signed by these intermediate authorities can impersonate legitimate servers during secure connections. This flaw can enable an attacker to conduct a man-in-the-middle (MitM) attack to intercept or alter confidential communications.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "crypto/x509: golang: crypto/x509: Man-in-the-middle attacks via untrusted intermediate certificates",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This vulnerability is rated Important because Go applications validating TLS certificates could accept unauthorized certificates issued by distrusted intermediate Certificate Authorities, potentially compromising the integrity and confidentiality of secure network communications. Any Go-based client or server relying on standard certificate verification may be exposed to man-in-the-middle attacks if an attacker intercepts traffic using certificates derived from these intermediate keys. Exploitation requires specific network positioning and certificates generated by the untrusted intermediate authorities, limiting opportunistic widespread abuse.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.aarch64",
+            "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.src",
+            "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.x86_64",
+            "AppStream-10.2.Z.E2S:go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.aarch64",
+            "AppStream-10.2.Z.E2S:go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.x86_64",
+            "AppStream-10.2.Z.E2S:go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.aarch64",
+            "AppStream-10.2.Z.E2S:go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-111943"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2556068",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2556068"
+          },
+          {
+            "category": "external",
+            "summary": "RHSB-2026-012",
+            "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-012"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-111943",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-111943"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-111943",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111943"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/golang/go/issues/82345",
+            "url": "https://github.com/golang/go/issues/82345"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-nuts/c/K22sG2AYnKU",
+            "url": "https://groups.google.com/g/golang-nuts/c/K22sG2AYnKU"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-6809",
+            "url": "https://pkg.go.dev/vuln/GO-2026-6809"
+          }
+        ],
+        "release_date": "2026-10-20T02:00:00+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-11T18:15:55+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.aarch64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.src",
+              "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.x86_64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.aarch64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.x86_64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.aarch64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:99087"
+          },
+          {
+            "category": "workaround",
+            "details": "See the security bulletin for a detailed mitigation procedure.",
+            "product_ids": [
+              "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.aarch64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.src",
+              "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.x86_64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.aarch64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.x86_64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.aarch64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.x86_64"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "HIGH",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "NONE",
+              "baseScore": 6.8,
+              "baseSeverity": "MEDIUM",
+              "confidentialityImpact": "HIGH",
+              "integrityImpact": "HIGH",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "REQUIRED",
+              "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N",
+              "version": "3.1"
+            },
+            "products": [
+              "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.aarch64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.src",
+              "AppStream-10.2.Z.E2S:go-fdo-client-0:1.0.0-4.el10_2.9.x86_64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.aarch64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-debuginfo-0:1.0.0-4.el10_2.9.x86_64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.aarch64",
+              "AppStream-10.2.Z.E2S:go-fdo-client-debugsource-0:1.0.0-4.el10_2.9.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "crypto/x509: golang: crypto/x509: Man-in-the-middle attacks via untrusted intermediate certificates"
+      }
+    ],
+    "containers": {
+      "cna": {
+        "x_gcve": [
+          {
+            "vulnId": "rhsa-2026:99087",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "document": {
+      "aggregate_severity": {
+        "namespace": "https://access.redhat.com/security/updates/classification/",
+        "text": "Important"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+        "text": "Copyright © Red Hat, Inc. All rights reserved.",
+        "tlp": {
+          "label": "WHITE",
+          "url": "https://www.first.org/tlp/"
+        }
+      },
+      "lang": "en",
+      "notes": [
+        {
+          "category": "summary",
+          "text": "An update for rhc is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+          "title": "Topic"
+        },
+        {
+          "category": "general",
+          "text": "rhc is a client tool and daemon that connects the system to Red Hat hosted services enabling system and subscription management.\n\nSecurity Fix(es):\n\n* crypto/tls: crypto/tls: Incorrect certificate validation during TLS session resumption (CVE-2025-68121)\n\n* golang: internal/syscall/unix: Root.Chmod can follow symlinks out of the root (CVE-2026-32282)\n\n* crypto/tls: golang: Go crypto/tls: Denial of Service via multiple TLS 1.3 key update messages (CVE-2026-32283)\n\n* crypto/x509: crypto/tls: golang: Go: Denial of Service vulnerability in certificate chain building (CVE-2026-32280)\n\n* golang.org/x/net/idna: golang: net/http: golang.org/x/net/idna: Privilege escalation via incorrect Punycode label processing (CVE-2026-39821)\n\n* mime: golang: Golang MIME: Denial of Service via maliciously-crafted MIME header (CVE-2026-42504)\n\n* crypto/x509: golang: golang crypto/x509: Denial of Service via excessive processing of DNS SAN entries (CVE-2026-27145)\n\n* encoding/asn1: golang: Go encoding/asn1: Denial of Service via excessive recursion in Unmarshal (CVE-2026-33818)\n\n* net/url: golang: golang net/url: Denial of Service from quadratic complexity in path resolution (CVE-2026-56860)\n\n* html/template: golang: Go html/template: Cross-Site Scripting via pathological input (CVE-2026-56858)\n\n* crypto/tls: golang: Golang crypto/tls: Denial of Service via indefinite KeyUpdate messages (CVE-2026-56862)\n\n* net/http: golang: golang: Denial of Service via crafted HTTP Range headers (CVE-2026-78667)\n\n* crypto/tls: golang: crypto/tls: Denial of Service via multiple ECH outer extension references (CVE-2026-97031)\n\n* net/textproto: mime/multipart: golang: golang: Denial of Service via memory limit bypass in multipart form parsing (CVE-2026-94440)\n\n* net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames (CVE-2026-78669)\n\n* crypto/x509: golang: crypto/x509: Man-in-the-middle attacks via untrusted intermediate certificates (CVE-2026-111943)\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.",
+          "title": "Details"
+        },
+        {
+          "category": "legal_disclaimer",
+          "text": "This content is licensed under the Creative Commons Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/). If you distribute this content, or a modified version of it, you must provide attribution to Red Hat Inc. and provide a link to the original.",
+          "title": "Terms of Use"
+        }
+      ],
+      "publisher": {
+        "category": "vendor",
+        "contact_details": "https://access.redhat.com/security/team/contact/",
+        "issuing_authority": "Red Hat Product Security is responsible for vulnerability handling across all Red Hat products and services.",
+        "name": "Red Hat Product Security",
+        "namespace": "https://www.redhat.com"
+      },
+      "references": [
+        {
+          "category": "self",
+          "summary": "https://access.redhat.com/errata/RHSA-2026:98794",
+          "url": "https://access.redhat.com/errata/RHSA-2026:98794"
+        },
+        {
+          "category": "external",
+          "summary": "https://access.redhat.com/security/updates/classification/#important",
+          "url": "https://access.redhat.com/security/updates/classification/#important"
+        },
+        {
+          "category": "external",
+          "summary": "2437111",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2437111"
+        },
+        {
+          "category": "external",
+          "summary": "2456336",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2456336"
+        },
+        {
+          "category": "external",
+          "summary": "2456338",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2456338"
+        },
+        {
+          "category": "external",
+          "summary": "2456339",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2456339"
+        },
+        {
+          "category": "external",
+          "summary": "2480756",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2480756"
+        },
+        {
+          "category": "external",
+          "summary": "2484204",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2484204"
+        },
+        {
+          "category": "external",
+          "summary": "2484207",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2484207"
+        },
+        {
+          "category": "external",
+          "summary": "2515815",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2515815"
+        },
+        {
+          "category": "external",
+          "summary": "2515820",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2515820"
+        },
+        {
+          "category": "external",
+          "summary": "2515838",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2515838"
+        },
+        {
+          "category": "external",
+          "summary": "2515839",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2515839"
+        },
+        {
+          "category": "external",
+          "summary": "2548334",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548334"
+        },
+        {
+          "category": "external",
+          "summary": "2548336",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548336"
+        },
+        {
+          "category": "external",
+          "summary": "2548341",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548341"
+        },
+        {
+          "category": "external",
+          "summary": "2548344",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548344"
+        },
+        {
+          "category": "external",
+          "summary": "2556068",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2556068"
+        },
+        {
+          "category": "self",
+          "summary": "Canonical URL",
+          "url": "https://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_98794.json"
+        }
+      ],
+      "title": "Red Hat Security Advisory: rhc security update",
+      "tracking": {
+        "current_release_date": "2026-12-03T06:01:18+00:00",
+        "generator": {
+          "date": "2026-12-03T06:01:18+00:00",
+          "engine": {
+            "name": "Red Hat SDEngine",
+            "version": "5.5.6"
+          }
+        },
+        "id": "RHSA-2026:98794",
+        "initial_release_date": "2026-11-11T12:40:00+00:00",
+        "revision_history": [
+          {
+            "date": "2026-11-11T12:40:00+00:00",
+            "number": "1",
+            "summary": "Initial version"
+          },
+          {
+            "date": "2026-11-11T12:40:00+00:00",
+            "number": "2",
+            "summary": "Last updated version"
+          },
+          {
+            "date": "2026-12-03T06:01:18+00:00",
+            "number": "3",
+            "summary": "Last generated version"
+          }
+        ],
+        "status": "final",
+        "version": "3"
+      }
+    },
+    "product_tree": {
+      "branches": [
+        {
+          "branches": [
+            {
+              "branches": [
+                {
+                  "category": "product_name",
+                  "name": "Red Hat Enterprise Linux Server (v. 7 ELS)",
+                  "product": {
+                    "name": "Red Hat Enterprise Linux Server (v. 7 ELS)",
+                    "product_id": "7Server-ELS",
+                    "product_identification_helper": {
+                      "cpe": "cpe:/o:redhat:rhel_els:7"
+                    }
+                  }
+                }
+              ],
+              "category": "product_family",
+              "name": "Red Hat Enterprise Linux"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "rhc-1:0.2.4-5.el7_9.1.src",
+                  "product": {
+                    "name": "rhc-1:0.2.4-5.el7_9.1.src",
+                    "product_id": "rhc-1:0.2.4-5.el7_9.1.src",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/rhc@0.2.4-5.el7_9.1?arch=src&epoch=1"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "src"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "rhc-1:0.2.4-5.el7_9.1.x86_64",
+                  "product": {
+                    "name": "rhc-1:0.2.4-5.el7_9.1.x86_64",
+                    "product_id": "rhc-1:0.2.4-5.el7_9.1.x86_64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/rhc@0.2.4-5.el7_9.1?arch=x86_64&epoch=1"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "x86_64"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "rhc-1:0.2.4-5.el7_9.1.s390x",
+                  "product": {
+                    "name": "rhc-1:0.2.4-5.el7_9.1.s390x",
+                    "product_id": "rhc-1:0.2.4-5.el7_9.1.s390x",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/rhc@0.2.4-5.el7_9.1?arch=s390x&epoch=1"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "s390x"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "rhc-1:0.2.4-5.el7_9.1.ppc64le",
+                  "product": {
+                    "name": "rhc-1:0.2.4-5.el7_9.1.ppc64le",
+                    "product_id": "rhc-1:0.2.4-5.el7_9.1.ppc64le",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/rhc@0.2.4-5.el7_9.1?arch=ppc64le&epoch=1"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "ppc64le"
+            }
+          ],
+          "category": "vendor",
+          "name": "Red Hat"
+        }
+      ],
+      "relationships": [
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "rhc-1:0.2.4-5.el7_9.1.ppc64le as a component of Red Hat Enterprise Linux Server (v. 7 ELS)",
+            "product_id": "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le"
+          },
+          "product_reference": "rhc-1:0.2.4-5.el7_9.1.ppc64le",
+          "relates_to_product_reference": "7Server-ELS"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "rhc-1:0.2.4-5.el7_9.1.s390x as a component of Red Hat Enterprise Linux Server (v. 7 ELS)",
+            "product_id": "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x"
+          },
+          "product_reference": "rhc-1:0.2.4-5.el7_9.1.s390x",
+          "relates_to_product_reference": "7Server-ELS"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "rhc-1:0.2.4-5.el7_9.1.src as a component of Red Hat Enterprise Linux Server (v. 7 ELS)",
+            "product_id": "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src"
+          },
+          "product_reference": "rhc-1:0.2.4-5.el7_9.1.src",
+          "relates_to_product_reference": "7Server-ELS"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "rhc-1:0.2.4-5.el7_9.1.x86_64 as a component of Red Hat Enterprise Linux Server (v. 7 ELS)",
+            "product_id": "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+          },
+          "product_reference": "rhc-1:0.2.4-5.el7_9.1.x86_64",
+          "relates_to_product_reference": "7Server-ELS"
+        }
+      ]
+    },
+    "vulnerabilities": [
+      {
+        "cve": "CVE-2025-68121",
+        "cwe": {
+          "id": "CWE-295",
+          "name": "Improper Certificate Validation"
+        },
+        "discovery_date": "2026-02-05T18:01:30.086058+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2437111"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in the crypto/tls component. This vulnerability occurs during Transport Layer Security (TLS) session resumption when certificate authority (CA) settings are modified between the initial and resumed handshakes. An attacker could exploit this to bypass certificate validation, allowing a client or server to establish a connection that should have been rejected. This could lead to an authentication bypass under specific conditions.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "crypto/tls: crypto/tls: Incorrect certificate validation during TLS session resumption",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This is a moderate flaw because it only occurs under specific conditions, such as TLS session resumption with runtime changes to certificate authority settings. Exploitation is not straightforward and requires a controlled setup. The impact is limited to certificate validation within the same component and does not affect system availability.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2025-68121"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2437111",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2437111"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2025-68121",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2025-68121"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2025-68121",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-68121"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/737700",
+            "url": "https://go.dev/cl/737700"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/77217",
+            "url": "https://go.dev/issue/77217"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/K09ubi9FQFk",
+            "url": "https://groups.google.com/g/golang-announce/c/K09ubi9FQFk"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-4337",
+            "url": "https://pkg.go.dev/vuln/GO-2026-4337"
+          }
+        ],
+        "release_date": "2026-02-05T17:48:44.141000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-11T12:40:00+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:98794"
+          },
+          {
+            "category": "workaround",
+            "details": "Mitigation for this issue is either not available or the currently available options do not meet the Red Hat Product Security criteria comprising ease of use and deployment, applicability to widespread installation base, or stability.",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "HIGH",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "NONE",
+              "baseScore": 7.4,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "HIGH",
+              "integrityImpact": "HIGH",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+              "version": "3.1"
+            },
+            "products": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Moderate"
+          }
+        ],
+        "title": "crypto/tls: crypto/tls: Incorrect certificate validation during TLS session resumption"
+      },
+      {
+        "cve": "CVE-2026-27145",
+        "cwe": {
+          "id": "CWE-606",
+          "name": "Unchecked Input for Loop Condition"
+        },
+        "discovery_date": "2026-06-02T23:01:08.992540+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2484207"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in the `crypto/x509` package of `golang`. This vulnerability allows a remote attacker to cause a Denial of Service (DoS) by presenting a specially crafted X.509 certificate with a large number of DNS Subject Alternative Name (SAN) entries. The certificate verification process, specifically the `VerifyHostname` function, incurs excessive computational overhead due to repeated string operations when processing these entries. This can lead to a significant performance degradation or unresponsiveness of systems validating such certificates.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "crypto/x509: golang: golang crypto/x509: Denial of Service via excessive processing of DNS SAN entries",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "A flaw was found in the Go standard library crypto/x509 package. When verifying a TLS certificate hostname, VerifyHostname processed each DNS Subject Alternative Name (SAN) entry in a loop and repeatedly split the candidate hostname on \".\" characters. For certificates with a very large DNS SAN list, CPU use could grow quadratically with the number of SAN entries and hostname labels. Because hostname verification runs before the certificate chain is built, this overhead can occur even when the certificate is not trusted.\n\nRed Hat rates this issue as Important. It affects Red Hat products that include the Go standard library crypto/x509 code from an affected Go toolchain version (before Go 1.25.11, or from Go 1.26.0 through Go 1.26.3). Applications and container images built with a fixed Go release (1.25.11 or later, or 1.26.4 or later) are not affected. Community distributions such as Fedora are also affected.\n\nUpstream fix: Go 1.25.11 and Go 1.26.4 (GO-2026-5037).",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-27145"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2484207",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2484207"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-27145",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-27145"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-27145",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-27145"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/783621",
+            "url": "https://go.dev/cl/783621"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/79694",
+            "url": "https://go.dev/issue/79694"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/tKs3rmcBcKw",
+            "url": "https://groups.google.com/g/golang-announce/c/tKs3rmcBcKw"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-5037",
+            "url": "https://pkg.go.dev/vuln/GO-2026-5037"
+          }
+        ],
+        "release_date": "2026-06-02T22:01:36.954000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-11T12:40:00+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:98794"
+          },
+          {
+            "category": "workaround",
+            "details": "A flaw was found in the Go standard library crypto/x509 package. When verifying a TLS certificate hostname, VerifyHostname processed each DNS Subject Alternative Name (SAN) entry in a loop and repeatedly split the candidate hostname on \".\" characters. For certificates with a very large DNS SAN list, CPU use could grow quadratically with the number of SAN entries and hostname labels. Because hostname verification runs before the certificate chain is built, this overhead can occur even when the certificate is not trusted.\n\nRed Hat rates this issue as Important. It affects Red Hat products that include the Go standard library crypto/x509 code from an affected Go toolchain version (before Go 1.25.11, or from Go 1.26.0 through Go 1.26.3). Applications and container images built with a fixed Go release (1.25.11 or later, or 1.26.4 or later) are not affected. Community distributions such as Fedora are also affected.\n\nUpstream fix: Go 1.25.11 and Go 1.26.4 (GO-2026-5037).",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "crypto/x509: golang: golang crypto/x509: Denial of Service via excessive processing of DNS SAN entries"
+      },
+      {
+        "cve": "CVE-2026-32280",
+        "cwe": {
+          "id": "CWE-770",
+          "name": "Allocation of Resources Without Limits or Throttling"
+        },
+        "discovery_date": "2026-04-08T02:01:19.572351+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2456339"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in the Go standard library packages `crypto/x509` and `crypto/tls`. During the process of building a certificate chain, an attacker can provide a large number of intermediate certificates. This excessive input is not properly limited, leading to an uncontrolled amount of work being performed. This can result in a denial of service (DoS) condition, making the affected system or application unavailable to legitimate users.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "crypto/x509: crypto/tls: golang: Go: Denial of Service vulnerability in certificate chain building",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This is an Important denial of service vulnerability in the Go standard library's certificate chain building process. Systems utilizing Go applications that process untrusted TLS certificates or X.509 certificate chains are susceptible to resource exhaustion when presented with an excessive number of intermediate certificates, potentially leading to service unavailability. This flaw impacts applications directly using `crypto/x509` or `crypto/tls`.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-32280"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2456339",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2456339"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-32280",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-32280"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-32280",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32280"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/758320",
+            "url": "https://go.dev/cl/758320"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/78282",
+            "url": "https://go.dev/issue/78282"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/0uYbvbPZRWU",
+            "url": "https://groups.google.com/g/golang-announce/c/0uYbvbPZRWU"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-4947",
+            "url": "https://pkg.go.dev/vuln/GO-2026-4947"
+          }
+        ],
+        "release_date": "2026-04-08T01:06:58.595000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-11T12:40:00+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:98794"
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "crypto/x509: crypto/tls: golang: Go: Denial of Service vulnerability in certificate chain building"
+      },
+      {
+        "cve": "CVE-2026-32282",
+        "cwe": {
+          "id": "CWE-367",
+          "name": "Time-of-check Time-of-use (TOCTOU) Race Condition"
+        },
+        "discovery_date": "2026-04-08T02:01:12.683211+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2456336"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in the internal/syscall/unix package in the Go standard library. If the target of the `Root.Chmod` function is replaced with a symbolic link during execution, specifically after `Root.Chmod` checks the target but before acting, the `chmod` operation will be performed on the file the symbolic link points to. This issue can bypass directory restrictions and lead to unauthorized permission changes on the filesystem.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "golang: internal/syscall/unix: Root.Chmod can follow symlinks out of the root",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "To exploit this issue, an attacker needs access to the system and the required permissions to create a symbolic link. Additionally, the attacker must swap the target file with a symbolic link in the exact window after the `Root.Chmod` function checks its target but before acting. Due to these conditions, this flaw has been rated with a moderate severity.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-32282"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2456336",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2456336"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-32282",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-32282"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-32282",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32282"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/763761",
+            "url": "https://go.dev/cl/763761"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/78293",
+            "url": "https://go.dev/issue/78293"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/0uYbvbPZRWU",
+            "url": "https://groups.google.com/g/golang-announce/c/0uYbvbPZRWU"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-4864",
+            "url": "https://pkg.go.dev/vuln/GO-2026-4864"
+          }
+        ],
+        "release_date": "2026-04-08T01:06:55.953000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-11T12:40:00+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:98794"
+          },
+          {
+            "category": "workaround",
+            "details": "Mitigation for this issue is either not available or the currently available options do not meet the Red Hat Product Security criteria comprising ease of use and deployment, applicability to widespread installation base or stability.",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "HIGH",
+              "attackVector": "LOCAL",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.8,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "HIGH",
+              "integrityImpact": "HIGH",
+              "privilegesRequired": "LOW",
+              "scope": "CHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Moderate"
+          }
+        ],
+        "title": "golang: internal/syscall/unix: Root.Chmod can follow symlinks out of the root"
+      },
+      {
+        "cve": "CVE-2026-32283",
+        "cwe": {
+          "id": "CWE-764",
+          "name": "Multiple Locks of a Critical Resource"
+        },
+        "discovery_date": "2026-04-08T02:01:16.213799+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2456338"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in the `crypto/tls` package within the Go (golang) standard library, specifically affecting TLS 1.3 connections. A remote attacker can exploit this vulnerability by sending multiple key update messages in a single record after the handshake. This can cause the connection to deadlock, leading to uncontrolled consumption of resources and ultimately a denial of service (DoS).",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "crypto/tls: golang: Go crypto/tls: Denial of Service via multiple TLS 1.3 key update messages",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "Important: A flaw in the Go `crypto/tls` package allows a remote attacker to cause a denial of service in applications using TLS 1.3. By sending multiple key update messages in a single record post-handshake, an attacker can trigger a connection deadlock, leading to uncontrolled resource consumption. This impacts Red Hat products utilizing the affected Go standard library for TLS 1.3 connections.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-32283"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2456338",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2456338"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-32283",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-32283"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-32283",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32283"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/763767",
+            "url": "https://go.dev/cl/763767"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/78334",
+            "url": "https://go.dev/issue/78334"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/0uYbvbPZRWU",
+            "url": "https://groups.google.com/g/golang-announce/c/0uYbvbPZRWU"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-4870",
+            "url": "https://pkg.go.dev/vuln/GO-2026-4870"
+          }
+        ],
+        "release_date": "2026-04-08T01:06:57.670000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-11T12:40:00+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:98794"
+          },
+          {
+            "category": "workaround",
+            "details": "Mitigation for this issue is either not available or the currently available options do not meet the Red Hat Product Security criteria comprising ease of use and deployment, applicability to widespread installation base, or stability.",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "crypto/tls: golang: Go crypto/tls: Denial of Service via multiple TLS 1.3 key update messages"
+      },
+      {
+        "cve": "CVE-2026-33818",
+        "cwe": {
+          "id": "CWE-776",
+          "name": "Improper Restriction of Recursive Entity References in DTDs"
+        },
+        "discovery_date": "2026-08-13T22:12:37.151735+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2515815"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in the `encoding/asn1` package in Go. An attacker could provide a specially crafted, deeply-nested Abstract Syntax Notation One (ASN.1) structure, leading to excessive recursion during the `Unmarshal` operation. This could result in stack exhaustion and a Denial of Service (DoS) condition.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "encoding/asn1: golang: Go encoding/asn1: Denial of Service via excessive recursion in Unmarshal",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This is an Important denial of service flaw in the Go encoding/asn1 package, as it can be triggered remotely without authentication. An attacker can provide a malformed ASN.1 structure, causing excessive recursion during unmarshalling and leading to stack exhaustion, which can render the service unavailable.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-33818"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2515815",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2515815"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-33818",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-33818"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33818"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/814980",
+            "url": "https://go.dev/cl/814980"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/80405",
+            "url": "https://go.dev/issue/80405"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/94pEornpRlI",
+            "url": "https://groups.google.com/g/golang-announce/c/94pEornpRlI"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-5972",
+            "url": "https://pkg.go.dev/vuln/GO-2026-5972"
+          }
+        ],
+        "release_date": "2026-08-13T21:58:52.821000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-11T12:40:00+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:98794"
+          },
+          {
+            "category": "workaround",
+            "details": "Mitigation for this issue is either not available or the currently available options do not meet the Red Hat Product Security criteria comprising ease of use and deployment, applicability to widespread installation base, or stability.",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "encoding/asn1: golang: Go encoding/asn1: Denial of Service via excessive recursion in Unmarshal"
+      },
+      {
+        "cve": "CVE-2026-39821",
+        "cwe": {
+          "id": "CWE-1289",
+          "name": "Improper Validation of Unsafe Equivalence in Input"
+        },
+        "discovery_date": "2026-05-22T16:00:52.844126+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2480756"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in golang.org/x/net/idna. ToASCII and ToUnicode incorrectly accept Punycode-encoded labels that decode to an ASCII-only hostname (for example, xn--example-.com returns example.com instead of an error). Applications that validate the ASCII form then convert to Unicode may grant access to a restricted hostname the ASCII check would have rejected.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "golang.org/x/net/idna: golang: net/http: golang.org/x/net/idna: Privilege escalation via incorrect Punycode label processing",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "golang.org/x/net/idna is vulnerable to privilege escalation through incorrect Punycode label handling in ToASCII and ToUnicode. An attacker who can supply a Punycode hostname that passes an ASCII-only authorization check may have it normalized to a restricted ASCII name the application intended to block. Red Hat exposure is broad across products shipping the Go toolchain or bundling golang.org/x/net, including RHEL and RHEL-AI golang RPMs, hummingbird Go runtimes, OpenShift and ODF container builds, and Ceph/OpenShift components compiled against affected x/net versions.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-39821"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2480756",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2480756"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-39821",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-39821"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-39821",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-39821"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/767220",
+            "url": "https://go.dev/cl/767220"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/78760",
+            "url": "https://go.dev/issue/78760"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/iI-mYSI0lu8",
+            "url": "https://groups.google.com/g/golang-announce/c/iI-mYSI0lu8"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-5026",
+            "url": "https://pkg.go.dev/vuln/GO-2026-5026"
+          }
+        ],
+        "release_date": "2026-05-22T15:01:21.462000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-11T12:40:00+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:98794"
+          },
+          {
+            "category": "workaround",
+            "details": "Upgrade to a fixed golang.org/x/net release that includes the idna correction, via updated golang or dependent package rebuilds.",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "HIGH",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "NONE",
+              "baseScore": 8.2,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "HIGH",
+              "integrityImpact": "HIGH",
+              "privilegesRequired": "LOW",
+              "scope": "CHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:N",
+              "version": "3.1"
+            },
+            "products": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "golang.org/x/net/idna: golang: net/http: golang.org/x/net/idna: Privilege escalation via incorrect Punycode label processing"
+      },
+      {
+        "cve": "CVE-2026-42504",
+        "cwe": {
+          "id": "CWE-1050",
+          "name": "Excessive Platform Resource Consumption within a Loop"
+        },
+        "discovery_date": "2026-06-02T23:01:00.320527+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2484204"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in the Golang MIME (Multipurpose Internet Mail Extensions) package. A remote attacker could exploit this vulnerability by sending a maliciously-crafted MIME header containing many invalid encoded-words. This could lead to excessive CPU consumption, resulting in a Denial of Service (DoS) for the affected system.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "mime: golang: Golang MIME: Denial of Service via maliciously-crafted MIME header",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This is rated as an Important severity flaw. A remote attacker could trigger a Denial of Service by sending a crafted MIME header with numerous invalid encoded-words to an application utilizing the affected Golang MIME package. This could lead to excessive CPU consumption on the system processing the malformed header, impacting service availability.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-42504"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2484204",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2484204"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-42504",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-42504"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42504"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/774481",
+            "url": "https://go.dev/cl/774481"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/79217",
+            "url": "https://go.dev/issue/79217"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/tKs3rmcBcKw",
+            "url": "https://groups.google.com/g/golang-announce/c/tKs3rmcBcKw"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-5038",
+            "url": "https://pkg.go.dev/vuln/GO-2026-5038"
+          }
+        ],
+        "release_date": "2026-06-02T22:01:37.219000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-11T12:40:00+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:98794"
+          },
+          {
+            "category": "workaround",
+            "details": "To mitigate this issue, restrict network access to services that process MIME headers from untrusted sources. Implement input validation and sanitization for all incoming data, especially MIME headers, to prevent maliciously crafted content from being processed by applications utilizing the vulnerable Golang MIME package.",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "mime: golang: Golang MIME: Denial of Service via maliciously-crafted MIME header"
+      },
+      {
+        "cve": "CVE-2026-56858",
+        "cwe": {
+          "id": "CWE-79",
+          "name": "Improper Neutralization of Input During Web Page Generation"
+        },
+        "discovery_date": "2026-08-13T22:16:32.034590+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2515838"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in the `html/template` component of Go (golang). Pathological inputs could prematurely close an unescaped forward slash ('/'), allowing an attacker to inject arbitrary content. This could lead to Cross-Site Scripting (XSS), where malicious scripts are executed in a user's browser, potentially compromising user data or actions.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "html/template: golang: Go html/template: Cross-Site Scripting via pathological input",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This is an Important cross-site scripting (XSS) vulnerability in the Go `html/template` package. Applications utilizing this package to render untrusted input are susceptible to arbitrary content injection due to a flaw in how pathological inputs are handled, potentially leading to client-side script execution.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-56858"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2515838",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2515838"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-56858",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-56858"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-56858",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-56858"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/807100",
+            "url": "https://go.dev/cl/807100"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/80435",
+            "url": "https://go.dev/issue/80435"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/94pEornpRlI",
+            "url": "https://groups.google.com/g/golang-announce/c/94pEornpRlI"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-6091",
+            "url": "https://pkg.go.dev/vuln/GO-2026-6091"
+          }
+        ],
+        "release_date": "2026-08-13T21:58:53.354000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-11T12:40:00+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:98794"
+          },
+          {
+            "category": "workaround",
+            "details": "Mitigation for this issue is either not available or the currently available options do not meet the Red Hat Product Security criteria comprising ease of use and deployment, applicability to widespread installation base, or stability.",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "NONE",
+              "baseScore": 8.1,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "HIGH",
+              "integrityImpact": "HIGH",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "REQUIRED",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+              "version": "3.1"
+            },
+            "products": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "html/template: golang: Go html/template: Cross-Site Scripting via pathological input"
+      },
+      {
+        "cve": "CVE-2026-56860",
+        "cwe": {
+          "id": "CWE-770",
+          "name": "Allocation of Resources Without Limits or Throttling"
+        },
+        "discovery_date": "2026-08-13T22:13:18.319384+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2515820"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in `net/url`, a component of `golang`. This vulnerability arises when resolving relative paths that contain numerous parent directory ('..') segments. A remote attacker could exploit this by providing a specially crafted path, leading to quadratic time complexity and excessive memory allocation. This can result in a Denial of Service (DoS) due to resource exhaustion.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "net/url: golang: golang net/url: Denial of Service from quadratic complexity in path resolution",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This is an Important denial of service flaw in the Go `net/url` package. Applications built with Go that process untrusted URLs containing parent directory segments ('..') may be vulnerable to excessive resource consumption due to quadratic time complexity in path resolution. This can lead to a denial of service, impacting the availability of affected services.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-56860"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2515820",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2515820"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-56860",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-56860"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-56860",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-56860"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/803681",
+            "url": "https://go.dev/cl/803681"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/80494",
+            "url": "https://go.dev/issue/80494"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/94pEornpRlI",
+            "url": "https://groups.google.com/g/golang-announce/c/94pEornpRlI"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-6218",
+            "url": "https://pkg.go.dev/vuln/GO-2026-6218"
+          }
+        ],
+        "release_date": "2026-08-13T21:58:53.731000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-11T12:40:00+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:98794"
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "net/url: golang: golang net/url: Denial of Service from quadratic complexity in path resolution"
+      },
+      {
+        "cve": "CVE-2026-56862",
+        "cwe": {
+          "id": "CWE-1050",
+          "name": "Excessive Platform Resource Consumption within a Loop"
+        },
+        "discovery_date": "2026-08-13T22:16:41.928450+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2515839"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in the `crypto/tls` package, part of `golang`. A malicious client can exploit this vulnerability by continuously sending KeyUpdate messages to a server. This forces the server to perform indefinite key derivation operations, leading to resource exhaustion and a Denial of Service (DoS) condition.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "crypto/tls: golang: Golang crypto/tls: Denial of Service via indefinite KeyUpdate messages",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This is an Important denial of service vulnerability in the `golang` `crypto/tls` package. A remote, unauthenticated attacker can exploit this flaw by continuously sending `KeyUpdate` messages during a TLS handshake, forcing the server to perform indefinite key derivation operations. This resource exhaustion can lead to a denial of service for applications and services in Red Hat products that use the affected `crypto/tls` library and are exposed to untrusted network clients.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-56862"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2515839",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2515839"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-56862",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-56862"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-56862",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-56862"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/804261",
+            "url": "https://go.dev/cl/804261"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/80528",
+            "url": "https://go.dev/issue/80528"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/94pEornpRlI",
+            "url": "https://groups.google.com/g/golang-announce/c/94pEornpRlI"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-6090",
+            "url": "https://pkg.go.dev/vuln/GO-2026-6090"
+          }
+        ],
+        "release_date": "2026-08-13T21:58:53.216000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-11T12:40:00+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:98794"
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "crypto/tls: golang: Golang crypto/tls: Denial of Service via indefinite KeyUpdate messages"
+      },
+      {
+        "cve": "CVE-2026-78667",
+        "cwe": {
+          "id": "CWE-770",
+          "name": "Allocation of Resources Without Limits or Throttling"
+        },
+        "discovery_date": "2026-10-08T23:00:51.418048+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2548334"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in the Go net/http package. A remote attacker can cause a Denial of Service (DoS) by sending an HTTP request containing a Range header with a large number of small byte ranges. When the server processes these ranges while serving content, it consumes an excessive amount of CPU resources, rendering the application unresponsive to legitimate users.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "net/http: golang: golang: Denial of Service via crafted HTTP Range headers",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This vulnerability is rated with an Important severity for Red Hat products because an unauthenticated remote attacker can exhaust server compute resources over the network, leading to a complete service outage. Across Red Hat enterprise environments, Go is widely deployed in container runtimes, monitoring daemons, and OpenShift infrastructure components. However, exploitation is restricted to applications that actively listen on the network and serve content using standard library HTTP handlers that process multi-range requests. CLI utilities and server components that do not handle byte-range requests from untrusted clients remain unaffected.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-78667"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2548334",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548334"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-78667",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-78667"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-78667",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78667"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/847309",
+            "url": "https://go.dev/cl/847309"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/81858",
+            "url": "https://go.dev/issue/81858"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI",
+            "url": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-6609",
+            "url": "https://pkg.go.dev/vuln/GO-2026-6609"
+          }
+        ],
+        "release_date": "2026-10-08T22:53:59.148000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-11T12:40:00+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:98794"
+          },
+          {
+            "category": "workaround",
+            "details": "Mitigation for this issue is either not available or the currently available options do not meet the Red Hat Product Security criteria comprising ease of use and deployment, applicability to widespread installation base, or stability.",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "net/http: golang: golang: Denial of Service via crafted HTTP Range headers"
+      },
+      {
+        "cve": "CVE-2026-78669",
+        "cwe": {
+          "id": "CWE-770",
+          "name": "Allocation of Resources Without Limits or Throttling"
+        },
+        "discovery_date": "2026-10-08T23:01:28.964317+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2548344"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in the Go net/http package. This flaw allows a remote attacker to cause a Denial of Service (DoS) by triggering excessive CPU consumption on an affected client or server. By opening a large number of HTTP/2 streams and repeatedly sending small configuration (SETTINGS) frames that modify window sizes, an attacker forces the system into intensive state processing. This resource exhaustion degrades performance and can render the service unresponsive.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "A flaw was found in the Go net/http package and the golang.org/x/net/http2 module. A malicious HTTP/2 peer can cause excessive CPU consumption by opening a large number of HTTP/2 streams and then sending many small SETTINGS frames containing SETTINGS_INITIAL_WINDOW_SIZE values. Each SETTINGS frame forces the server or client to iterate over all open streams to adjust their flow-control windows, resulting in quadratic CPU usage and denial of service.\n\nThis vulnerability affects all Go programs that serve or consume HTTP/2 traffic using net/http or golang.org/x/net/http2.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-78669"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2548344",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548344"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-78669",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-78669"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-78669",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78669"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/847186",
+            "url": "https://go.dev/cl/847186"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/847308",
+            "url": "https://go.dev/cl/847308"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/81742",
+            "url": "https://go.dev/issue/81742"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI",
+            "url": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs",
+            "url": "https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-6611",
+            "url": "https://pkg.go.dev/vuln/GO-2026-6611"
+          }
+        ],
+        "release_date": "2026-10-08T22:53:59.530000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-11T12:40:00+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:98794"
+          },
+          {
+            "category": "workaround",
+            "details": "In case you consume HTTP2, upgrade to a patched version of the http module.\n\nVerify:\n```\ngo version\ngo list -m golang.org/x/net\ngovulncheck ./...\n```",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames"
+      },
+      {
+        "cve": "CVE-2026-94440",
+        "cwe": {
+          "id": "CWE-770",
+          "name": "Allocation of Resources Without Limits or Throttling"
+        },
+        "discovery_date": "2026-10-08T23:01:17.316758+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2548341"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in the mime/multipart and net/textproto packages in Go. A remote attacker could exploit this vulnerability by submitting a crafted multipart form request that bypasses configured memory limits when the remaining boundary limit is small. This issue allows the application to read an arbitrarily long line into memory, leading to excessive resource consumption and a Denial of Service (DoS).",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "net/textproto: mime/multipart: golang: golang: Denial of Service via memory limit bypass in multipart form parsing",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This vulnerability is rated as having a Moderate severity for Red Hat products because, while an unauthenticated remote attacker can trigger excessive memory consumption leading to a denial of service, exploitation cannot lead to code execution or information disclosure. The issue specifically threatens Go-based services and daemons that accept and process incoming multipart HTTP form payloads. Applications built with Go that do not expose web interfaces or parse multipart request streams are unaffected by this flaw.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-94440"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2548341",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548341"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-94440",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-94440"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-94440",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94440"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/847307",
+            "url": "https://go.dev/cl/847307"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/81741",
+            "url": "https://go.dev/issue/81741"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI",
+            "url": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-6608",
+            "url": "https://pkg.go.dev/vuln/GO-2026-6608"
+          }
+        ],
+        "release_date": "2026-10-08T22:53:58.959000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-11T12:40:00+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:98794"
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Moderate"
+          }
+        ],
+        "title": "net/textproto: mime/multipart: golang: golang: Denial of Service via memory limit bypass in multipart form parsing"
+      },
+      {
+        "cve": "CVE-2026-97031",
+        "cwe": {
+          "id": "CWE-770",
+          "name": "Allocation of Resources Without Limits or Throttling"
+        },
+        "discovery_date": "2026-10-08T23:00:59.284728+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2548336"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in crypto/tls. A remote attacker can trigger this vulnerability by sending a specially crafted packet containing multiple Encrypted Client Hello (ECH) outer extension references to a server. Processing these unauthorized references leads to excessive memory consumption, causing a Denial of Service (DoS) through server crashes or unresponsiveness.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "crypto/tls: golang: crypto/tls: Denial of Service via multiple ECH outer extension references",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This vulnerability is rated as an Important severity flaw because an unauthenticated remote attacker can trigger memory exhaustion and crash server processes without requiring privileges or user interaction. Go applications that terminate TLS connections and accept Encrypted Client Hello configurations are vulnerable to resource amplification during the initial handshake. While the flaw does not facilitate arbitrary code execution or compromise data confidentiality, the resulting denial of service can disrupt critical network services.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-97031"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2548336",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548336"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-97031",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-97031"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-97031",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97031"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/847312",
+            "url": "https://go.dev/cl/847312"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/81855",
+            "url": "https://go.dev/issue/81855"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI",
+            "url": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-6607",
+            "url": "https://pkg.go.dev/vuln/GO-2026-6607"
+          }
+        ],
+        "release_date": "2026-10-08T22:53:58.775000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-11T12:40:00+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:98794"
+          },
+          {
+            "category": "workaround",
+            "details": "Mitigation for this issue is either not available or the currently available options do not meet the Red Hat Product Security criteria comprising ease of use and deployment, applicability to widespread installation base, or stability.",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "crypto/tls: golang: crypto/tls: Denial of Service via multiple ECH outer extension references"
+      },
+      {
+        "cve": "CVE-2026-111943",
+        "cwe": {
+          "id": "CWE-295",
+          "name": "Improper Certificate Validation"
+        },
+        "discovery_date": "2026-10-20T09:38:36.160000+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2556068"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in Go's crypto/x509 package. The certificate verification process fails to block trust in intermediate certificates associated with a compromised Certificate Authority (CA). A remote attacker presenting a certificate signed by these intermediate authorities can impersonate legitimate servers during secure connections. This flaw can enable an attacker to conduct a man-in-the-middle (MitM) attack to intercept or alter confidential communications.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "crypto/x509: golang: crypto/x509: Man-in-the-middle attacks via untrusted intermediate certificates",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This vulnerability is rated Important because Go applications validating TLS certificates could accept unauthorized certificates issued by distrusted intermediate Certificate Authorities, potentially compromising the integrity and confidentiality of secure network communications. Any Go-based client or server relying on standard certificate verification may be exposed to man-in-the-middle attacks if an attacker intercepts traffic using certificates derived from these intermediate keys. Exploitation requires specific network positioning and certificates generated by the untrusted intermediate authorities, limiting opportunistic widespread abuse.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+            "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-111943"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2556068",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2556068"
+          },
+          {
+            "category": "external",
+            "summary": "RHSB-2026-012",
+            "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-012"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-111943",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-111943"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-111943",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111943"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/golang/go/issues/82345",
+            "url": "https://github.com/golang/go/issues/82345"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-nuts/c/K22sG2AYnKU",
+            "url": "https://groups.google.com/g/golang-nuts/c/K22sG2AYnKU"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-6809",
+            "url": "https://pkg.go.dev/vuln/GO-2026-6809"
+          }
+        ],
+        "release_date": "2026-10-20T02:00:00+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-11T12:40:00+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:98794"
+          },
+          {
+            "category": "workaround",
+            "details": "See the security bulletin for a detailed mitigation procedure.",
+            "product_ids": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "HIGH",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "NONE",
+              "baseScore": 6.8,
+              "baseSeverity": "MEDIUM",
+              "confidentialityImpact": "HIGH",
+              "integrityImpact": "HIGH",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "REQUIRED",
+              "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N",
+              "version": "3.1"
+            },
+            "products": [
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.ppc64le",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.s390x",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.src",
+              "7Server-ELS:rhc-1:0.2.4-5.el7_9.1.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "crypto/x509: golang: crypto/x509: Man-in-the-middle attacks via untrusted intermediate certificates"
+      }
+    ],
+    "containers": {
+      "cna": {
+        "x_gcve": [
+          {
+            "vulnId": "rhsa-2026:98794",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  }
+]
