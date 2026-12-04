@@ -1,0 +1,2720 @@
+[Fri Dec  4 07:38:59 UTC 2026] Latest CVEs:
+[
+  {
+    "id": "PYSEC-2025-19",
+    "modified": "2027-07-09T15:54:00+00:00",
+    "published": "2025-03-03T19:15:34+00:00",
+    "aliases": [
+      "CVE-2025-1889",
+      "GHSA-769v-p64c-89pr"
+    ],
+    "details": "picklescan before 0.0.22 only considers standard pickle file extensions in the scope for its vulnerability scan. An attacker could craft a malicious model that uses Pickle and include a malicious pickle file with a non-standard file extension. Because the malicious pickle file inclusion is not considered as part of the scope of picklescan, the file would pass security checks and appear to be safe, when it could instead prove to be problematic.",
+    "affected": [
+      {
+        "package": {
+          "ecosystem": "PyPI",
+          "name": "picklescan",
+          "purl": "pkg:pypi/picklescan"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "0.0.22"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "0.0.1",
+          "0.0.10",
+          "0.0.11",
+          "0.0.12",
+          "0.0.13",
+          "0.0.14",
+          "0.0.15",
+          "0.0.16",
+          "0.0.17",
+          "0.0.18",
+          "0.0.19",
+          "0.0.2",
+          "0.0.20",
+          "0.0.21",
+          "0.0.3",
+          "0.0.4",
+          "0.0.5",
+          "0.0.6",
+          "0.0.7",
+          "0.0.8",
+          "0.0.9"
+        ]
+      }
+    ],
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      }
+    ],
+    "references": [
+      {
+        "type": "EVIDENCE",
+        "url": "https://sites.google.com/sonatype.com/vulnerabilities/cve-2025-1889"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://github.com/advisories/GHSA-769v-p64c-89pr"
+      }
+    ],
+    "containers": {
+      "cna": {
+        "x_gcve": [
+          {
+            "vulnId": "pysec-2025-19",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "PYSEC-2024-115",
+    "details": "A vulnerability in the GraphCypherQAChain class of langchain-ai/langchain-community version 0.2.5 allows for SQL injection through prompt injection. This vulnerability can lead to unauthorized data manipulation, data exfiltration, denial of service (DoS) by deleting all data, breaches in multi-tenant security environments, and data integrity issues. Attackers can create, update, or delete nodes and relationships without proper authorization, extract sensitive data, disrupt services, access data across different tenants, and compromise the integrity of the database.",
+    "aliases": [
+      "CVE-2024-8309",
+      "GHSA-45pg-36p6-83v9"
+    ],
+    "modified": "2027-07-09T15:45:00Z",
+    "published": "2024-11-05T16:04:14Z",
+    "references": [
+      {
+        "type": "EVIDENCE",
+        "url": "https://huntr.com/bounties/8f4ad910-7fdc-4089-8f0a-b5df5f32e7c5"
+      },
+      {
+        "type": "WEB",
+        "url": "https://huntr.com/bounties/8f4ad910-7fdc-4089-8f0a-b5df5f32e7c5"
+      },
+      {
+        "type": "FIX",
+        "url": "https://github.com/langchain-ai/langchain/commit/c2a3021bb0c5f54649d380b42a0684ca5778c255"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://github.com/advisories/GHSA-45pg-36p6-83v9"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "langchain-community",
+          "ecosystem": "PyPI",
+          "purl": "pkg:pypi/langchain-community"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0.2.0"
+              },
+              {
+                "fixed": "0.3.0"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "0.2.0",
+          "0.2.1",
+          "0.2.2",
+          "0.2.3",
+          "0.2.4",
+          "0.2.5",
+          "0.2.6",
+          "0.2.7",
+          "0.2.9",
+          "0.2.10",
+          "0.2.11",
+          "0.2.12",
+          "0.2.13",
+          "0.2.15",
+          "0.2.16",
+          "0.2.17",
+          "0.2.18",
+          "0.2.14",
+          "0.3.0.dev1",
+          "0.3.0.dev2",
+          "0.2.19"
+        ]
+      }
+    ],
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      }
+    ],
+    "containers": {
+      "cna": {
+        "x_gcve": [
+          {
+            "vulnId": "pysec-2024-115",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "document": {
+      "aggregate_severity": {
+        "namespace": "https://access.redhat.com/security/updates/classification/",
+        "text": "Important"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+        "text": "Copyright © Red Hat, Inc. All rights reserved.",
+        "tlp": {
+          "label": "WHITE",
+          "url": "https://www.first.org/tlp/"
+        }
+      },
+      "lang": "en",
+      "notes": [
+        {
+          "category": "summary",
+          "text": "An update for resteasy is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+          "title": "Topic"
+        },
+        {
+          "category": "general",
+          "text": "RESTEasy contains a JBoss project that provides frameworks to help build RESTful Web Services and RESTful Java applications. It is a fully certified and portable implementation of the JAX-RS specification.\n\nSecurity Fix(es):\n\n* resteasy-core: RESTEasy: IIOImageProvider Unbounded Image Decode (Decompression-Bomb DoS) (CVE-2026-89059)\n\n* resteasy-core: RESTEasy: CorsFilter Reflects Arbitrary Origin with Credentials under Wildcard Config (CVE-2026-89058)\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.",
+          "title": "Details"
+        },
+        {
+          "category": "legal_disclaimer",
+          "text": "This content is licensed under the Creative Commons Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/). If you distribute this content, or a modified version of it, you must provide attribution to Red Hat Inc. and provide a link to the original.",
+          "title": "Terms of Use"
+        }
+      ],
+      "publisher": {
+        "category": "vendor",
+        "contact_details": "https://access.redhat.com/security/team/contact/",
+        "issuing_authority": "Red Hat Product Security is responsible for vulnerability handling across all Red Hat products and services.",
+        "name": "Red Hat Product Security",
+        "namespace": "https://www.redhat.com"
+      },
+      "references": [
+        {
+          "category": "self",
+          "summary": "https://access.redhat.com/errata/RHSA-2026:96077",
+          "url": "https://access.redhat.com/errata/RHSA-2026:96077"
+        },
+        {
+          "category": "external",
+          "summary": "https://access.redhat.com/security/updates/classification/#important",
+          "url": "https://access.redhat.com/security/updates/classification/#important"
+        },
+        {
+          "category": "external",
+          "summary": "2519756",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2519756"
+        },
+        {
+          "category": "external",
+          "summary": "2519775",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2519775"
+        },
+        {
+          "category": "self",
+          "summary": "Canonical URL",
+          "url": "https://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_96077.json"
+        }
+      ],
+      "title": "Red Hat Security Advisory: resteasy security update",
+      "tracking": {
+        "current_release_date": "2026-12-04T07:05:11+00:00",
+        "generator": {
+          "date": "2026-12-04T07:05:11+00:00",
+          "engine": {
+            "name": "Red Hat SDEngine",
+            "version": "5.5.6"
+          }
+        },
+        "id": "RHSA-2026:96077",
+        "initial_release_date": "2026-11-09T01:47:09+00:00",
+        "revision_history": [
+          {
+            "date": "2026-11-09T01:47:09+00:00",
+            "number": "1",
+            "summary": "Initial version"
+          },
+          {
+            "date": "2026-11-09T01:47:09+00:00",
+            "number": "2",
+            "summary": "Last updated version"
+          },
+          {
+            "date": "2026-12-04T07:05:11+00:00",
+            "number": "3",
+            "summary": "Last generated version"
+          }
+        ],
+        "status": "final",
+        "version": "3"
+      }
+    },
+    "product_tree": {
+      "branches": [
+        {
+          "branches": [
+            {
+              "branches": [
+                {
+                  "category": "product_name",
+                  "name": "Red Hat Enterprise Linux AppStream E4S (v.9.2)",
+                  "product": {
+                    "name": "Red Hat Enterprise Linux AppStream E4S (v.9.2)",
+                    "product_id": "AppStream-9.2.0.Z.E4S",
+                    "product_identification_helper": {
+                      "cpe": "cpe:/a:redhat:rhel_e4s:9.2::appstream"
+                    }
+                  }
+                }
+              ],
+              "category": "product_family",
+              "name": "Red Hat Enterprise Linux"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "pki-resteasy-client-0:3.0.26-16.el9_2.1.noarch",
+                  "product": {
+                    "name": "pki-resteasy-client-0:3.0.26-16.el9_2.1.noarch",
+                    "product_id": "pki-resteasy-client-0:3.0.26-16.el9_2.1.noarch",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/pki-resteasy-client@3.0.26-16.el9_2.1?arch=noarch"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "pki-resteasy-core-0:3.0.26-16.el9_2.1.noarch",
+                  "product": {
+                    "name": "pki-resteasy-core-0:3.0.26-16.el9_2.1.noarch",
+                    "product_id": "pki-resteasy-core-0:3.0.26-16.el9_2.1.noarch",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/pki-resteasy-core@3.0.26-16.el9_2.1?arch=noarch"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "pki-resteasy-jackson2-provider-0:3.0.26-16.el9_2.1.noarch",
+                  "product": {
+                    "name": "pki-resteasy-jackson2-provider-0:3.0.26-16.el9_2.1.noarch",
+                    "product_id": "pki-resteasy-jackson2-provider-0:3.0.26-16.el9_2.1.noarch",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/pki-resteasy-jackson2-provider@3.0.26-16.el9_2.1?arch=noarch"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "noarch"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "resteasy-0:3.0.26-16.el9_2.1.src",
+                  "product": {
+                    "name": "resteasy-0:3.0.26-16.el9_2.1.src",
+                    "product_id": "resteasy-0:3.0.26-16.el9_2.1.src",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/resteasy@3.0.26-16.el9_2.1?arch=src"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "src"
+            }
+          ],
+          "category": "vendor",
+          "name": "Red Hat"
+        }
+      ],
+      "relationships": [
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "pki-resteasy-client-0:3.0.26-16.el9_2.1.noarch as a component of Red Hat Enterprise Linux AppStream E4S (v.9.2)",
+            "product_id": "AppStream-9.2.0.Z.E4S:pki-resteasy-client-0:3.0.26-16.el9_2.1.noarch"
+          },
+          "product_reference": "pki-resteasy-client-0:3.0.26-16.el9_2.1.noarch",
+          "relates_to_product_reference": "AppStream-9.2.0.Z.E4S"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "pki-resteasy-core-0:3.0.26-16.el9_2.1.noarch as a component of Red Hat Enterprise Linux AppStream E4S (v.9.2)",
+            "product_id": "AppStream-9.2.0.Z.E4S:pki-resteasy-core-0:3.0.26-16.el9_2.1.noarch"
+          },
+          "product_reference": "pki-resteasy-core-0:3.0.26-16.el9_2.1.noarch",
+          "relates_to_product_reference": "AppStream-9.2.0.Z.E4S"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "pki-resteasy-jackson2-provider-0:3.0.26-16.el9_2.1.noarch as a component of Red Hat Enterprise Linux AppStream E4S (v.9.2)",
+            "product_id": "AppStream-9.2.0.Z.E4S:pki-resteasy-jackson2-provider-0:3.0.26-16.el9_2.1.noarch"
+          },
+          "product_reference": "pki-resteasy-jackson2-provider-0:3.0.26-16.el9_2.1.noarch",
+          "relates_to_product_reference": "AppStream-9.2.0.Z.E4S"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "resteasy-0:3.0.26-16.el9_2.1.src as a component of Red Hat Enterprise Linux AppStream E4S (v.9.2)",
+            "product_id": "AppStream-9.2.0.Z.E4S:resteasy-0:3.0.26-16.el9_2.1.src"
+          },
+          "product_reference": "resteasy-0:3.0.26-16.el9_2.1.src",
+          "relates_to_product_reference": "AppStream-9.2.0.Z.E4S"
+        }
+      ]
+    },
+    "vulnerabilities": [
+      {
+        "acknowledgments": [
+          {
+            "names": [
+              "Yu Bao"
+            ],
+            "organization": "PayPal Cyber Security Team"
+          }
+        ],
+        "cve": "CVE-2026-89058",
+        "cwe": {
+          "id": "CWE-346",
+          "name": "Origin Validation Error"
+        },
+        "discovery_date": "2026-08-19T17:06:00.368000+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2519775"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in RESTEasy's CorsFilter, which, when configured to allow all origins (\"*\"), reflects the request's Origin header back in the Access-Control-Allow-Origin response together with Access-Control-Allow-Credentials: true. This permissive cross-origin policy allows a malicious website to make credentialed cross-origin requests and read authenticated responses from a victim's session, resulting in a loss of confidentiality.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "resteasy-core: RESTEasy: CorsFilter Reflects Arbitrary Origin with Credentials under Wildcard Config",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "AppStream-9.2.0.Z.E4S:pki-resteasy-client-0:3.0.26-16.el9_2.1.noarch",
+            "AppStream-9.2.0.Z.E4S:pki-resteasy-core-0:3.0.26-16.el9_2.1.noarch",
+            "AppStream-9.2.0.Z.E4S:pki-resteasy-jackson2-provider-0:3.0.26-16.el9_2.1.noarch",
+            "AppStream-9.2.0.Z.E4S:resteasy-0:3.0.26-16.el9_2.1.src"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-89058"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2519775",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2519775"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-89058",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-89058"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-89058",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89058"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/resteasy/resteasy/commit/efeb2b7",
+            "url": "https://github.com/resteasy/resteasy/commit/efeb2b7"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/resteasy/resteasy/security/advisories/GHSA-972r-f3fv-whm3",
+            "url": "https://github.com/resteasy/resteasy/security/advisories/GHSA-972r-f3fv-whm3"
+          }
+        ],
+        "release_date": "2026-09-17T14:00:00+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-09T01:47:09+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "AppStream-9.2.0.Z.E4S:pki-resteasy-client-0:3.0.26-16.el9_2.1.noarch",
+              "AppStream-9.2.0.Z.E4S:pki-resteasy-core-0:3.0.26-16.el9_2.1.noarch",
+              "AppStream-9.2.0.Z.E4S:pki-resteasy-jackson2-provider-0:3.0.26-16.el9_2.1.noarch",
+              "AppStream-9.2.0.Z.E4S:resteasy-0:3.0.26-16.el9_2.1.src"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:96077"
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "NONE",
+              "baseScore": 7.4,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "HIGH",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "CHANGED",
+              "userInteraction": "REQUIRED",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:N/A:N",
+              "version": "3.1"
+            },
+            "products": [
+              "AppStream-9.2.0.Z.E4S:pki-resteasy-client-0:3.0.26-16.el9_2.1.noarch",
+              "AppStream-9.2.0.Z.E4S:pki-resteasy-core-0:3.0.26-16.el9_2.1.noarch",
+              "AppStream-9.2.0.Z.E4S:pki-resteasy-jackson2-provider-0:3.0.26-16.el9_2.1.noarch",
+              "AppStream-9.2.0.Z.E4S:resteasy-0:3.0.26-16.el9_2.1.src"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Moderate"
+          }
+        ],
+        "title": "resteasy-core: RESTEasy: CorsFilter Reflects Arbitrary Origin with Credentials under Wildcard Config"
+      },
+      {
+        "acknowledgments": [
+          {
+            "names": [
+              "Yu Bao"
+            ],
+            "organization": "PayPal Cyber Security Team"
+          }
+        ],
+        "cve": "CVE-2026-89059",
+        "cwe": {
+          "id": "CWE-409",
+          "name": "Improper Handling of Highly Compressed Data (Data Amplification)"
+        },
+        "discovery_date": "2026-08-19T16:21:31.345000+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2519756"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in RESTEasy's IIOImageProvider, which decodes attacker-supplied image request bodies without enforcing any limit on the declared image dimensions or pixel count. A remote, unauthenticated attacker can send a small crafted image declaring enormous dimensions to trigger a very large memory allocation, exhausting the JVM heap and resulting in a denial of service.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "resteasy-core: RESTEasy: IIOImageProvider Unbounded Image Decode (Decompression-Bomb DoS)",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This vulnerability is rated as Important severity because an unauthenticated remote caller can trigger complete service disruption across affected Java virtual machines with minimal network traffic. While RESTEasy is widely integrated into Red Hat enterprise runtimes, exploitation is restricted to application endpoints explicitly configured to ingest image MIME types using the Java Image I/O provider. Deployments that do not expose REST endpoints binding IIOImage or handling arbitrary image uploads are not susceptible to this denial of service.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "AppStream-9.2.0.Z.E4S:pki-resteasy-client-0:3.0.26-16.el9_2.1.noarch",
+            "AppStream-9.2.0.Z.E4S:pki-resteasy-core-0:3.0.26-16.el9_2.1.noarch",
+            "AppStream-9.2.0.Z.E4S:pki-resteasy-jackson2-provider-0:3.0.26-16.el9_2.1.noarch",
+            "AppStream-9.2.0.Z.E4S:resteasy-0:3.0.26-16.el9_2.1.src"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-89059"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2519756",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2519756"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-89059",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-89059"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-89059",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89059"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/resteasy/resteasy/commit/7c7e6b37c8b2451a37aed9cdc6978b447456bacb",
+            "url": "https://github.com/resteasy/resteasy/commit/7c7e6b37c8b2451a37aed9cdc6978b447456bacb"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/resteasy/resteasy/security/advisories/GHSA-m4pc-7gc7-9vw2",
+            "url": "https://github.com/resteasy/resteasy/security/advisories/GHSA-m4pc-7gc7-9vw2"
+          }
+        ],
+        "release_date": "2026-09-17T14:00:00+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-09T01:47:09+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "AppStream-9.2.0.Z.E4S:pki-resteasy-client-0:3.0.26-16.el9_2.1.noarch",
+              "AppStream-9.2.0.Z.E4S:pki-resteasy-core-0:3.0.26-16.el9_2.1.noarch",
+              "AppStream-9.2.0.Z.E4S:pki-resteasy-jackson2-provider-0:3.0.26-16.el9_2.1.noarch",
+              "AppStream-9.2.0.Z.E4S:resteasy-0:3.0.26-16.el9_2.1.src"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:96077"
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "AppStream-9.2.0.Z.E4S:pki-resteasy-client-0:3.0.26-16.el9_2.1.noarch",
+              "AppStream-9.2.0.Z.E4S:pki-resteasy-core-0:3.0.26-16.el9_2.1.noarch",
+              "AppStream-9.2.0.Z.E4S:pki-resteasy-jackson2-provider-0:3.0.26-16.el9_2.1.noarch",
+              "AppStream-9.2.0.Z.E4S:resteasy-0:3.0.26-16.el9_2.1.src"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "resteasy-core: RESTEasy: IIOImageProvider Unbounded Image Decode (Decompression-Bomb DoS)"
+      }
+    ],
+    "containers": {
+      "cna": {
+        "x_gcve": [
+          {
+            "vulnId": "rhsa-2026:96077",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "document": {
+      "aggregate_severity": {
+        "namespace": "https://access.redhat.com/security/updates/classification/",
+        "text": "Important"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+        "text": "Copyright © Red Hat, Inc. All rights reserved.",
+        "tlp": {
+          "label": "WHITE",
+          "url": "https://www.first.org/tlp/"
+        }
+      },
+      "lang": "en",
+      "notes": [
+        {
+          "category": "summary",
+          "text": "An update for dogtag-pki is now available for Red Hat Enterprise Linux 10.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+          "title": "Topic"
+        },
+        {
+          "category": "general",
+          "text": "IdM PKI is an enterprise software system designed to manage enterprise Public Key Infrastructure deployments.  IdM PKI consists of the following components: \n  * Certificate Authority (CA)\n  * Key Recovery Authority (KRA)\n  * Online Certificate Status Protocol (OCSP) Manager\n  * Token Key Service (TKS)\n  * Token Processing Service (TPS)\n  * Automatic Certificate Management Environment (ACME) Responder\n  * Enrollment over Secure Transport (EST) Responder\n\nSecurity Fix(es):\n\n* resteasy-core: RESTEasy: IIOImageProvider Unbounded Image Decode (Decompression-Bomb DoS) (CVE-2026-89059)\n\n* resteasy-core: RESTEasy: CorsFilter Reflects Arbitrary Origin with Credentials under Wildcard Config (CVE-2026-89058)\n\n* com.fasterxml.jackson/jackson-core: tools.jackson.core/jackson-core: Jackson-core: Denial of Service via regular expression backtracking (CVE-2026-89407)\n\n* com.fasterxml.jackson.core/jackson-core: Jackson-core: Denial of Service via unbounded StringBuilder growth during malformed token processing (CVE-2026-89425)\n\n* com.fasterxml.jackson.core/jackson-databind: tools.jackson.core:jackson-databind: Jackson-databind: Denial of Service via quadratic forward-reference completion (CVE-2026-91777)\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.",
+          "title": "Details"
+        },
+        {
+          "category": "legal_disclaimer",
+          "text": "This content is licensed under the Creative Commons Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/). If you distribute this content, or a modified version of it, you must provide attribution to Red Hat Inc. and provide a link to the original.",
+          "title": "Terms of Use"
+        }
+      ],
+      "publisher": {
+        "category": "vendor",
+        "contact_details": "https://access.redhat.com/security/team/contact/",
+        "issuing_authority": "Red Hat Product Security is responsible for vulnerability handling across all Red Hat products and services.",
+        "name": "Red Hat Product Security",
+        "namespace": "https://www.redhat.com"
+      },
+      "references": [
+        {
+          "category": "self",
+          "summary": "https://access.redhat.com/errata/RHSA-2026:98606",
+          "url": "https://access.redhat.com/errata/RHSA-2026:98606"
+        },
+        {
+          "category": "external",
+          "summary": "https://access.redhat.com/security/updates/classification/#important",
+          "url": "https://access.redhat.com/security/updates/classification/#important"
+        },
+        {
+          "category": "external",
+          "summary": "2519756",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2519756"
+        },
+        {
+          "category": "external",
+          "summary": "2519775",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2519775"
+        },
+        {
+          "category": "external",
+          "summary": "2538720",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2538720"
+        },
+        {
+          "category": "external",
+          "summary": "2539084",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2539084"
+        },
+        {
+          "category": "external",
+          "summary": "2539085",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2539085"
+        },
+        {
+          "category": "self",
+          "summary": "Canonical URL",
+          "url": "https://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_98606.json"
+        }
+      ],
+      "title": "Red Hat Security Advisory: dogtag-pki security update",
+      "tracking": {
+        "current_release_date": "2026-12-04T07:05:10+00:00",
+        "generator": {
+          "date": "2026-12-04T07:05:10+00:00",
+          "engine": {
+            "name": "Red Hat SDEngine",
+            "version": "5.5.6"
+          }
+        },
+        "id": "RHSA-2026:98606",
+        "initial_release_date": "2026-11-11T11:36:09+00:00",
+        "revision_history": [
+          {
+            "date": "2026-11-11T11:36:09+00:00",
+            "number": "1",
+            "summary": "Initial version"
+          },
+          {
+            "date": "2026-11-11T11:36:09+00:00",
+            "number": "2",
+            "summary": "Last updated version"
+          },
+          {
+            "date": "2026-12-04T07:05:10+00:00",
+            "number": "3",
+            "summary": "Last generated version"
+          }
+        ],
+        "status": "final",
+        "version": "3"
+      }
+    },
+    "product_tree": {
+      "branches": [
+        {
+          "branches": [
+            {
+              "branches": [
+                {
+                  "category": "product_name",
+                  "name": "Red Hat Enterprise Linux AppStream (v. 10)",
+                  "product": {
+                    "name": "Red Hat Enterprise Linux AppStream (v. 10)",
+                    "product_id": "AppStream-10.3.Z",
+                    "product_identification_helper": {
+                      "cpe": "cpe:/o:redhat:enterprise_linux:10.3"
+                    }
+                  }
+                }
+              ],
+              "category": "product_family",
+              "name": "Red Hat Enterprise Linux"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "dogtag-pki-0:11.9.0-9.el10_3.1.src",
+                  "product": {
+                    "name": "dogtag-pki-0:11.9.0-9.el10_3.1.src",
+                    "product_id": "dogtag-pki-0:11.9.0-9.el10_3.1.src",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/dogtag-pki@11.9.0-9.el10_3.1?arch=src"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "src"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "idm-pki-acme-0:11.9.0-9.el10_3.1.noarch",
+                  "product": {
+                    "name": "idm-pki-acme-0:11.9.0-9.el10_3.1.noarch",
+                    "product_id": "idm-pki-acme-0:11.9.0-9.el10_3.1.noarch",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/idm-pki-acme@11.9.0-9.el10_3.1?arch=noarch"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "idm-pki-base-0:11.9.0-9.el10_3.1.noarch",
+                  "product": {
+                    "name": "idm-pki-base-0:11.9.0-9.el10_3.1.noarch",
+                    "product_id": "idm-pki-base-0:11.9.0-9.el10_3.1.noarch",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/idm-pki-base@11.9.0-9.el10_3.1?arch=noarch"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "idm-pki-ca-0:11.9.0-9.el10_3.1.noarch",
+                  "product": {
+                    "name": "idm-pki-ca-0:11.9.0-9.el10_3.1.noarch",
+                    "product_id": "idm-pki-ca-0:11.9.0-9.el10_3.1.noarch",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/idm-pki-ca@11.9.0-9.el10_3.1?arch=noarch"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "idm-pki-java-0:11.9.0-9.el10_3.1.noarch",
+                  "product": {
+                    "name": "idm-pki-java-0:11.9.0-9.el10_3.1.noarch",
+                    "product_id": "idm-pki-java-0:11.9.0-9.el10_3.1.noarch",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/idm-pki-java@11.9.0-9.el10_3.1?arch=noarch"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "idm-pki-kra-0:11.9.0-9.el10_3.1.noarch",
+                  "product": {
+                    "name": "idm-pki-kra-0:11.9.0-9.el10_3.1.noarch",
+                    "product_id": "idm-pki-kra-0:11.9.0-9.el10_3.1.noarch",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/idm-pki-kra@11.9.0-9.el10_3.1?arch=noarch"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "idm-pki-server-0:11.9.0-9.el10_3.1.noarch",
+                  "product": {
+                    "name": "idm-pki-server-0:11.9.0-9.el10_3.1.noarch",
+                    "product_id": "idm-pki-server-0:11.9.0-9.el10_3.1.noarch",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/idm-pki-server@11.9.0-9.el10_3.1?arch=noarch"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "python3-idm-pki-0:11.9.0-9.el10_3.1.noarch",
+                  "product": {
+                    "name": "python3-idm-pki-0:11.9.0-9.el10_3.1.noarch",
+                    "product_id": "python3-idm-pki-0:11.9.0-9.el10_3.1.noarch",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/python3-idm-pki@11.9.0-9.el10_3.1?arch=noarch"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "noarch"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "idm-pki-tools-0:11.9.0-9.el10_3.1.s390x",
+                  "product": {
+                    "name": "idm-pki-tools-0:11.9.0-9.el10_3.1.s390x",
+                    "product_id": "idm-pki-tools-0:11.9.0-9.el10_3.1.s390x",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/idm-pki-tools@11.9.0-9.el10_3.1?arch=s390x"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.s390x",
+                  "product": {
+                    "name": "dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.s390x",
+                    "product_id": "dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.s390x",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/dogtag-pki-debugsource@11.9.0-9.el10_3.1?arch=s390x"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.s390x",
+                  "product": {
+                    "name": "idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.s390x",
+                    "product_id": "idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.s390x",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/idm-pki-tools-debuginfo@11.9.0-9.el10_3.1?arch=s390x"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "s390x"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "idm-pki-tools-0:11.9.0-9.el10_3.1.x86_64",
+                  "product": {
+                    "name": "idm-pki-tools-0:11.9.0-9.el10_3.1.x86_64",
+                    "product_id": "idm-pki-tools-0:11.9.0-9.el10_3.1.x86_64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/idm-pki-tools@11.9.0-9.el10_3.1?arch=x86_64"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.x86_64",
+                  "product": {
+                    "name": "dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.x86_64",
+                    "product_id": "dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.x86_64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/dogtag-pki-debugsource@11.9.0-9.el10_3.1?arch=x86_64"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.x86_64",
+                  "product": {
+                    "name": "idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.x86_64",
+                    "product_id": "idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.x86_64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/idm-pki-tools-debuginfo@11.9.0-9.el10_3.1?arch=x86_64"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "x86_64"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "idm-pki-tools-0:11.9.0-9.el10_3.1.aarch64",
+                  "product": {
+                    "name": "idm-pki-tools-0:11.9.0-9.el10_3.1.aarch64",
+                    "product_id": "idm-pki-tools-0:11.9.0-9.el10_3.1.aarch64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/idm-pki-tools@11.9.0-9.el10_3.1?arch=aarch64"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.aarch64",
+                  "product": {
+                    "name": "dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.aarch64",
+                    "product_id": "dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.aarch64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/dogtag-pki-debugsource@11.9.0-9.el10_3.1?arch=aarch64"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.aarch64",
+                  "product": {
+                    "name": "idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.aarch64",
+                    "product_id": "idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.aarch64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/idm-pki-tools-debuginfo@11.9.0-9.el10_3.1?arch=aarch64"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "aarch64"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "idm-pki-tools-0:11.9.0-9.el10_3.1.ppc64le",
+                  "product": {
+                    "name": "idm-pki-tools-0:11.9.0-9.el10_3.1.ppc64le",
+                    "product_id": "idm-pki-tools-0:11.9.0-9.el10_3.1.ppc64le",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/idm-pki-tools@11.9.0-9.el10_3.1?arch=ppc64le"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.ppc64le",
+                  "product": {
+                    "name": "dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.ppc64le",
+                    "product_id": "dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.ppc64le",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/dogtag-pki-debugsource@11.9.0-9.el10_3.1?arch=ppc64le"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.ppc64le",
+                  "product": {
+                    "name": "idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.ppc64le",
+                    "product_id": "idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.ppc64le",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/idm-pki-tools-debuginfo@11.9.0-9.el10_3.1?arch=ppc64le"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "ppc64le"
+            }
+          ],
+          "category": "vendor",
+          "name": "Red Hat"
+        }
+      ],
+      "relationships": [
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "dogtag-pki-0:11.9.0-9.el10_3.1.src as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.3.Z:dogtag-pki-0:11.9.0-9.el10_3.1.src"
+          },
+          "product_reference": "dogtag-pki-0:11.9.0-9.el10_3.1.src",
+          "relates_to_product_reference": "AppStream-10.3.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.aarch64 as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.aarch64"
+          },
+          "product_reference": "dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.aarch64",
+          "relates_to_product_reference": "AppStream-10.3.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.ppc64le as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.ppc64le"
+          },
+          "product_reference": "dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.ppc64le",
+          "relates_to_product_reference": "AppStream-10.3.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.s390x as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.s390x"
+          },
+          "product_reference": "dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.s390x",
+          "relates_to_product_reference": "AppStream-10.3.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.x86_64 as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.x86_64"
+          },
+          "product_reference": "dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.x86_64",
+          "relates_to_product_reference": "AppStream-10.3.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "idm-pki-acme-0:11.9.0-9.el10_3.1.noarch as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.3.Z:idm-pki-acme-0:11.9.0-9.el10_3.1.noarch"
+          },
+          "product_reference": "idm-pki-acme-0:11.9.0-9.el10_3.1.noarch",
+          "relates_to_product_reference": "AppStream-10.3.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "idm-pki-base-0:11.9.0-9.el10_3.1.noarch as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.3.Z:idm-pki-base-0:11.9.0-9.el10_3.1.noarch"
+          },
+          "product_reference": "idm-pki-base-0:11.9.0-9.el10_3.1.noarch",
+          "relates_to_product_reference": "AppStream-10.3.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "idm-pki-ca-0:11.9.0-9.el10_3.1.noarch as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.3.Z:idm-pki-ca-0:11.9.0-9.el10_3.1.noarch"
+          },
+          "product_reference": "idm-pki-ca-0:11.9.0-9.el10_3.1.noarch",
+          "relates_to_product_reference": "AppStream-10.3.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "idm-pki-java-0:11.9.0-9.el10_3.1.noarch as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.3.Z:idm-pki-java-0:11.9.0-9.el10_3.1.noarch"
+          },
+          "product_reference": "idm-pki-java-0:11.9.0-9.el10_3.1.noarch",
+          "relates_to_product_reference": "AppStream-10.3.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "idm-pki-kra-0:11.9.0-9.el10_3.1.noarch as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.3.Z:idm-pki-kra-0:11.9.0-9.el10_3.1.noarch"
+          },
+          "product_reference": "idm-pki-kra-0:11.9.0-9.el10_3.1.noarch",
+          "relates_to_product_reference": "AppStream-10.3.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "idm-pki-server-0:11.9.0-9.el10_3.1.noarch as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.3.Z:idm-pki-server-0:11.9.0-9.el10_3.1.noarch"
+          },
+          "product_reference": "idm-pki-server-0:11.9.0-9.el10_3.1.noarch",
+          "relates_to_product_reference": "AppStream-10.3.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "idm-pki-tools-0:11.9.0-9.el10_3.1.aarch64 as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.aarch64"
+          },
+          "product_reference": "idm-pki-tools-0:11.9.0-9.el10_3.1.aarch64",
+          "relates_to_product_reference": "AppStream-10.3.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "idm-pki-tools-0:11.9.0-9.el10_3.1.ppc64le as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.ppc64le"
+          },
+          "product_reference": "idm-pki-tools-0:11.9.0-9.el10_3.1.ppc64le",
+          "relates_to_product_reference": "AppStream-10.3.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "idm-pki-tools-0:11.9.0-9.el10_3.1.s390x as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.s390x"
+          },
+          "product_reference": "idm-pki-tools-0:11.9.0-9.el10_3.1.s390x",
+          "relates_to_product_reference": "AppStream-10.3.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "idm-pki-tools-0:11.9.0-9.el10_3.1.x86_64 as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.x86_64"
+          },
+          "product_reference": "idm-pki-tools-0:11.9.0-9.el10_3.1.x86_64",
+          "relates_to_product_reference": "AppStream-10.3.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.aarch64 as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.aarch64"
+          },
+          "product_reference": "idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.aarch64",
+          "relates_to_product_reference": "AppStream-10.3.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.ppc64le as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.ppc64le"
+          },
+          "product_reference": "idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.ppc64le",
+          "relates_to_product_reference": "AppStream-10.3.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.s390x as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.s390x"
+          },
+          "product_reference": "idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.s390x",
+          "relates_to_product_reference": "AppStream-10.3.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.x86_64 as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.x86_64"
+          },
+          "product_reference": "idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.x86_64",
+          "relates_to_product_reference": "AppStream-10.3.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "python3-idm-pki-0:11.9.0-9.el10_3.1.noarch as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.3.Z:python3-idm-pki-0:11.9.0-9.el10_3.1.noarch"
+          },
+          "product_reference": "python3-idm-pki-0:11.9.0-9.el10_3.1.noarch",
+          "relates_to_product_reference": "AppStream-10.3.Z"
+        }
+      ]
+    },
+    "vulnerabilities": [
+      {
+        "acknowledgments": [
+          {
+            "names": [
+              "Yu Bao"
+            ],
+            "organization": "PayPal Cyber Security Team"
+          }
+        ],
+        "cve": "CVE-2026-89058",
+        "cwe": {
+          "id": "CWE-346",
+          "name": "Origin Validation Error"
+        },
+        "discovery_date": "2026-08-19T17:06:00.368000+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2519775"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in RESTEasy's CorsFilter, which, when configured to allow all origins (\"*\"), reflects the request's Origin header back in the Access-Control-Allow-Origin response together with Access-Control-Allow-Credentials: true. This permissive cross-origin policy allows a malicious website to make credentialed cross-origin requests and read authenticated responses from a victim's session, resulting in a loss of confidentiality.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "resteasy-core: RESTEasy: CorsFilter Reflects Arbitrary Origin with Credentials under Wildcard Config",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "AppStream-10.3.Z:dogtag-pki-0:11.9.0-9.el10_3.1.src",
+            "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.aarch64",
+            "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.ppc64le",
+            "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.s390x",
+            "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.x86_64",
+            "AppStream-10.3.Z:idm-pki-acme-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-base-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-ca-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-java-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-kra-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-server-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.aarch64",
+            "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.ppc64le",
+            "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.s390x",
+            "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.x86_64",
+            "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.aarch64",
+            "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.ppc64le",
+            "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.s390x",
+            "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.x86_64",
+            "AppStream-10.3.Z:python3-idm-pki-0:11.9.0-9.el10_3.1.noarch"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-89058"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2519775",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2519775"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-89058",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-89058"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-89058",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89058"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/resteasy/resteasy/commit/efeb2b7",
+            "url": "https://github.com/resteasy/resteasy/commit/efeb2b7"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/resteasy/resteasy/security/advisories/GHSA-972r-f3fv-whm3",
+            "url": "https://github.com/resteasy/resteasy/security/advisories/GHSA-972r-f3fv-whm3"
+          }
+        ],
+        "release_date": "2026-09-17T14:00:00+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-11T11:36:09+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "AppStream-10.3.Z:dogtag-pki-0:11.9.0-9.el10_3.1.src",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:idm-pki-acme-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-base-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-ca-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-java-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-kra-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-server-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:python3-idm-pki-0:11.9.0-9.el10_3.1.noarch"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:98606"
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "NONE",
+              "baseScore": 7.4,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "HIGH",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "CHANGED",
+              "userInteraction": "REQUIRED",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:N/A:N",
+              "version": "3.1"
+            },
+            "products": [
+              "AppStream-10.3.Z:dogtag-pki-0:11.9.0-9.el10_3.1.src",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:idm-pki-acme-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-base-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-ca-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-java-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-kra-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-server-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:python3-idm-pki-0:11.9.0-9.el10_3.1.noarch"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Moderate"
+          }
+        ],
+        "title": "resteasy-core: RESTEasy: CorsFilter Reflects Arbitrary Origin with Credentials under Wildcard Config"
+      },
+      {
+        "acknowledgments": [
+          {
+            "names": [
+              "Yu Bao"
+            ],
+            "organization": "PayPal Cyber Security Team"
+          }
+        ],
+        "cve": "CVE-2026-89059",
+        "cwe": {
+          "id": "CWE-409",
+          "name": "Improper Handling of Highly Compressed Data (Data Amplification)"
+        },
+        "discovery_date": "2026-08-19T16:21:31.345000+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2519756"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in RESTEasy's IIOImageProvider, which decodes attacker-supplied image request bodies without enforcing any limit on the declared image dimensions or pixel count. A remote, unauthenticated attacker can send a small crafted image declaring enormous dimensions to trigger a very large memory allocation, exhausting the JVM heap and resulting in a denial of service.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "resteasy-core: RESTEasy: IIOImageProvider Unbounded Image Decode (Decompression-Bomb DoS)",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This vulnerability is rated as Important severity because an unauthenticated remote caller can trigger complete service disruption across affected Java virtual machines with minimal network traffic. While RESTEasy is widely integrated into Red Hat enterprise runtimes, exploitation is restricted to application endpoints explicitly configured to ingest image MIME types using the Java Image I/O provider. Deployments that do not expose REST endpoints binding IIOImage or handling arbitrary image uploads are not susceptible to this denial of service.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "AppStream-10.3.Z:dogtag-pki-0:11.9.0-9.el10_3.1.src",
+            "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.aarch64",
+            "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.ppc64le",
+            "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.s390x",
+            "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.x86_64",
+            "AppStream-10.3.Z:idm-pki-acme-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-base-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-ca-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-java-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-kra-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-server-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.aarch64",
+            "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.ppc64le",
+            "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.s390x",
+            "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.x86_64",
+            "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.aarch64",
+            "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.ppc64le",
+            "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.s390x",
+            "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.x86_64",
+            "AppStream-10.3.Z:python3-idm-pki-0:11.9.0-9.el10_3.1.noarch"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-89059"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2519756",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2519756"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-89059",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-89059"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-89059",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89059"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/resteasy/resteasy/commit/7c7e6b37c8b2451a37aed9cdc6978b447456bacb",
+            "url": "https://github.com/resteasy/resteasy/commit/7c7e6b37c8b2451a37aed9cdc6978b447456bacb"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/resteasy/resteasy/security/advisories/GHSA-m4pc-7gc7-9vw2",
+            "url": "https://github.com/resteasy/resteasy/security/advisories/GHSA-m4pc-7gc7-9vw2"
+          }
+        ],
+        "release_date": "2026-09-17T14:00:00+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-11T11:36:09+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "AppStream-10.3.Z:dogtag-pki-0:11.9.0-9.el10_3.1.src",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:idm-pki-acme-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-base-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-ca-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-java-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-kra-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-server-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:python3-idm-pki-0:11.9.0-9.el10_3.1.noarch"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:98606"
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "AppStream-10.3.Z:dogtag-pki-0:11.9.0-9.el10_3.1.src",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:idm-pki-acme-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-base-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-ca-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-java-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-kra-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-server-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:python3-idm-pki-0:11.9.0-9.el10_3.1.noarch"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "resteasy-core: RESTEasy: IIOImageProvider Unbounded Image Decode (Decompression-Bomb DoS)"
+      },
+      {
+        "cve": "CVE-2026-89407",
+        "cwe": {
+          "id": "CWE-1333",
+          "name": "Inefficient Regular Expression Complexity"
+        },
+        "discovery_date": "2026-09-22T20:07:47.987231+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2538720"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in jackson-core. An attacker can supply specially crafted JSON that, when deserialized into a numeric target type, triggers a Regular expression Denial of Service (ReDoS) vulnerability. This occurs due to quadratic backtracking in the NumberInput.looksLikeValidNumber() method's PATTERN_FLOAT regular expression. A small number of concurrent requests with a long input string can exhaust a server's request-handling thread pool, leading to a Denial of Service (DoS).",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "com.fasterxml.jackson/jackson-core: tools.jackson.core/jackson-core: Jackson-core: Denial of Service via regular expression backtracking",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This vulnerability is rated as Moderate impact because while remote actors can induce CPU starvation to trigger a denial of service, the issue affects availability only without granting unauthorized access or data tampering capabilities. In Red Hat environments, exposure depends on services deserializing untrusted JSON payloads into numeric Java object types where default string coercion occurs. Older releases packaging jackson-core versions prior to 2.17.0 do not include the vulnerable pattern matching logic and are unaffected.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "AppStream-10.3.Z:dogtag-pki-0:11.9.0-9.el10_3.1.src",
+            "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.aarch64",
+            "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.ppc64le",
+            "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.s390x",
+            "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.x86_64",
+            "AppStream-10.3.Z:idm-pki-acme-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-base-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-ca-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-java-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-kra-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-server-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.aarch64",
+            "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.ppc64le",
+            "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.s390x",
+            "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.x86_64",
+            "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.aarch64",
+            "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.ppc64le",
+            "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.s390x",
+            "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.x86_64",
+            "AppStream-10.3.Z:python3-idm-pki-0:11.9.0-9.el10_3.1.noarch"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-89407"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2538720",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2538720"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-89407",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-89407"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-89407",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89407"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/FasterXML/jackson-core/issues/1649",
+            "url": "https://github.com/FasterXML/jackson-core/issues/1649"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/FasterXML/jackson-core/pull/1650",
+            "url": "https://github.com/FasterXML/jackson-core/pull/1650"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/FasterXML/jackson-core/pull/1701",
+            "url": "https://github.com/FasterXML/jackson-core/pull/1701"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/FasterXML/jackson-core/security/advisories/GHSA-p6pp-m3f8-5c89",
+            "url": "https://github.com/FasterXML/jackson-core/security/advisories/GHSA-p6pp-m3f8-5c89"
+          }
+        ],
+        "release_date": "2026-09-22T14:53:20.999000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-11T11:36:09+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "AppStream-10.3.Z:dogtag-pki-0:11.9.0-9.el10_3.1.src",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:idm-pki-acme-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-base-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-ca-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-java-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-kra-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-server-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:python3-idm-pki-0:11.9.0-9.el10_3.1.noarch"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:98606"
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "HIGH",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 5.9,
+              "baseSeverity": "MEDIUM",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "AppStream-10.3.Z:dogtag-pki-0:11.9.0-9.el10_3.1.src",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:idm-pki-acme-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-base-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-ca-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-java-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-kra-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-server-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:python3-idm-pki-0:11.9.0-9.el10_3.1.noarch"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Moderate"
+          }
+        ],
+        "title": "com.fasterxml.jackson/jackson-core: tools.jackson.core/jackson-core: Jackson-core: Denial of Service via regular expression backtracking"
+      },
+      {
+        "cve": "CVE-2026-89425",
+        "cwe": {
+          "id": "CWE-1050",
+          "name": "Excessive Platform Resource Consumption within a Loop"
+        },
+        "discovery_date": "2026-09-23T02:30:57.997196+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2539084"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in FasterXML jackson-core. This vulnerability allows a remote attacker to cause a Denial of Service (DoS) by providing a specially crafted, malformed token to the JsonFactory.createParser(DataInput) method. The UTF8DataInputJsonParser component, responsible for handling DataInput sources, does not properly limit the size of the error message generated for invalid tokens. This unbounded growth of the StringBuilder can consume excessive memory, leading to an OutOfMemoryError and crashing the Java Virtual Machine (JVM).",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "com.fasterxml.jackson.core/jackson-core: Jackson-core: Denial of Service via unbounded StringBuilder growth during malformed token processing",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "A denial of service flaw exists in FasterXML jackson-core where processing malformed JSON tokens from a DataInput source can lead to unbounded memory allocation. This vulnerability can exhaust system resources, causing a Java Virtual Machine (JVM) crash and impacting the availability of services that utilize the affected JsonFactory.createParser(DataInput) method with untrusted input.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "AppStream-10.3.Z:dogtag-pki-0:11.9.0-9.el10_3.1.src",
+            "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.aarch64",
+            "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.ppc64le",
+            "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.s390x",
+            "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.x86_64",
+            "AppStream-10.3.Z:idm-pki-acme-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-base-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-ca-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-java-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-kra-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-server-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.aarch64",
+            "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.ppc64le",
+            "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.s390x",
+            "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.x86_64",
+            "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.aarch64",
+            "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.ppc64le",
+            "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.s390x",
+            "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.x86_64",
+            "AppStream-10.3.Z:python3-idm-pki-0:11.9.0-9.el10_3.1.noarch"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-89425"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2539084",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2539084"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-89425",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-89425"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-89425",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89425"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/FasterXML/jackson-core/pull/1698",
+            "url": "https://github.com/FasterXML/jackson-core/pull/1698"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/FasterXML/jackson-core/security/advisories/GHSA-7hhh-6rmp-j9qf",
+            "url": "https://github.com/FasterXML/jackson-core/security/advisories/GHSA-7hhh-6rmp-j9qf"
+          }
+        ],
+        "release_date": "2026-09-23T02:06:10.571000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-11T11:36:09+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "AppStream-10.3.Z:dogtag-pki-0:11.9.0-9.el10_3.1.src",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:idm-pki-acme-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-base-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-ca-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-java-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-kra-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-server-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:python3-idm-pki-0:11.9.0-9.el10_3.1.noarch"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:98606"
+          },
+          {
+            "category": "workaround",
+            "details": "Mitigation for this issue is either not available or the currently available options do not meet the Red Hat Product Security criteria comprising ease of use and deployment, applicability to widespread installation base, or stability.",
+            "product_ids": [
+              "AppStream-10.3.Z:dogtag-pki-0:11.9.0-9.el10_3.1.src",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:idm-pki-acme-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-base-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-ca-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-java-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-kra-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-server-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:python3-idm-pki-0:11.9.0-9.el10_3.1.noarch"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "AppStream-10.3.Z:dogtag-pki-0:11.9.0-9.el10_3.1.src",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:idm-pki-acme-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-base-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-ca-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-java-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-kra-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-server-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:python3-idm-pki-0:11.9.0-9.el10_3.1.noarch"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "com.fasterxml.jackson.core/jackson-core: Jackson-core: Denial of Service via unbounded StringBuilder growth during malformed token processing"
+      },
+      {
+        "cve": "CVE-2026-91777",
+        "cwe": {
+          "id": "CWE-606",
+          "name": "Unchecked Input for Loop Condition"
+        },
+        "discovery_date": "2026-09-23T02:31:01.024251+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2539085"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in FasterXML jackson-databind. This vulnerability allows a remote attacker to cause a Denial of Service (DoS) by providing specially crafted JSON input to an application that deserializes it into an identity-enabled collection or map. The flaw occurs due to inefficient processing of forward-references, where the system performs a quadratic amount of work for linearly growing input, leading to excessive CPU consumption.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "com.fasterxml.jackson.core/jackson-databind: tools.jackson.core:jackson-databind: Jackson-databind: Denial of Service via quadratic forward-reference completion",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "A flaw was found in jackson-databind. Forward-reference completion for `@JsonIdentityInfo` object IDs in `CollectionDeserializer.CollectionReferringAccumulator.resolveForwardReference()` and the equivalent implementation in `MapDeserializer` performs a linear scan of the pending-reference accumulator for every resolved ID.\n\nWhen a document creates unresolved object-ID references in an identity-enabled collection or map and then defines those IDs in reverse order, completion performs quadratic CPU work, allowing an attacker to cause a Denial of Service by sending specially crafted JSON input.\n\nExploitation requires an application that deserializes attacker-influenced JSON into an `@JsonIdentityInfo`-annotated collection or map.\n\nThe fix replaces the repeated linear lookup with a keyed pending-reference structure.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "AppStream-10.3.Z:dogtag-pki-0:11.9.0-9.el10_3.1.src",
+            "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.aarch64",
+            "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.ppc64le",
+            "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.s390x",
+            "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.x86_64",
+            "AppStream-10.3.Z:idm-pki-acme-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-base-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-ca-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-java-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-kra-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-server-0:11.9.0-9.el10_3.1.noarch",
+            "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.aarch64",
+            "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.ppc64le",
+            "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.s390x",
+            "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.x86_64",
+            "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.aarch64",
+            "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.ppc64le",
+            "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.s390x",
+            "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.x86_64",
+            "AppStream-10.3.Z:python3-idm-pki-0:11.9.0-9.el10_3.1.noarch"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-91777"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2539085",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2539085"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-91777",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-91777"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-91777",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91777"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/FasterXML/jackson-databind/issues/6204",
+            "url": "https://github.com/FasterXML/jackson-databind/issues/6204"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/FasterXML/jackson-databind/security/advisories/GHSA-cxp5-3px4-pw24",
+            "url": "https://github.com/FasterXML/jackson-databind/security/advisories/GHSA-cxp5-3px4-pw24"
+          }
+        ],
+        "release_date": "2026-09-23T02:21:48.323000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-11T11:36:09+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "AppStream-10.3.Z:dogtag-pki-0:11.9.0-9.el10_3.1.src",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:idm-pki-acme-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-base-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-ca-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-java-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-kra-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-server-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:python3-idm-pki-0:11.9.0-9.el10_3.1.noarch"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:98606"
+          },
+          {
+            "category": "workaround",
+            "details": "Upgrade to a patched version. Refer to the advisory for the patched versions: https://github.com/FasterXML/jackson-databind/security/advisories/GHSA-cxp5-3px4-pw24.\n\nExample `pom.xml`:\n```\n<dependency>\n    <groupId>com.fasterxml.jackson.core</groupId>\n    <artifactId>jackson-databind</artifactId>\n    <version>2.18.11</version>\n</dependency>\n```\n\nVerify: `mvn dependency:tree -Dincludes=com.fasterxml.jackson.core:jackson-databind`\n\nIf you cannot upgrade directly, apply defense-in-depth mitigations:\n- Restrict JSON request size\n- Audit and remove unnecessary @JsonIdentityInfo",
+            "product_ids": [
+              "AppStream-10.3.Z:dogtag-pki-0:11.9.0-9.el10_3.1.src",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:idm-pki-acme-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-base-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-ca-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-java-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-kra-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-server-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:python3-idm-pki-0:11.9.0-9.el10_3.1.noarch"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "AppStream-10.3.Z:dogtag-pki-0:11.9.0-9.el10_3.1.src",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:dogtag-pki-debugsource-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:idm-pki-acme-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-base-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-ca-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-java-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-kra-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-server-0:11.9.0-9.el10_3.1.noarch",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:idm-pki-tools-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.aarch64",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.ppc64le",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.s390x",
+              "AppStream-10.3.Z:idm-pki-tools-debuginfo-0:11.9.0-9.el10_3.1.x86_64",
+              "AppStream-10.3.Z:python3-idm-pki-0:11.9.0-9.el10_3.1.noarch"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "com.fasterxml.jackson.core/jackson-databind: tools.jackson.core:jackson-databind: Jackson-databind: Denial of Service via quadratic forward-reference completion"
+      }
+    ],
+    "containers": {
+      "cna": {
+        "x_gcve": [
+          {
+            "vulnId": "rhsa-2026:98606",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "document": {
+      "aggregate_severity": {
+        "namespace": "https://access.redhat.com/security/updates/classification/",
+        "text": "Important"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+        "text": "Copyright © Red Hat, Inc. All rights reserved.",
+        "tlp": {
+          "label": "WHITE",
+          "url": "https://www.first.org/tlp/"
+        }
+      },
+      "lang": "en",
+      "notes": [
+        {
+          "category": "summary",
+          "text": "An update for resteasy is now available for Red Hat Enterprise Linux 9.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+          "title": "Topic"
+        },
+        {
+          "category": "general",
+          "text": "RESTEasy contains a JBoss project that provides frameworks to help build RESTful Web Services and RESTful Java applications. It is a fully certified and portable implementation of the JAX-RS specification.\n\nSecurity Fix(es):\n\n* resteasy-core: RESTEasy: IIOImageProvider Unbounded Image Decode (Decompression-Bomb DoS) (CVE-2026-89059)\n\n* resteasy-core: RESTEasy: CorsFilter Reflects Arbitrary Origin with Credentials under Wildcard Config (CVE-2026-89058)\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.",
+          "title": "Details"
+        },
+        {
+          "category": "legal_disclaimer",
+          "text": "This content is licensed under the Creative Commons Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/). If you distribute this content, or a modified version of it, you must provide attribution to Red Hat Inc. and provide a link to the original.",
+          "title": "Terms of Use"
+        }
+      ],
+      "publisher": {
+        "category": "vendor",
+        "contact_details": "https://access.redhat.com/security/team/contact/",
+        "issuing_authority": "Red Hat Product Security is responsible for vulnerability handling across all Red Hat products and services.",
+        "name": "Red Hat Product Security",
+        "namespace": "https://www.redhat.com"
+      },
+      "references": [
+        {
+          "category": "self",
+          "summary": "https://access.redhat.com/errata/RHSA-2026:98494",
+          "url": "https://access.redhat.com/errata/RHSA-2026:98494"
+        },
+        {
+          "category": "external",
+          "summary": "https://access.redhat.com/security/updates/classification/#important",
+          "url": "https://access.redhat.com/security/updates/classification/#important"
+        },
+        {
+          "category": "external",
+          "summary": "2519756",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2519756"
+        },
+        {
+          "category": "external",
+          "summary": "2519775",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2519775"
+        },
+        {
+          "category": "self",
+          "summary": "Canonical URL",
+          "url": "https://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_98494.json"
+        }
+      ],
+      "title": "Red Hat Security Advisory: resteasy security update",
+      "tracking": {
+        "current_release_date": "2026-12-04T07:05:10+00:00",
+        "generator": {
+          "date": "2026-12-04T07:05:10+00:00",
+          "engine": {
+            "name": "Red Hat SDEngine",
+            "version": "5.5.6"
+          }
+        },
+        "id": "RHSA-2026:98494",
+        "initial_release_date": "2026-11-11T12:06:07+00:00",
+        "revision_history": [
+          {
+            "date": "2026-11-11T12:06:07+00:00",
+            "number": "1",
+            "summary": "Initial version"
+          },
+          {
+            "date": "2026-11-11T12:06:07+00:00",
+            "number": "2",
+            "summary": "Last updated version"
+          },
+          {
+            "date": "2026-12-04T07:05:10+00:00",
+            "number": "3",
+            "summary": "Last generated version"
+          }
+        ],
+        "status": "final",
+        "version": "3"
+      }
+    },
+    "product_tree": {
+      "branches": [
+        {
+          "branches": [
+            {
+              "branches": [
+                {
+                  "category": "product_name",
+                  "name": "Red Hat Enterprise Linux AppStream (v. 9)",
+                  "product": {
+                    "name": "Red Hat Enterprise Linux AppStream (v. 9)",
+                    "product_id": "AppStream-9.9.0.Z.MAIN",
+                    "product_identification_helper": {
+                      "cpe": "cpe:/a:redhat:enterprise_linux:9::appstream"
+                    }
+                  }
+                }
+              ],
+              "category": "product_family",
+              "name": "Red Hat Enterprise Linux"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "pki-resteasy-client-0:3.0.26-20.el9_9.1.noarch",
+                  "product": {
+                    "name": "pki-resteasy-client-0:3.0.26-20.el9_9.1.noarch",
+                    "product_id": "pki-resteasy-client-0:3.0.26-20.el9_9.1.noarch",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/pki-resteasy-client@3.0.26-20.el9_9.1?arch=noarch"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "pki-resteasy-core-0:3.0.26-20.el9_9.1.noarch",
+                  "product": {
+                    "name": "pki-resteasy-core-0:3.0.26-20.el9_9.1.noarch",
+                    "product_id": "pki-resteasy-core-0:3.0.26-20.el9_9.1.noarch",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/pki-resteasy-core@3.0.26-20.el9_9.1?arch=noarch"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "pki-resteasy-jackson2-provider-0:3.0.26-20.el9_9.1.noarch",
+                  "product": {
+                    "name": "pki-resteasy-jackson2-provider-0:3.0.26-20.el9_9.1.noarch",
+                    "product_id": "pki-resteasy-jackson2-provider-0:3.0.26-20.el9_9.1.noarch",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/pki-resteasy-jackson2-provider@3.0.26-20.el9_9.1?arch=noarch"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "pki-resteasy-servlet-initializer-0:3.0.26-20.el9_9.1.noarch",
+                  "product": {
+                    "name": "pki-resteasy-servlet-initializer-0:3.0.26-20.el9_9.1.noarch",
+                    "product_id": "pki-resteasy-servlet-initializer-0:3.0.26-20.el9_9.1.noarch",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/pki-resteasy-servlet-initializer@3.0.26-20.el9_9.1?arch=noarch"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "noarch"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "resteasy-0:3.0.26-20.el9_9.1.src",
+                  "product": {
+                    "name": "resteasy-0:3.0.26-20.el9_9.1.src",
+                    "product_id": "resteasy-0:3.0.26-20.el9_9.1.src",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/resteasy@3.0.26-20.el9_9.1?arch=src"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "src"
+            }
+          ],
+          "category": "vendor",
+          "name": "Red Hat"
+        }
+      ],
+      "relationships": [
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "pki-resteasy-client-0:3.0.26-20.el9_9.1.noarch as a component of Red Hat Enterprise Linux AppStream (v. 9)",
+            "product_id": "AppStream-9.9.0.Z.MAIN:pki-resteasy-client-0:3.0.26-20.el9_9.1.noarch"
+          },
+          "product_reference": "pki-resteasy-client-0:3.0.26-20.el9_9.1.noarch",
+          "relates_to_product_reference": "AppStream-9.9.0.Z.MAIN"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "pki-resteasy-core-0:3.0.26-20.el9_9.1.noarch as a component of Red Hat Enterprise Linux AppStream (v. 9)",
+            "product_id": "AppStream-9.9.0.Z.MAIN:pki-resteasy-core-0:3.0.26-20.el9_9.1.noarch"
+          },
+          "product_reference": "pki-resteasy-core-0:3.0.26-20.el9_9.1.noarch",
+          "relates_to_product_reference": "AppStream-9.9.0.Z.MAIN"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "pki-resteasy-jackson2-provider-0:3.0.26-20.el9_9.1.noarch as a component of Red Hat Enterprise Linux AppStream (v. 9)",
+            "product_id": "AppStream-9.9.0.Z.MAIN:pki-resteasy-jackson2-provider-0:3.0.26-20.el9_9.1.noarch"
+          },
+          "product_reference": "pki-resteasy-jackson2-provider-0:3.0.26-20.el9_9.1.noarch",
+          "relates_to_product_reference": "AppStream-9.9.0.Z.MAIN"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "pki-resteasy-servlet-initializer-0:3.0.26-20.el9_9.1.noarch as a component of Red Hat Enterprise Linux AppStream (v. 9)",
+            "product_id": "AppStream-9.9.0.Z.MAIN:pki-resteasy-servlet-initializer-0:3.0.26-20.el9_9.1.noarch"
+          },
+          "product_reference": "pki-resteasy-servlet-initializer-0:3.0.26-20.el9_9.1.noarch",
+          "relates_to_product_reference": "AppStream-9.9.0.Z.MAIN"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "resteasy-0:3.0.26-20.el9_9.1.src as a component of Red Hat Enterprise Linux AppStream (v. 9)",
+            "product_id": "AppStream-9.9.0.Z.MAIN:resteasy-0:3.0.26-20.el9_9.1.src"
+          },
+          "product_reference": "resteasy-0:3.0.26-20.el9_9.1.src",
+          "relates_to_product_reference": "AppStream-9.9.0.Z.MAIN"
+        }
+      ]
+    },
+    "vulnerabilities": [
+      {
+        "acknowledgments": [
+          {
+            "names": [
+              "Yu Bao"
+            ],
+            "organization": "PayPal Cyber Security Team"
+          }
+        ],
+        "cve": "CVE-2026-89058",
+        "cwe": {
+          "id": "CWE-346",
+          "name": "Origin Validation Error"
+        },
+        "discovery_date": "2026-08-19T17:06:00.368000+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2519775"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in RESTEasy's CorsFilter, which, when configured to allow all origins (\"*\"), reflects the request's Origin header back in the Access-Control-Allow-Origin response together with Access-Control-Allow-Credentials: true. This permissive cross-origin policy allows a malicious website to make credentialed cross-origin requests and read authenticated responses from a victim's session, resulting in a loss of confidentiality.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "resteasy-core: RESTEasy: CorsFilter Reflects Arbitrary Origin with Credentials under Wildcard Config",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "AppStream-9.9.0.Z.MAIN:pki-resteasy-client-0:3.0.26-20.el9_9.1.noarch",
+            "AppStream-9.9.0.Z.MAIN:pki-resteasy-core-0:3.0.26-20.el9_9.1.noarch",
+            "AppStream-9.9.0.Z.MAIN:pki-resteasy-jackson2-provider-0:3.0.26-20.el9_9.1.noarch",
+            "AppStream-9.9.0.Z.MAIN:pki-resteasy-servlet-initializer-0:3.0.26-20.el9_9.1.noarch",
+            "AppStream-9.9.0.Z.MAIN:resteasy-0:3.0.26-20.el9_9.1.src"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-89058"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2519775",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2519775"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-89058",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-89058"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-89058",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89058"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/resteasy/resteasy/commit/efeb2b7",
+            "url": "https://github.com/resteasy/resteasy/commit/efeb2b7"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/resteasy/resteasy/security/advisories/GHSA-972r-f3fv-whm3",
+            "url": "https://github.com/resteasy/resteasy/security/advisories/GHSA-972r-f3fv-whm3"
+          }
+        ],
+        "release_date": "2026-09-17T14:00:00+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-11T12:06:07+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "AppStream-9.9.0.Z.MAIN:pki-resteasy-client-0:3.0.26-20.el9_9.1.noarch",
+              "AppStream-9.9.0.Z.MAIN:pki-resteasy-core-0:3.0.26-20.el9_9.1.noarch",
+              "AppStream-9.9.0.Z.MAIN:pki-resteasy-jackson2-provider-0:3.0.26-20.el9_9.1.noarch",
+              "AppStream-9.9.0.Z.MAIN:pki-resteasy-servlet-initializer-0:3.0.26-20.el9_9.1.noarch",
+              "AppStream-9.9.0.Z.MAIN:resteasy-0:3.0.26-20.el9_9.1.src"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:98494"
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "NONE",
+              "baseScore": 7.4,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "HIGH",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "CHANGED",
+              "userInteraction": "REQUIRED",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:N/A:N",
+              "version": "3.1"
+            },
+            "products": [
+              "AppStream-9.9.0.Z.MAIN:pki-resteasy-client-0:3.0.26-20.el9_9.1.noarch",
+              "AppStream-9.9.0.Z.MAIN:pki-resteasy-core-0:3.0.26-20.el9_9.1.noarch",
+              "AppStream-9.9.0.Z.MAIN:pki-resteasy-jackson2-provider-0:3.0.26-20.el9_9.1.noarch",
+              "AppStream-9.9.0.Z.MAIN:pki-resteasy-servlet-initializer-0:3.0.26-20.el9_9.1.noarch",
+              "AppStream-9.9.0.Z.MAIN:resteasy-0:3.0.26-20.el9_9.1.src"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Moderate"
+          }
+        ],
+        "title": "resteasy-core: RESTEasy: CorsFilter Reflects Arbitrary Origin with Credentials under Wildcard Config"
+      },
+      {
+        "acknowledgments": [
+          {
+            "names": [
+              "Yu Bao"
+            ],
+            "organization": "PayPal Cyber Security Team"
+          }
+        ],
+        "cve": "CVE-2026-89059",
+        "cwe": {
+          "id": "CWE-409",
+          "name": "Improper Handling of Highly Compressed Data (Data Amplification)"
+        },
+        "discovery_date": "2026-08-19T16:21:31.345000+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2519756"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in RESTEasy's IIOImageProvider, which decodes attacker-supplied image request bodies without enforcing any limit on the declared image dimensions or pixel count. A remote, unauthenticated attacker can send a small crafted image declaring enormous dimensions to trigger a very large memory allocation, exhausting the JVM heap and resulting in a denial of service.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "resteasy-core: RESTEasy: IIOImageProvider Unbounded Image Decode (Decompression-Bomb DoS)",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This vulnerability is rated as Important severity because an unauthenticated remote caller can trigger complete service disruption across affected Java virtual machines with minimal network traffic. While RESTEasy is widely integrated into Red Hat enterprise runtimes, exploitation is restricted to application endpoints explicitly configured to ingest image MIME types using the Java Image I/O provider. Deployments that do not expose REST endpoints binding IIOImage or handling arbitrary image uploads are not susceptible to this denial of service.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "AppStream-9.9.0.Z.MAIN:pki-resteasy-client-0:3.0.26-20.el9_9.1.noarch",
+            "AppStream-9.9.0.Z.MAIN:pki-resteasy-core-0:3.0.26-20.el9_9.1.noarch",
+            "AppStream-9.9.0.Z.MAIN:pki-resteasy-jackson2-provider-0:3.0.26-20.el9_9.1.noarch",
+            "AppStream-9.9.0.Z.MAIN:pki-resteasy-servlet-initializer-0:3.0.26-20.el9_9.1.noarch",
+            "AppStream-9.9.0.Z.MAIN:resteasy-0:3.0.26-20.el9_9.1.src"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-89059"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2519756",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2519756"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-89059",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-89059"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-89059",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89059"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/resteasy/resteasy/commit/7c7e6b37c8b2451a37aed9cdc6978b447456bacb",
+            "url": "https://github.com/resteasy/resteasy/commit/7c7e6b37c8b2451a37aed9cdc6978b447456bacb"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/resteasy/resteasy/security/advisories/GHSA-m4pc-7gc7-9vw2",
+            "url": "https://github.com/resteasy/resteasy/security/advisories/GHSA-m4pc-7gc7-9vw2"
+          }
+        ],
+        "release_date": "2026-09-17T14:00:00+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-11T12:06:07+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "AppStream-9.9.0.Z.MAIN:pki-resteasy-client-0:3.0.26-20.el9_9.1.noarch",
+              "AppStream-9.9.0.Z.MAIN:pki-resteasy-core-0:3.0.26-20.el9_9.1.noarch",
+              "AppStream-9.9.0.Z.MAIN:pki-resteasy-jackson2-provider-0:3.0.26-20.el9_9.1.noarch",
+              "AppStream-9.9.0.Z.MAIN:pki-resteasy-servlet-initializer-0:3.0.26-20.el9_9.1.noarch",
+              "AppStream-9.9.0.Z.MAIN:resteasy-0:3.0.26-20.el9_9.1.src"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:98494"
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "AppStream-9.9.0.Z.MAIN:pki-resteasy-client-0:3.0.26-20.el9_9.1.noarch",
+              "AppStream-9.9.0.Z.MAIN:pki-resteasy-core-0:3.0.26-20.el9_9.1.noarch",
+              "AppStream-9.9.0.Z.MAIN:pki-resteasy-jackson2-provider-0:3.0.26-20.el9_9.1.noarch",
+              "AppStream-9.9.0.Z.MAIN:pki-resteasy-servlet-initializer-0:3.0.26-20.el9_9.1.noarch",
+              "AppStream-9.9.0.Z.MAIN:resteasy-0:3.0.26-20.el9_9.1.src"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "resteasy-core: RESTEasy: IIOImageProvider Unbounded Image Decode (Decompression-Bomb DoS)"
+      }
+    ],
+    "containers": {
+      "cna": {
+        "x_gcve": [
+          {
+            "vulnId": "rhsa-2026:98494",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  }
+]
