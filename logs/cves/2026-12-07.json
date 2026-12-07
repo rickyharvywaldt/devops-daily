@@ -1240,3 +1240,1245 @@
     }
   }
 ]
+[Mon Dec  7 07:16:17 UTC 2026] Latest CVEs:
+[
+  {
+    "id": "PYSEC-2025-19",
+    "modified": "2027-07-09T15:54:00+00:00",
+    "published": "2025-03-03T19:15:34+00:00",
+    "aliases": [
+      "CVE-2025-1889",
+      "GHSA-769v-p64c-89pr"
+    ],
+    "details": "picklescan before 0.0.22 only considers standard pickle file extensions in the scope for its vulnerability scan. An attacker could craft a malicious model that uses Pickle and include a malicious pickle file with a non-standard file extension. Because the malicious pickle file inclusion is not considered as part of the scope of picklescan, the file would pass security checks and appear to be safe, when it could instead prove to be problematic.",
+    "affected": [
+      {
+        "package": {
+          "ecosystem": "PyPI",
+          "name": "picklescan",
+          "purl": "pkg:pypi/picklescan"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "0.0.22"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "0.0.1",
+          "0.0.10",
+          "0.0.11",
+          "0.0.12",
+          "0.0.13",
+          "0.0.14",
+          "0.0.15",
+          "0.0.16",
+          "0.0.17",
+          "0.0.18",
+          "0.0.19",
+          "0.0.2",
+          "0.0.20",
+          "0.0.21",
+          "0.0.3",
+          "0.0.4",
+          "0.0.5",
+          "0.0.6",
+          "0.0.7",
+          "0.0.8",
+          "0.0.9"
+        ]
+      }
+    ],
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      }
+    ],
+    "references": [
+      {
+        "type": "EVIDENCE",
+        "url": "https://sites.google.com/sonatype.com/vulnerabilities/cve-2025-1889"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://github.com/advisories/GHSA-769v-p64c-89pr"
+      }
+    ],
+    "containers": {
+      "cna": {
+        "x_gcve": [
+          {
+            "vulnId": "pysec-2025-19",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "PYSEC-2024-115",
+    "details": "A vulnerability in the GraphCypherQAChain class of langchain-ai/langchain-community version 0.2.5 allows for SQL injection through prompt injection. This vulnerability can lead to unauthorized data manipulation, data exfiltration, denial of service (DoS) by deleting all data, breaches in multi-tenant security environments, and data integrity issues. Attackers can create, update, or delete nodes and relationships without proper authorization, extract sensitive data, disrupt services, access data across different tenants, and compromise the integrity of the database.",
+    "aliases": [
+      "CVE-2024-8309",
+      "GHSA-45pg-36p6-83v9"
+    ],
+    "modified": "2027-07-09T15:45:00Z",
+    "published": "2024-11-05T16:04:14Z",
+    "references": [
+      {
+        "type": "EVIDENCE",
+        "url": "https://huntr.com/bounties/8f4ad910-7fdc-4089-8f0a-b5df5f32e7c5"
+      },
+      {
+        "type": "WEB",
+        "url": "https://huntr.com/bounties/8f4ad910-7fdc-4089-8f0a-b5df5f32e7c5"
+      },
+      {
+        "type": "FIX",
+        "url": "https://github.com/langchain-ai/langchain/commit/c2a3021bb0c5f54649d380b42a0684ca5778c255"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://github.com/advisories/GHSA-45pg-36p6-83v9"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "langchain-community",
+          "ecosystem": "PyPI",
+          "purl": "pkg:pypi/langchain-community"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0.2.0"
+              },
+              {
+                "fixed": "0.3.0"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "0.2.0",
+          "0.2.1",
+          "0.2.2",
+          "0.2.3",
+          "0.2.4",
+          "0.2.5",
+          "0.2.6",
+          "0.2.7",
+          "0.2.9",
+          "0.2.10",
+          "0.2.11",
+          "0.2.12",
+          "0.2.13",
+          "0.2.15",
+          "0.2.16",
+          "0.2.17",
+          "0.2.18",
+          "0.2.14",
+          "0.3.0.dev1",
+          "0.3.0.dev2",
+          "0.2.19"
+        ]
+      }
+    ],
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      }
+    ],
+    "containers": {
+      "cna": {
+        "x_gcve": [
+          {
+            "vulnId": "pysec-2024-115",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "dataType": "CVE_RECORD",
+    "dataVersion": "5.2.0",
+    "cveMetadata": {
+      "state": "PUBLISHED",
+      "datePublished": "2026-12-07T07:07:34.193241Z",
+      "dateUpdated": "2026-12-07T07:09:01.151963Z",
+      "cveId": "CVE-2026-146439",
+      "dateReserved": "2026-12-07T07:08:59.967Z"
+    },
+    "containers": {
+      "cna": {
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Pandora's web interface exposes two task-scoped routes, /observables/{task_id} and /extracted/{task_id}, that render sensitive analysis data without performing any authorization check. The html_observables handler renders every observable extracted from a submission (domains, URLs, IP addresses, mail addresses, hashes, and their matched warning lists), and the html_extracted handler renders every file carved out of a submission (original filename, size, sha256). Both handlers call update_user_role, which assigns the caller's role but does not enforce any capability check, and neither route carries a login_required decorator. Because the application's before_request hook logs in every unauthenticated request as a fresh User with the 'other' role, anonymous visitors can access these routes. The 'other' role in the shipped role table denies list_observables, read_analysis, and download_images — the exact capabilities that would have gated this data. Task identifiers are the file SHA-256 of the submission, so an attacker who knows or can enumerate a task UUID can retrieve the full investigative output and extracted file inventory via plain GET requests without authentication. The api_task_download route also lacked an authorization check before the patch, though it had a partial capability check for image downloads only."
+          }
+        ],
+        "affected": [
+          {
+            "vendor": "pandora-analysis",
+            "product": "pandora",
+            "cpes": [
+              "cpe:2.3:a:pandora-analysis:pandora:*:*:*:*:*:*:*:*"
+            ],
+            "versions": [
+              {
+                "version": "1.14.0",
+                "status": "affected",
+                "versionType": "unknown"
+              }
+            ],
+            "modules": [
+              "website/web/__init__.py"
+            ],
+            "programFiles": [],
+            "repo": "https://github.com/pandora-analysis/pandora"
+          }
+        ],
+        "references": [
+          {
+            "url": "https://github.com/pandora-analysis/pandora/commit/db02249aced5fe0c954b3a4ca345b8cad0b8cdb4",
+            "name": "Security patch",
+            "tags": [
+              "patch"
+            ]
+          },
+          {
+            "url": "https://vulnerability.circl.lu/disclosure/f126d800-896e-4bb3-a1ca-0281023c253b",
+            "name": "Security advisory"
+          }
+        ],
+        "x_gcve": [
+          {
+            "recordType": "advisory",
+            "extensions": {
+              "bcp-05-x-01": {
+                "ai_annotations": [
+                  {
+                    "scope": "record",
+                    "gna_source": 1,
+                    "tags": [
+                      "ai-computer-assisted:llm-generated",
+                      "ai-computer-assisted:classification"
+                    ],
+                    "description": "Draft vulnerability metadata was generated from a git-format patch using an Ollama-hosted language model. Human validation is required before publication.",
+                    "ai_level": "generated",
+                    "review_status": "partial",
+                    "models": [
+                      {
+                        "name": "qwen4:latest",
+                        "gna_source": 1,
+                        "source": "ollama",
+                        "identifier": "qwen4:latest"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "bcp-05-x-02": {
+                "x_patch2vuln": {
+                  "generator": "patch2vuln.py",
+                  "generatedAt": "2026-12-07T07:05:41.905086Z",
+                  "model": "qwen4:latest",
+                  "source": "https://github.com/pandora-analysis/pandora/commit/db02249aced5fe0c954b3a4ca345b8cad0b8cdb4.patch",
+                  "patchSha256": "9f11b95670d1ccb0314534df1194c8d3aa18aca2a32251d5c941d7cc4a444388",
+                  "patchTruncated": false,
+                  "commit": "db02249aced5fe0c954b3a4ca345b8cad0b8cdb4",
+                  "subject": "fix: block getting a list of observables and extracted files",
+                  "patches": [
+                    {
+                      "source": "https://github.com/pandora-analysis/pandora/commit/db02249aced5fe0c954b3a4ca345b8cad0b8cdb4.patch",
+                      "sourceUrl": "https://github.com/pandora-analysis/pandora/commit/db02249aced5fe0c954b3a4ca345b8cad0b8cdb4.patch",
+                      "patchSha256": "9f11b95670d1ccb0314534df1194c8d3aa18aca2a32251d5c941d7cc4a444388",
+                      "commit": "db02249aced5fe0c954b3a4ca345b8cad0b8cdb4",
+                      "subject": "fix: block getting a list of observables and extracted files",
+                      "date": "Mon, 30 Nov 2026 10:20:03 +0100",
+                      "retrievedAt": "2026-12-07T07:05:03.626706Z"
+                    }
+                  ],
+                  "confidence": "high",
+                  "assumptions": [
+                    "The analyst-supplied context states Pandora 1.14.0 is affected; the patch metadata does not specify a version range, so only 1.14.0 is recorded as affected with unknown version type.",
+                    "The CAPEC-200 mapping is uncertain: CAPEC-200 typically describes misuse of legitimately granted privileges, whereas this vulnerability involves routes with no authorization check at all. No CAPEC pattern perfectly matches 'missing authorization on a route'; CAPEC-200 is selected as the closest available approximation.",
+                    "CVSS VC is rated Low assuming the disclosed data (observables, extracted file metadata) is sensitive investigative output but does not constitute a full confidentiality breach of the underlying system. If the deployment context elevates the sensitivity of this data (e.g., classified malware analysis), VC could be High.",
+                    "The before_request hook behavior (logging unauthenticated users as 'other' role) is described in the analyst context but not directly visible in the patch diff; it is accepted as evidence from the supplied analyst context.",
+                    "No fixed version is specified in the patch metadata; the fix is assumed to be in the commit db02249aced5fe0c954b3a4ca345b8cad0b8cdb4 or later."
+                  ],
+                  "fixSummary": "The patch adds explicit authorization checks to three routes. html_observables now requires Action.list_observables, html_extracted now requires Action.read_analysis, and api_task_download now requires Action.read_analysis before proceeding. Each check uses flask_login.current_user.role.can() and raises a Forbidden exception if the caller lacks the required capability, ensuring that only users with appropriate roles can access task-scoped analysis data.",
+                  "patchSummary": "Three authorization checks were added to website/web/__init__.py: (1) api_task_download gained a check for Action.read_analysis after update_user_role; (2) html_observables gained a check for Action.list_observables after update_user_role; (3) html_extracted gained a check for Action.read_analysis replacing a commented-out line. Each check calls flask_login.current_user.role.can(Action.<capability>) and raises Forbidden if the check fails.",
+                  "credits": [
+                    {
+                      "lang": "en",
+                      "value": "Raphaël Vinot",
+                      "type": "remediation developer"
+                    }
+                  ],
+                  "cvssRationale": "AV:N — the routes are accessible over the network via HTTP GET. AC:L — no special conditions are required; the attacker only needs to know or guess a task UUID (which is the file SHA-256). AT:N — no additional attack requirements beyond network access. PR:N — anonymous/unauthenticated users can access the routes because the before_request hook assigns the 'other' role to unauthenticated requests and no login_required decorator is present. UI:N — no user interaction is required. VC:L — the vulnerability discloses confidentiality of analysis data (observables, extracted file names/hashes) belonging to the Pandora instance; this is sensitive investigative output but not system credentials or full database dumps. VI:N — no integrity impact on the vulnerable component. VA:N — no availability impact. SC:N/SI:N/SA:N — impact is confined to the vulnerable application's own data; no impact on other systems or components is evidenced by the patch.",
+                  "ssvc": {
+                    "version": "2.0.3",
+                    "role": "Supplier",
+                    "timestamp": "2026-12-07T07:05:41Z",
+                    "options": [
+                      {
+                        "Exploitation": "poc"
+                      },
+                      {
+                        "Automatable": "yes"
+                      },
+                      {
+                        "Technical Impact": "partial"
+                      }
+                    ]
+                  },
+                  "weaknessRationale": [
+                    {
+                      "cweId": "CWE-862",
+                      "rationale": "The two primary affected routes (html_observables, html_extracted) perform no authorization check at all — they do not consult any Action capability before rendering sensitive data. This is a textbook case of missing authorization rather than incorrect authorization (CWE-863), as no check exists to be incorrect."
+                    }
+                  ],
+                  "capecRationale": [
+                    {
+                      "capecId": "CAPEC-200",
+                      "rationale": "The attacker leverages functional routes that exist in the application but lack access control, obtaining data (observables, extracted file metadata) that should be restricted to authorized roles. The mapping is uncertain because CAPEC-200 typically describes misuse of legitimately granted privileges, whereas here the routes simply have no privilege enforcement. No CAPEC pattern perfectly captures 'route exists with no authorization check'; CAPEC-200 is the closest available match as it involves accessing functionality beyond what the attacker's role should permit."
+                    }
+                  ],
+                  "draft": false,
+                  "modelComparison": {
+                    "selectedModel": "qwen4:latest",
+                    "selectionMethod": "deterministic-consensus-v1",
+                    "selectionNotice": "The selected result is closest to model consensus; this heuristic does not establish factual correctness and human review remains required.",
+                    "rankings": [
+                      {
+                        "model": "qwen4:latest",
+                        "score": 8,
+                        "agreementScore": 11,
+                        "confidence": "high",
+                        "assumptionCount": 5
+                      }
+                    ],
+                    "potentialErrors": []
+                  }
+                }
+              },
+              "bcp-05-x-03": {
+                "x_timeline": {
+                  "events": [
+                    {
+                      "type": "fix-developed",
+                      "timestamp": "2026-11-30T09:20:03Z",
+                      "description": "Corrective change authored (db02249aced5fe0c954b3a4ca345b8cad0b8cdb4): fix: block getting a list of observables and extracted files",
+                      "references": [
+                        "https://github.com/pandora-analysis/pandora/commit/db02249aced5fe0c954b3a4ca345b8cad0b8cdb4.patch"
+                      ],
+                      "id": "evt-fix-developed-1"
+                    },
+                    {
+                      "id": "evt-fix-available-1",
+                      "type": "fix-available",
+                      "timestamp": "2026-12-07T07:05:03.626706Z",
+                      "description": "Patch retrieved from the supplied URL; retrieval time is used as the default availability time.",
+                      "references": [
+                        "https://github.com/pandora-analysis/pandora/commit/db02249aced5fe0c954b3a4ca345b8cad0b8cdb4.patch"
+                      ]
+                    },
+                    {
+                      "id": "evt-advisory-published",
+                      "type": "advisory-published",
+                      "timestamp": "2026-12-07T07:07:34Z",
+                      "actor": "gna",
+                      "description": "Published as a draft."
+                    }
+                  ]
+                }
+              },
+              "bcp-05-x-05": {
+                "x_state": {
+                  "asOf": "2026-12-07T07:07:34Z",
+                  "publication": {
+                    "status": "published",
+                    "visibility": "public",
+                    "maturity": "draft"
+                  },
+                  "relatedEvents": [
+                    "evt-advisory-published"
+                  ]
+                }
+              }
+            },
+            "vulnId": "GCVE-1-2026-20455"
+          }
+        ],
+        "title": "Missing Authorization in Pandora Task Routes Allows Unauthenticated Access to Observables and Extracted File Information",
+        "problemTypes": [
+          {
+            "descriptions": [
+              {
+                "lang": "en",
+                "cweId": "CWE-862",
+                "description": "CWE-862 Missing Authorization",
+                "type": "CWE"
+              }
+            ]
+          }
+        ],
+        "metrics": [
+          {
+            "format": "CVSS",
+            "scenarios": [
+              {
+                "lang": "en",
+                "value": "GENERAL"
+              }
+            ],
+            "cvssV4_0": {
+              "version": "4.0",
+              "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+              "baseScore": 6.9,
+              "baseSeverity": "MEDIUM",
+              "attackVector": "NETWORK",
+              "attackComplexity": "LOW",
+              "attackRequirements": "NONE",
+              "privilegesRequired": "NONE",
+              "userInteraction": "NONE",
+              "vulnConfidentialityImpact": "LOW",
+              "vulnIntegrityImpact": "NONE",
+              "vulnAvailabilityImpact": "NONE",
+              "subConfidentialityImpact": "NONE",
+              "subIntegrityImpact": "NONE",
+              "subAvailabilityImpact": "NONE",
+              "Safety": "NOT_DEFINED",
+              "Automatable": "NOT_DEFINED",
+              "Recovery": "NOT_DEFINED",
+              "valueDensity": "NOT_DEFINED",
+              "vulnerabilityResponseEffort": "NOT_DEFINED",
+              "providerUrgency": "NOT_DEFINED"
+            }
+          },
+          {
+            "format": "SSVC",
+            "scenarios": [
+              {
+                "lang": "en",
+                "value": "GENERAL"
+              }
+            ],
+            "other": {
+              "type": "SSVC",
+              "content": {
+                "version": "2.0.3",
+                "role": "Supplier",
+                "timestamp": "2026-12-07T07:05:41Z",
+                "options": [
+                  {
+                    "Exploitation": "poc"
+                  },
+                  {
+                    "Automatable": "yes"
+                  },
+                  {
+                    "Technical Impact": "partial"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "solutions": [
+          {
+            "lang": "en",
+            "value": "The patch adds explicit authorization checks to three routes. html_observables now requires Action.list_observables, html_extracted now requires Action.read_analysis, and api_task_download now requires Action.read_analysis before proceeding. Each check uses flask_login.current_user.role.can() and raises a Forbidden exception if the caller lacks the required capability, ensuring that only users with appropriate roles can access task-scoped analysis data."
+          }
+        ],
+        "impacts": [
+          {
+            "capecId": "CAPEC-200",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "CAPEC-200 Functional Misuse of Privileges"
+              }
+            ]
+          }
+        ],
+        "credits": [
+          {
+            "lang": "en",
+            "value": "Raphaël Vinot",
+            "type": "remediation developer"
+          },
+          {
+            "lang": "en",
+            "type": "reporter",
+            "value": "duck4nh"
+          },
+          {
+            "lang": "en",
+            "type": "finder",
+            "value": "AnhCD (finder, PTIT)"
+          },
+          {
+            "lang": "en",
+            "type": "remediation verifier",
+            "value": "ChoDX (verification, PTIT)"
+          }
+        ],
+        "cpeApplicability": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:pandora-analysis:pandora:1.14.0:*:*:*:*:*:*:*"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "dataType": "CVE_RECORD",
+    "dataVersion": "5.2.0",
+    "cveMetadata": {
+      "state": "PUBLISHED",
+      "datePublished": "2026-12-07T07:00:24.186889Z",
+      "dateUpdated": "2026-12-07T07:01:25.036313Z",
+      "cveId": "CVE-2026-146432",
+      "dateReserved": "2026-12-07T07:01:24.931Z"
+    },
+    "containers": {
+      "cna": {
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "Pandora's web application fails to enforce authorization checks on several routes that serve submission data. The api_task_download route in website/web/__init__.py does not verify that the requesting user holds the read_analysis permission before serving file content, including the txt_preview source which renders the full extracted text of a submission as a PNG image. The html_observables and html_extracted routes similarly lack authorization checks for list_observables and read_analysis respectively.\n\nThe application's before_request hook automatically logs in any unauthenticated visitor as a new User whose default role is RoleName.other. While the other role is documented as having minimal access ("
+          }
+        ],
+        "affected": [
+          {
+            "vendor": "pandora-analysis",
+            "product": "pandora",
+            "cpes": [
+              "cpe:2.3:a:pandora-analysis:pandora:*:*:*:*:*:*:*:*"
+            ],
+            "versions": [
+              {
+                "version": "1.14.0",
+                "status": "affected",
+                "versionType": "analyst-supplied"
+              }
+            ],
+            "modules": [
+              "website/web/__init__.py"
+            ],
+            "programFiles": [],
+            "repo": "https://github.com/pandora-analysis/pandora"
+          }
+        ],
+        "references": [
+          {
+            "url": "https://github.com/pandora-analysis/pandora/commit/db02249aced5fe0c954b3a4ca345b8cad0b8cdb4",
+            "name": "Security patch",
+            "tags": [
+              "patch"
+            ]
+          },
+          {
+            "url": "https://vulnerability.circl.lu/disclosure/2466e268-f5e0-4353-9ab6-d122fd5112b0",
+            "name": "Vulnerability disclosure"
+          }
+        ],
+        "x_gcve": [
+          {
+            "recordType": "advisory",
+            "extensions": {
+              "bcp-05-x-01": {
+                "ai_annotations": [
+                  {
+                    "scope": "record",
+                    "gna_source": 1,
+                    "tags": [
+                      "ai-computer-assisted:llm-generated",
+                      "ai-computer-assisted:classification"
+                    ],
+                    "description": "Draft vulnerability metadata was generated from a git-format patch using an Ollama-hosted language model. Human validation is required before publication.",
+                    "ai_level": "generated",
+                    "review_status": "partial",
+                    "models": [
+                      {
+                        "name": "qwen4:latest",
+                        "gna_source": 1,
+                        "source": "ollama",
+                        "identifier": "qwen4:latest"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "bcp-05-x-02": {
+                "x_patch2vuln": {
+                  "generator": "patch2vuln.py",
+                  "generatedAt": "2026-12-07T06:55:02.912319Z",
+                  "model": "qwen4:latest",
+                  "source": "https://github.com/pandora-analysis/pandora/commit/db02249aced5fe0c954b3a4ca345b8cad0b8cdb4.patch",
+                  "patchSha256": "9f11b95670d1ccb0314534df1194c8d3aa18aca2a32251d5c941d7cc4a444388",
+                  "patchTruncated": false,
+                  "commit": "db02249aced5fe0c954b3a4ca345b8cad0b8cdb4",
+                  "subject": "fix: block getting a list of observables and extracted files",
+                  "patches": [
+                    {
+                      "source": "https://github.com/pandora-analysis/pandora/commit/db02249aced5fe0c954b3a4ca345b8cad0b8cdb4.patch",
+                      "sourceUrl": "https://github.com/pandora-analysis/pandora/commit/db02249aced5fe0c954b3a4ca345b8cad0b8cdb4.patch",
+                      "patchSha256": "9f11b95670d1ccb0314534df1194c8d3aa18aca2a32251d5c941d7cc4a444388",
+                      "commit": "db02249aced5fe0c954b3a4ca345b8cad0b8cdb4",
+                      "subject": "fix: block getting a list of observables and extracted files",
+                      "date": "Mon, 30 Nov 2026 10:20:03 +0100",
+                      "retrievedAt": "2026-12-07T06:54:05.377443Z"
+                    }
+                  ],
+                  "confidence": "high",
+                  "assumptions": [
+                    "Affected version 1.14.0 is taken from the analyst-supplied context, not from the patch metadata which does not specify a version.",
+                    "The CAPEC mapping to CAPEC-264 is uncertain; no CAPEC pattern precisely describes missing per-route authorization checks. CAPEC-264 was selected as the closest available fit because the systemic design weakness (anonymous users auto-assigned a permissive role) is the primary enabler.",
+                    "The patch fixes the txt_preview information disclosure by adding a read_analysis check at the top of api_task_download, which gates all source branches including txt_preview. The analyst context suggests a more comprehensive fix (centralizing ownership checks) but the patch implements a targeted per-route fix.",
+                    "SC:N is assumed because the analyst context states the leak stays inside the Pandora instance; no evidence of cross-system scope change was found in the patch.",
+                    "No fixed version is specified in the patch metadata or analyst context; the fix is identified by commit db02249aced5fe0c954b3a4ca345b8cad0b8cdb4."
+                  ],
+                  "fixSummary": "The patch adds three authorization checks to website/web/__init__.py. The api_task_download route now requires Action.read_analysis before serving any file content (including txt_preview). The html_observables route now requires Action.list_observables. The html_extracted route now requires Action.read_analysis. Each check raises a Forbidden exception if the current user's role lacks the required permission, effectively blocking the other role (and any other under-privileged role) from accessing these routes.",
+                  "patchSummary": "Three authorization guards were added to website/web/__init__.py: (1) api_task_download gains a check for flask_login.current_user.role.can(Action.read_analysis) immediately after update_user_role, raising Forbidden if the check fails; (2) html_observables gains a check for Action.list_observables with the same pattern; (3) html_extracted gains a check for Action.read_analysis with the same pattern. A commented-out line was removed from html_extracted. Total change: 6 insertions, 1 deletion in one file.",
+                  "credits": [
+                    {
+                      "lang": "en",
+                      "value": "Raphaël Vinot",
+                      "type": "remediation developer"
+                    }
+                  ],
+                  "cvssRationale": "AV:N: the affected routes are reachable over the network via HTTP GET. AC:L: no special conditions or attack complexity beyond knowing a task UUID (which is the file SHA-256, not treated as secret on this platform). AT:N: no attack requirements such as social engineering or race conditions. PR:N: no privileges needed; the before_request hook automatically assigns the other role to anonymous visitors. UI:N: no user interaction required. VC:H: the extracted text of any submission (phishing bodies, URLs, credentials, document text, binary strings) is fully disclosed. VI:N: no integrity impact. VA:N: no availability impact. SC:N: the disclosure stays within the Pandora instance; no scope change to other systems. SI:N, SA:N: no system-level integrity or availability impact.",
+                  "ssvc": {
+                    "version": "2.0.3",
+                    "role": "Supplier",
+                    "timestamp": "2026-12-07T06:55:02Z",
+                    "options": [
+                      {
+                        "Exploitation": "poc"
+                      },
+                      {
+                        "Automatable": "yes"
+                      },
+                      {
+                        "Technical Impact": "partial"
+                      }
+                    ]
+                  },
+                  "weaknessRationale": [
+                    {
+                      "cweId": "CWE-862",
+                      "rationale": "The core weakness is that three routes in website/web/__init__.py lacked any authorization check before serving sensitive submission data. The patch adds role.can() checks that were previously absent. This is a textbook case of missing authorization: the application did not verify that the requesting user's role had sufficient permissions to access the resource."
+                    },
+                    {
+                      "cweId": "CWE-284",
+                      "rationale": "Broader access control weakness: the application's design of automatically assigning the other role to anonymous visitors, combined with missing per-route authorization checks, creates an access control gap. The other role was intended to have minimal access but could reach data it should not because routes did not enforce the appropriate permission checks."
+                    }
+                  ],
+                  "capecRationale": [
+                    {
+                      "capecId": "CAPEC-264",
+                      "rationale": "No CAPEC pattern perfectly describes missing per-route authorization checks. CAPEC-264 is the closest available match: the system's primary weakness is that its authentication design treats anonymous visitors as authenticated users with a permissive role (other), and the affected routes do not enforce authorization. The attacker does not bypass authentication per se but exploits the system's default access-control posture to reach data intended for authenticated, privileged users. The mapping is uncertain because the root cause is more precisely a missing-authorization issue (CWE-862) than an authentication bypass, but CAPEC-264 is the best available fit in the catalog for exploiting a systemic access-control design weakness."
+                    }
+                  ],
+                  "draft": false,
+                  "modelComparison": {
+                    "selectedModel": "qwen4:latest",
+                    "selectionMethod": "deterministic-consensus-v1",
+                    "selectionNotice": "The selected result is closest to model consensus; this heuristic does not establish factual correctness and human review remains required.",
+                    "rankings": [
+                      {
+                        "model": "qwen4:latest",
+                        "score": 8,
+                        "agreementScore": 11,
+                        "confidence": "high",
+                        "assumptionCount": 5
+                      }
+                    ],
+                    "potentialErrors": []
+                  }
+                }
+              },
+              "bcp-05-x-03": {
+                "x_timeline": {
+                  "events": [
+                    {
+                      "type": "fix-developed",
+                      "timestamp": "2026-11-30T09:20:03Z",
+                      "description": "Corrective change authored (db02249aced5fe0c954b3a4ca345b8cad0b8cdb4): fix: block getting a list of observables and extracted files",
+                      "references": [
+                        "https://github.com/pandora-analysis/pandora/commit/db02249aced5fe0c954b3a4ca345b8cad0b8cdb4.patch"
+                      ],
+                      "id": "evt-fix-developed-1"
+                    },
+                    {
+                      "id": "evt-fix-available-1",
+                      "type": "fix-available",
+                      "timestamp": "2026-12-07T06:54:05.377443Z",
+                      "description": "Patch retrieved from the supplied URL; retrieval time is used as the default availability time.",
+                      "references": [
+                        "https://github.com/pandora-analysis/pandora/commit/db02249aced5fe0c954b3a4ca345b8cad0b8cdb4.patch"
+                      ]
+                    },
+                    {
+                      "id": "evt-advisory-published",
+                      "type": "advisory-published",
+                      "timestamp": "2026-12-07T07:00:24Z",
+                      "actor": "gna",
+                      "description": "Published as a draft."
+                    },
+                    {
+                      "id": "evt-final-20261207T070033Z",
+                      "type": "advisory-updated",
+                      "timestamp": "2026-12-07T07:00:33Z",
+                      "actor": "gna",
+                      "description": "Draft made final."
+                    }
+                  ]
+                }
+              },
+              "bcp-05-x-05": {
+                "x_state": {
+                  "asOf": "2026-12-07T07:01:03Z",
+                  "publication": {
+                    "status": "published",
+                    "visibility": "public",
+                    "maturity": "final"
+                  },
+                  "relatedEvents": [
+                    "evt-advisory-published"
+                  ]
+                }
+              }
+            },
+            "vulnId": "GCVE-1-2026-20357"
+          }
+        ],
+        "title": "Pandora Missing Authorization Checks Allow Unauthenticated Access to Submission Data via Task UUID",
+        "problemTypes": [
+          {
+            "descriptions": [
+              {
+                "lang": "en",
+                "cweId": "CWE-862",
+                "description": "CWE-862 Missing Authorization",
+                "type": "CWE"
+              }
+            ]
+          },
+          {
+            "descriptions": [
+              {
+                "lang": "en",
+                "cweId": "CWE-284",
+                "description": "CWE-284 Improper Access Control",
+                "type": "CWE"
+              }
+            ]
+          }
+        ],
+        "metrics": [
+          {
+            "format": "CVSS",
+            "scenarios": [
+              {
+                "lang": "en",
+                "value": "GENERAL"
+              }
+            ],
+            "cvssV4_0": {
+              "version": "4.0",
+              "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+              "baseScore": 8.7,
+              "baseSeverity": "HIGH",
+              "attackVector": "NETWORK",
+              "attackComplexity": "LOW",
+              "attackRequirements": "NONE",
+              "privilegesRequired": "NONE",
+              "userInteraction": "NONE",
+              "vulnConfidentialityImpact": "HIGH",
+              "vulnIntegrityImpact": "NONE",
+              "vulnAvailabilityImpact": "NONE",
+              "subConfidentialityImpact": "NONE",
+              "subIntegrityImpact": "NONE",
+              "subAvailabilityImpact": "NONE",
+              "Safety": "NOT_DEFINED",
+              "Automatable": "NOT_DEFINED",
+              "Recovery": "NOT_DEFINED",
+              "valueDensity": "NOT_DEFINED",
+              "vulnerabilityResponseEffort": "NOT_DEFINED",
+              "providerUrgency": "NOT_DEFINED"
+            }
+          },
+          {
+            "format": "SSVC",
+            "scenarios": [
+              {
+                "lang": "en",
+                "value": "GENERAL"
+              }
+            ],
+            "other": {
+              "type": "SSVC",
+              "content": {
+                "version": "2.0.3",
+                "role": "Supplier",
+                "timestamp": "2026-12-07T06:55:02Z",
+                "options": [
+                  {
+                    "Exploitation": "poc"
+                  },
+                  {
+                    "Automatable": "yes"
+                  },
+                  {
+                    "Technical Impact": "partial"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "solutions": [
+          {
+            "lang": "en",
+            "value": "The patch adds three authorization checks to website/web/__init__.py. The api_task_download route now requires Action.read_analysis before serving any file content (including txt_preview). The html_observables route now requires Action.list_observables. The html_extracted route now requires Action.read_analysis. Each check raises a Forbidden exception if the current user's role lacks the required permission, effectively blocking the other role (and any other under-privileged role) from accessing these routes."
+          }
+        ],
+        "impacts": [
+          {
+            "capecId": "CAPEC-264",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "CAPEC-264 Authentication Bypass by Primary Weakness"
+              }
+            ]
+          }
+        ],
+        "credits": [
+          {
+            "lang": "en",
+            "value": "Raphaël Vinot",
+            "type": "remediation developer"
+          },
+          {
+            "lang": "en",
+            "type": "reporter",
+            "value": "duck4nh"
+          },
+          {
+            "lang": "en",
+            "type": "finder",
+            "value": "AnhCD (finder, PTIT)"
+          },
+          {
+            "lang": "en",
+            "type": "remediation verifier",
+            "value": "ChoDX (verification, PTIT)"
+          }
+        ],
+        "cpeApplicability": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:pandora-analysis:pandora:1.14.0:*:*:*:*:*:*:*"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "dataType": "CVE_RECORD",
+    "dataVersion": "5.2.0",
+    "cveMetadata": {
+      "state": "PUBLISHED",
+      "datePublished": "2026-12-07T06:40:43.014961Z",
+      "dateUpdated": "2026-12-07T06:51:16.053708Z",
+      "cveId": "CVE-2026-146430",
+      "dateReserved": "2026-12-07T06:48:17.187Z"
+    },
+    "containers": {
+      "cna": {
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "The CapturePrivate resource in website/web/genericapi.py handles POST requests to make a capture private and return an access seed. Prior to this patch, the handler unconditionally called lookyloo.change_visibility(capture_uuid, visibility='private') and returned the resulting seed to the caller, regardless of whether the capture was already private or whether the caller had any legitimate relationship to it. In Lookyloo's private-capture model the seed is the sole access token: possession of a valid seed grants full read access to the capture's HAR data, page HTML, screenshot, cookies, and storage state. Because the endpoint performed no authentication or ownership check, any unauthenticated party who knew a capture's UUID could obtain a valid seed and read the entire private capture, constituting a confidentiality bypass. The patch introduces a check on the capture's current privacy state before seed generation: when the capture is already private the handler now calls lookyloo.add_seed(capture_uuid, None) rather than change_visibility, and it initialises the cache lookup using session['known_private'] so that the session context influences the code path taken. Error responses are also sanitised to avoid leaking internal exception details to the client. The patch does not add an explicit authentication decorator or ownership check to the endpoint itself; the security improvement relies on the altered seed-generation logic and session-aware cache initialisation."
+          }
+        ],
+        "affected": [
+          {
+            "vendor": "Lookyloo",
+            "product": "lookyloo",
+            "cpes": [
+              "cpe:2.3:a:lookyloo:lookyloo:*:*:*:*:*:*:*:*"
+            ],
+            "versions": [
+              {
+                "version": "1.43.2",
+                "status": "affected",
+                "versionType": "tagged release"
+              }
+            ],
+            "modules": [
+              "website/web/genericapi.py"
+            ],
+            "programFiles": [],
+            "repo": "https://github.com/Lookyloo/lookyloo"
+          }
+        ],
+        "references": [
+          {
+            "url": "https://github.com/Lookyloo/lookyloo/commit/635defddac44e96b312db744bc99361d9af79404",
+            "name": "Security patch",
+            "tags": [
+              "patch"
+            ]
+          },
+          {
+            "url": "https://vulnerability.circl.lu/disclosure/161b9ff5-62fa-46f8-9658-02bfe7a5b58d",
+            "name": "Vulnerability disclosure"
+          }
+        ],
+        "x_gcve": [
+          {
+            "recordType": "advisory",
+            "extensions": {
+              "bcp-05-x-01": {
+                "ai_annotations": [
+                  {
+                    "scope": "record",
+                    "gna_source": 1,
+                    "tags": [
+                      "ai-computer-assisted:llm-generated",
+                      "ai-computer-assisted:classification"
+                    ],
+                    "description": "Draft vulnerability metadata was generated from a git-format patch using an Ollama-hosted language model. Human validation is required before publication.",
+                    "ai_level": "generated",
+                    "review_status": "partial",
+                    "models": [
+                      {
+                        "name": "qwen4:latest",
+                        "gna_source": 1,
+                        "source": "ollama",
+                        "identifier": "qwen4:latest"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "bcp-05-x-02": {
+                "x_patch2vuln": {
+                  "generator": "patch2vuln.py",
+                  "generatedAt": "2026-12-07T06:39:31.794962Z",
+                  "model": "qwen4:latest",
+                  "source": "https://github.com/Lookyloo/lookyloo/commit/635defddac44e96b312db744bc99361d9af79404.patch",
+                  "patchSha256": "892d09660acd7880059286cb83c11e9b71fb6f124bfcfbec19dfe75faa9d403e",
+                  "patchTruncated": false,
+                  "commit": "635defddac44e96b312db744bc99361d9af79404",
+                  "subject": "fix: Check if a capture is already private before generating",
+                  "patches": [
+                    {
+                      "source": "https://github.com/Lookyloo/lookyloo/commit/635defddac44e96b312db744bc99361d9af79404.patch",
+                      "sourceUrl": "https://github.com/Lookyloo/lookyloo/commit/635defddac44e96b312db744bc99361d9af79404.patch",
+                      "patchSha256": "892d09660acd7880059286cb83c11e9b71fb6f124bfcfbec19dfe75faa9d403e",
+                      "commit": "635defddac44e96b312db744bc99361d9af79404",
+                      "subject": "fix: Check if a capture is already private before generating",
+                      "date": "Mon, 7 Dec 2026 01:45:05 +0100",
+                      "retrievedAt": "2026-12-07T06:38:41.967850Z"
+                    }
+                  ],
+                  "confidence": "medium",
+                  "assumptions": [
+                    "The analyst-supplied report identifies version 1.43.2 as affected; no fixed version is confirmed by the patch metadata alone.",
+                    "The patch does not add an explicit authentication decorator or ownership check to the CapturePrivate endpoint; the security improvement relies on altered seed-generation logic and session-aware cache initialisation, which may constitute a partial rather than complete fix for the missing-authorization weakness.",
+                    "CVSS AT:N is assigned on the assumption that knowledge of a capture UUID does not constitute a CVSS v4.0 'Attack Requirement' in the physical sense; if UUID knowledge is treated as a prerequisite, AT:P could be argued.",
+                    "CVSS SC:H is assigned because the confidentiality impact crosses a security boundary (unauthenticated caller accessing another user's private capture data); this is an interpretive choice.",
+                    "The CAPEC-22 mapping is uncertain; CAPEC-22 typically describes client-side trust exploitation, whereas the weakness here is a server-side missing authorization check. It is selected as the closest available pattern given the evidence, and no more precise CAPEC identifier can be confirmed from the patch alone.",
+                    "No CVE identifier, advisory reference, or fixed-version tag is available from the supplied metadata.",
+                    "The endpoint path in the analyst report contains a double slash (/admin//private); the actual route pattern is assumed to be /admin/<capture_uuid>/private based on standard Flask routing conventions."
+                  ],
+                  "fixSummary": "The handler now inspects whether the target capture is already private before generating a seed. If the capture is already private, a new seed is produced via lookyloo.add_seed rather than change_visibility, and the cache is initialised with the session's known_private seed context. Internal exception details are no longer returned to the client; a generic error message is returned instead and the real exception is logged server-side. This reduces the information available to an unauthenticated caller and changes the seed-issuance path for already-private captures.",
+                  "patchSummary": "In website/web/genericapi.py, the CapturePrivate.post method was modified: (1) a lookyloo.capture_cache call is added, seeded from session['known_private'].get(capture_uuid); (2) a conditional branch checks cache.private — if True, lookyloo.add_seed(capture_uuid, None) is called to produce a seed; if False, the original change_visibility path is retained; (3) the seed variable is given a type annotation (str | None); (4) the exception handler now logs the real error via api.logger.warning and returns a generic 'Unable to make capture private' message to the client instead of interpolating the exception string into the response body.",
+                  "credits": [
+                    {
+                      "lang": "en",
+                      "value": "Raphaël Vinot",
+                      "type": "remediation developer"
+                    }
+                  ],
+                  "cvssRationale": "AV:N — the endpoint is reachable over the network. AC:L — no special conditions beyond knowing the capture UUID are required. AT:N — no additional attack requirements beyond UUID knowledge (UUIDs are not secret but are not trivially enumerable; treated as no special requirement). PR:N — no authentication or privileges are required by the endpoint. UI:N — no user interaction is needed. VC:H — a successful request returns a valid seed that grants full read access to private capture content (HAR, HTML, screenshot, cookies, storage state), constituting high confidentiality impact. VI:N — no integrity impact is evidenced. VA:N — no availability impact is evidenced. SC:H — the impact crosses a security boundary: an unauthenticated caller gains access to data belonging to a different security context (the capture owner). SI:N — no system integrity impact. SA:N — no system availability impact.",
+                  "ssvc": {
+                    "version": "2.0.3",
+                    "role": "Supplier",
+                    "timestamp": "2026-12-07T06:39:31Z",
+                    "options": [
+                      {
+                        "Exploitation": "poc"
+                      },
+                      {
+                        "Automatable": "yes"
+                      },
+                      {
+                        "Technical Impact": "total"
+                      }
+                    ]
+                  },
+                  "weaknessRationale": [
+                    {
+                      "cweId": "CWE-862",
+                      "rationale": "The endpoint performs no ownership or authorization check before issuing a seed that grants access to a private capture. The patch adds a state check (cache.private) but does not add an explicit authorization gate, so the missing-authorization weakness is only partially addressed."
+                    },
+                    {
+                      "cweId": "CWE-306",
+                      "rationale": "The endpoint is reachable without any authentication, allowing unauthenticated callers to trigger seed issuance for private captures. The patch does not add an authentication requirement to the route."
+                    }
+                  ],
+                  "capecRationale": [
+                    {
+                      "capecId": "CAPEC-22",
+                      "rationale": "The endpoint trusts that any caller requesting a seed for a capture UUID is entitled to access it, without verifying identity or ownership. This maps to CAPEC-22 in the sense that the server trusts the client's implicit claim of ownership. The mapping is uncertain because CAPEC-22 typically describes client-side trust exploitation; the closest available pattern for a missing server-side authorization check on a state-changing API endpoint is selected here as the best fit given the evidence."
+                    }
+                  ],
+                  "draft": false,
+                  "modelComparison": {
+                    "selectedModel": "qwen4:latest",
+                    "selectionMethod": "deterministic-consensus-v1",
+                    "selectionNotice": "The selected result is closest to model consensus; this heuristic does not establish factual correctness and human review remains required.",
+                    "rankings": [
+                      {
+                        "model": "qwen4:latest",
+                        "score": 5,
+                        "agreementScore": 11,
+                        "confidence": "medium",
+                        "assumptionCount": 7
+                      }
+                    ],
+                    "potentialErrors": []
+                  }
+                }
+              },
+              "bcp-05-x-03": {
+                "x_timeline": {
+                  "events": [
+                    {
+                      "type": "fix-developed",
+                      "timestamp": "2026-12-07T00:45:05Z",
+                      "description": "Corrective change authored (635defddac44e96b312db744bc99361d9af79404): fix: Check if a capture is already private before generating",
+                      "references": [
+                        "https://github.com/Lookyloo/lookyloo/commit/635defddac44e96b312db744bc99361d9af79404.patch"
+                      ],
+                      "id": "evt-fix-developed-1"
+                    },
+                    {
+                      "id": "evt-fix-available-1",
+                      "type": "fix-available",
+                      "timestamp": "2026-12-07T06:38:41.967850Z",
+                      "description": "Patch retrieved from the supplied URL; retrieval time is used as the default availability time.",
+                      "references": [
+                        "https://github.com/Lookyloo/lookyloo/commit/635defddac44e96b312db744bc99361d9af79404.patch"
+                      ]
+                    },
+                    {
+                      "id": "evt-advisory-published",
+                      "type": "advisory-published",
+                      "timestamp": "2026-12-07T06:40:42Z",
+                      "actor": "gna",
+                      "description": "Published as a draft."
+                    },
+                    {
+                      "id": "evt-final-20261207T064402Z",
+                      "type": "advisory-updated",
+                      "timestamp": "2026-12-07T06:44:02Z",
+                      "actor": "gna",
+                      "description": "Draft made final."
+                    }
+                  ]
+                }
+              },
+              "bcp-05-x-05": {
+                "x_state": {
+                  "asOf": "2026-12-07T06:51:16Z",
+                  "publication": {
+                    "status": "published",
+                    "visibility": "public",
+                    "maturity": "final"
+                  },
+                  "relatedEvents": [
+                    "evt-advisory-published"
+                  ]
+                }
+              }
+            },
+            "vulnId": "GCVE-1-2026-20381"
+          }
+        ],
+        "title": "Lookyloo CapturePrivate endpoint re-issues access seeds for already-private captures without authorization",
+        "problemTypes": [
+          {
+            "descriptions": [
+              {
+                "lang": "en",
+                "cweId": "CWE-862",
+                "description": "CWE-862 Missing Authorization",
+                "type": "CWE"
+              }
+            ]
+          },
+          {
+            "descriptions": [
+              {
+                "lang": "en",
+                "cweId": "CWE-306",
+                "description": "CWE-306 Missing Authentication for Critical Function",
+                "type": "CWE"
+              }
+            ]
+          }
+        ],
+        "metrics": [
+          {
+            "format": "CVSS",
+            "scenarios": [
+              {
+                "lang": "en",
+                "value": "GENERAL"
+              }
+            ],
+            "cvssV4_0": {
+              "version": "4.0",
+              "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N",
+              "baseScore": 9.2,
+              "baseSeverity": "CRITICAL",
+              "attackVector": "NETWORK",
+              "attackComplexity": "LOW",
+              "attackRequirements": "NONE",
+              "privilegesRequired": "NONE",
+              "userInteraction": "NONE",
+              "vulnConfidentialityImpact": "HIGH",
+              "vulnIntegrityImpact": "NONE",
+              "vulnAvailabilityImpact": "NONE",
+              "subConfidentialityImpact": "HIGH",
+              "subIntegrityImpact": "NONE",
+              "subAvailabilityImpact": "NONE",
+              "Safety": "NOT_DEFINED",
+              "Automatable": "NOT_DEFINED",
+              "Recovery": "NOT_DEFINED",
+              "valueDensity": "NOT_DEFINED",
+              "vulnerabilityResponseEffort": "NOT_DEFINED",
+              "providerUrgency": "NOT_DEFINED"
+            }
+          },
+          {
+            "format": "SSVC",
+            "scenarios": [
+              {
+                "lang": "en",
+                "value": "GENERAL"
+              }
+            ],
+            "other": {
+              "type": "SSVC",
+              "content": {
+                "version": "2.0.3",
+                "role": "Supplier",
+                "timestamp": "2026-12-07T06:39:31Z",
+                "options": [
+                  {
+                    "Exploitation": "poc"
+                  },
+                  {
+                    "Automatable": "yes"
+                  },
+                  {
+                    "Technical Impact": "total"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "solutions": [
+          {
+            "lang": "en",
+            "value": "The handler now inspects whether the target capture is already private before generating a seed. If the capture is already private, a new seed is produced via lookyloo.add_seed rather than change_visibility, and the cache is initialised with the session's known_private seed context. Internal exception details are no longer returned to the client; a generic error message is returned instead and the real exception is logged server-side. This reduces the information available to an unauthenticated caller and changes the seed-issuance path for already-private captures."
+          }
+        ],
+        "impacts": [
+          {
+            "capecId": "CAPEC-22",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "CAPEC-22 Exploiting Trust in Client"
+              }
+            ]
+          }
+        ],
+        "credits": [
+          {
+            "lang": "en",
+            "value": "Raphaël Vinot",
+            "type": "remediation developer"
+          },
+          {
+            "lang": "en",
+            "type": "reporter",
+            "value": "zeroxjacks"
+          }
+        ],
+        "cpeApplicability": [
+          {
+            "nodes": [
+              {
+                "operator": "OR",
+                "negate": false,
+                "cpeMatch": [
+                  {
+                    "vulnerable": true,
+                    "criteria": "cpe:2.3:a:lookyloo:lookyloo:1.43.2:*:*:*:*:*:*:*"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+]
