@@ -1,0 +1,5579 @@
+[Sat Dec 26 05:17:05 UTC 2026] Latest CVEs:
+[
+  {
+    "id": "PYSEC-2025-19",
+    "modified": "2027-07-09T15:54:00+00:00",
+    "published": "2025-03-03T19:15:34+00:00",
+    "aliases": [
+      "CVE-2025-1889",
+      "GHSA-769v-p64c-89pr"
+    ],
+    "details": "picklescan before 0.0.22 only considers standard pickle file extensions in the scope for its vulnerability scan. An attacker could craft a malicious model that uses Pickle and include a malicious pickle file with a non-standard file extension. Because the malicious pickle file inclusion is not considered as part of the scope of picklescan, the file would pass security checks and appear to be safe, when it could instead prove to be problematic.",
+    "affected": [
+      {
+        "package": {
+          "ecosystem": "PyPI",
+          "name": "picklescan",
+          "purl": "pkg:pypi/picklescan"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "0.0.22"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "0.0.1",
+          "0.0.10",
+          "0.0.11",
+          "0.0.12",
+          "0.0.13",
+          "0.0.14",
+          "0.0.15",
+          "0.0.16",
+          "0.0.17",
+          "0.0.18",
+          "0.0.19",
+          "0.0.2",
+          "0.0.20",
+          "0.0.21",
+          "0.0.3",
+          "0.0.4",
+          "0.0.5",
+          "0.0.6",
+          "0.0.7",
+          "0.0.8",
+          "0.0.9"
+        ]
+      }
+    ],
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      }
+    ],
+    "references": [
+      {
+        "type": "EVIDENCE",
+        "url": "https://sites.google.com/sonatype.com/vulnerabilities/cve-2025-1889"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://github.com/advisories/GHSA-769v-p64c-89pr"
+      }
+    ],
+    "containers": {
+      "cna": {
+        "x_gcve": [
+          {
+            "vulnId": "pysec-2025-19",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "PYSEC-2024-115",
+    "details": "A vulnerability in the GraphCypherQAChain class of langchain-ai/langchain-community version 0.2.5 allows for SQL injection through prompt injection. This vulnerability can lead to unauthorized data manipulation, data exfiltration, denial of service (DoS) by deleting all data, breaches in multi-tenant security environments, and data integrity issues. Attackers can create, update, or delete nodes and relationships without proper authorization, extract sensitive data, disrupt services, access data across different tenants, and compromise the integrity of the database.",
+    "aliases": [
+      "CVE-2024-8309",
+      "GHSA-45pg-36p6-83v9"
+    ],
+    "modified": "2027-07-09T15:45:00Z",
+    "published": "2024-11-05T16:04:14Z",
+    "references": [
+      {
+        "type": "EVIDENCE",
+        "url": "https://huntr.com/bounties/8f4ad910-7fdc-4089-8f0a-b5df5f32e7c5"
+      },
+      {
+        "type": "WEB",
+        "url": "https://huntr.com/bounties/8f4ad910-7fdc-4089-8f0a-b5df5f32e7c5"
+      },
+      {
+        "type": "FIX",
+        "url": "https://github.com/langchain-ai/langchain/commit/c2a3021bb0c5f54649d380b42a0684ca5778c255"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://github.com/advisories/GHSA-45pg-36p6-83v9"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "langchain-community",
+          "ecosystem": "PyPI",
+          "purl": "pkg:pypi/langchain-community"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0.2.0"
+              },
+              {
+                "fixed": "0.3.0"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "0.2.0",
+          "0.2.1",
+          "0.2.2",
+          "0.2.3",
+          "0.2.4",
+          "0.2.5",
+          "0.2.6",
+          "0.2.7",
+          "0.2.9",
+          "0.2.10",
+          "0.2.11",
+          "0.2.12",
+          "0.2.13",
+          "0.2.15",
+          "0.2.16",
+          "0.2.17",
+          "0.2.18",
+          "0.2.14",
+          "0.3.0.dev1",
+          "0.3.0.dev2",
+          "0.2.19"
+        ]
+      }
+    ],
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      }
+    ],
+    "containers": {
+      "cna": {
+        "x_gcve": [
+          {
+            "vulnId": "pysec-2024-115",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.8.0",
+    "id": "DHI-eof4-tiws-iput-tc7a",
+    "modified": "2026-12-26T05:01:40Z",
+    "published": "2026-11-19T21:09:05Z",
+    "upstream": [
+      "CVE-2026-39836"
+    ],
+    "summary": "The Dial and LookupPort functions panic on Windows when provided with an input containing a NUL (0).",
+    "details": "The Dial and LookupPort functions panic on Windows when provided with an input containing a NUL (0).",
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "cert-manager-controller-dev",
+          "purl": "pkg:apk/dhi/cert-manager-controller-dev"
+        },
+        "versions": [
+          "1.19.4-r0",
+          "1.20.0-r0",
+          "1.20.0-r1",
+          "1.20.0-r2",
+          "1.20.0-r3",
+          "1.20.1-r0",
+          "1.20.1-r1",
+          "1.20.2-r0",
+          "1.20.2-r1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "cert-manager-controller-fips-dev",
+          "purl": "pkg:apk/dhi/cert-manager-controller-fips-dev"
+        },
+        "versions": [
+          "1.19.4-r0",
+          "1.20.0-r0",
+          "1.20.0-r1",
+          "1.20.0-r2",
+          "1.20.0-r3",
+          "1.20.1-r0",
+          "1.20.1-r1",
+          "1.20.2-r0",
+          "1.20.2-r1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "cert-manager-controller-fips",
+          "purl": "pkg:apk/dhi/cert-manager-controller-fips"
+        },
+        "versions": [
+          "1.19.4-r0",
+          "1.20.0-r0",
+          "1.20.0-r1",
+          "1.20.0-r2",
+          "1.20.0-r3",
+          "1.20.1-r0",
+          "1.20.1-r1",
+          "1.20.2-r0",
+          "1.20.2-r1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "cert-manager-controller",
+          "purl": "pkg:apk/dhi/cert-manager-controller"
+        },
+        "versions": [
+          "1.19.4-r0",
+          "1.20.0-r0",
+          "1.20.0-r1",
+          "1.20.0-r2",
+          "1.20.0-r3",
+          "1.20.1-r0",
+          "1.20.1-r1",
+          "1.20.2-r0",
+          "1.20.2-r1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "cilium-operator-dev",
+          "purl": "pkg:apk/dhi/cilium-operator-dev"
+        },
+        "versions": [
+          "1.19.1-r0",
+          "1.19.1-r1",
+          "1.19.1-r2",
+          "1.19.1-r3",
+          "1.19.1-r4",
+          "1.19.1-r5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "cilium-operator-fips-dev",
+          "purl": "pkg:apk/dhi/cilium-operator-fips-dev"
+        },
+        "versions": [
+          "1.19.1-r0",
+          "1.19.1-r1",
+          "1.19.1-r2",
+          "1.19.1-r3",
+          "1.19.1-r4",
+          "1.19.1-r5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "cilium-operator-fips",
+          "purl": "pkg:apk/dhi/cilium-operator-fips"
+        },
+        "versions": [
+          "1.19.1-r0",
+          "1.19.1-r1",
+          "1.19.1-r2",
+          "1.19.1-r3",
+          "1.19.1-r4",
+          "1.19.1-r5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "cilium-operator",
+          "purl": "pkg:apk/dhi/cilium-operator"
+        },
+        "versions": [
+          "1.19.1-r0",
+          "1.19.1-r1",
+          "1.19.1-r2",
+          "1.19.1-r3",
+          "1.19.1-r4",
+          "1.19.1-r5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "delve-dev",
+          "purl": "pkg:apk/dhi/delve-dev"
+        },
+        "versions": [
+          "1.26.0-r0",
+          "1.26.1-r0",
+          "1.26.1-r1",
+          "1.26.1-r2",
+          "1.26.1-r3",
+          "1.26.1-r4",
+          "1.26.2-r0",
+          "1.26.2-r1",
+          "1.26.3-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "delve-fips-dev",
+          "purl": "pkg:apk/dhi/delve-fips-dev"
+        },
+        "versions": [
+          "1.26.0-r0",
+          "1.26.1-r0",
+          "1.26.1-r1",
+          "1.26.1-r2",
+          "1.26.1-r3",
+          "1.26.1-r4",
+          "1.26.2-r0",
+          "1.26.2-r1",
+          "1.26.3-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "delve-fips",
+          "purl": "pkg:apk/dhi/delve-fips"
+        },
+        "versions": [
+          "1.26.0-r0",
+          "1.26.1-r0",
+          "1.26.1-r1",
+          "1.26.1-r2",
+          "1.26.1-r3",
+          "1.26.1-r4",
+          "1.26.2-r0",
+          "1.26.2-r1",
+          "1.26.3-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "delve",
+          "purl": "pkg:apk/dhi/delve"
+        },
+        "versions": [
+          "1.26.0-r0",
+          "1.26.1-r0",
+          "1.26.1-r1",
+          "1.26.1-r2",
+          "1.26.1-r3",
+          "1.26.1-r4",
+          "1.26.2-r0",
+          "1.26.2-r1",
+          "1.26.3-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "docker-cli-scout-cli-fips",
+          "purl": "pkg:apk/dhi/docker-cli-scout-cli-fips"
+        },
+        "versions": [
+          "1.20.4-r1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "docker-cli-scout-cli",
+          "purl": "pkg:apk/dhi/docker-cli-scout-cli"
+        },
+        "versions": [
+          "1.20.4-r1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "go",
+          "purl": "pkg:apk/dhi/go"
+        },
+        "versions": [
+          "1.25.5-r0",
+          "1.25.6-r0",
+          "1.25.7-r0",
+          "1.25.8-r0",
+          "1.25.9-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "golang-1.24-dev",
+          "purl": "pkg:apk/dhi/golang-1.24-dev"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "1.24.13-r3"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "1.24.13-r10",
+          "1.24.13-r11",
+          "1.24.13-r12",
+          "1.24.13-r13",
+          "1.24.13-r3",
+          "1.24.13-r4",
+          "1.24.13-r5",
+          "1.24.13-r6",
+          "1.24.13-r7",
+          "1.24.13-r8",
+          "1.24.13-r9"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "golang-1.24",
+          "purl": "pkg:apk/dhi/golang-1.24"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "1.24.13-r3"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "1.24.12-r0",
+          "1.24.13-r10",
+          "1.24.13-r11",
+          "1.24.13-r12",
+          "1.24.13-r13",
+          "1.24.13-r3",
+          "1.24.13-r4",
+          "1.24.13-r5",
+          "1.24.13-r6",
+          "1.24.13-r7",
+          "1.24.13-r8",
+          "1.24.13-r9"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "golang-1.25-dev",
+          "purl": "pkg:apk/dhi/golang-1.25-dev"
+        },
+        "versions": [
+          "1.25.8-r3",
+          "1.25.9-r3"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "golang-1.25",
+          "purl": "pkg:apk/dhi/golang-1.25"
+        },
+        "versions": [
+          "1.25.6-r0",
+          "1.25.8-r3",
+          "1.25.9-r3"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "golang-1.26-dev",
+          "purl": "pkg:apk/dhi/golang-1.26-dev"
+        },
+        "versions": [
+          "1.26.1-r3",
+          "1.26.2-r3"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "golang-1.26",
+          "purl": "pkg:apk/dhi/golang-1.26"
+        },
+        "versions": [
+          "1.26.1-r3",
+          "1.26.2-r3"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "gosu-dev",
+          "purl": "pkg:apk/dhi/gosu-dev"
+        },
+        "versions": [
+          "1.19-r1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "grype-dev",
+          "purl": "pkg:apk/dhi/grype-dev"
+        },
+        "versions": [
+          "0.109.0-r0",
+          "0.109.0-r1",
+          "0.109.1-r1",
+          "0.109.1-r2",
+          "0.109.1-r3",
+          "0.109.1-r4",
+          "0.110.0-r0",
+          "0.110.0-r1",
+          "0.111.0-r0",
+          "0.111.0-r1",
+          "0.111.1-r0",
+          "0.112.0-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "grype-fips-dev",
+          "purl": "pkg:apk/dhi/grype-fips-dev"
+        },
+        "versions": [
+          "0.109.0-r0",
+          "0.109.0-r1",
+          "0.109.1-r1",
+          "0.109.1-r2",
+          "0.109.1-r3",
+          "0.109.1-r4",
+          "0.110.0-r0",
+          "0.110.0-r1",
+          "0.111.0-r0",
+          "0.111.0-r1",
+          "0.111.1-r0",
+          "0.112.0-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "grype-fips",
+          "purl": "pkg:apk/dhi/grype-fips"
+        },
+        "versions": [
+          "0.109.0-r0",
+          "0.109.0-r1",
+          "0.109.1-r1",
+          "0.109.1-r2",
+          "0.109.1-r3",
+          "0.109.1-r4",
+          "0.110.0-r0",
+          "0.110.0-r1",
+          "0.111.0-r0",
+          "0.111.0-r1",
+          "0.111.1-r0",
+          "0.112.0-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "grype",
+          "purl": "pkg:apk/dhi/grype"
+        },
+        "versions": [
+          "0.109.0-r0",
+          "0.109.0-r1",
+          "0.109.1-r1",
+          "0.109.1-r2",
+          "0.109.1-r3",
+          "0.109.1-r4",
+          "0.110.0-r0",
+          "0.110.0-r1",
+          "0.111.0-r0",
+          "0.111.0-r1",
+          "0.111.1-r0",
+          "0.112.0-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "helm-dev",
+          "purl": "pkg:apk/dhi/helm-dev"
+        },
+        "versions": [
+          "3.20.0-r0",
+          "3.20.1-r0",
+          "3.20.1-r2",
+          "3.20.1-r3",
+          "3.20.1-r4",
+          "3.20.1-r5",
+          "3.20.2-r0",
+          "3.20.2-r1",
+          "4.1.1-r0",
+          "4.1.1-r1",
+          "4.1.3-r1",
+          "4.1.3-r2",
+          "4.1.3-r3",
+          "4.1.3-r4",
+          "4.1.3-r5",
+          "4.1.4-r0",
+          "4.1.4-r1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "helm-fips-dev",
+          "purl": "pkg:apk/dhi/helm-fips-dev"
+        },
+        "versions": [
+          "3.20.0-r0",
+          "3.20.1-r0",
+          "3.20.1-r2",
+          "3.20.1-r3",
+          "3.20.1-r4",
+          "3.20.1-r5",
+          "3.20.2-r0",
+          "3.20.2-r1",
+          "4.1.1-r0",
+          "4.1.1-r1",
+          "4.1.3-r1",
+          "4.1.3-r2",
+          "4.1.3-r3",
+          "4.1.3-r4",
+          "4.1.3-r5",
+          "4.1.4-r0",
+          "4.1.4-r1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "helm-fips",
+          "purl": "pkg:apk/dhi/helm-fips"
+        },
+        "versions": [
+          "3.20.0-r0",
+          "3.20.1-r0",
+          "3.20.1-r2",
+          "3.20.1-r3",
+          "3.20.1-r4",
+          "3.20.1-r5",
+          "3.20.2-r0",
+          "3.20.2-r1",
+          "4.1.1-r0",
+          "4.1.1-r1",
+          "4.1.3-r1",
+          "4.1.3-r2",
+          "4.1.3-r3",
+          "4.1.3-r4",
+          "4.1.3-r5",
+          "4.1.4-r0",
+          "4.1.4-r1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "helm",
+          "purl": "pkg:apk/dhi/helm"
+        },
+        "versions": [
+          "3.20.0-r0",
+          "3.20.1-r0",
+          "3.20.1-r2",
+          "3.20.1-r3",
+          "3.20.1-r4",
+          "3.20.1-r5",
+          "3.20.2-r0",
+          "3.20.2-r1",
+          "4.1.1-r0",
+          "4.1.1-r1",
+          "4.1.3-r1",
+          "4.1.3-r2",
+          "4.1.3-r3",
+          "4.1.3-r4",
+          "4.1.3-r5",
+          "4.1.4-r0",
+          "4.1.4-r1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kserve-controller-dev",
+          "purl": "pkg:apk/dhi/kserve-controller-dev"
+        },
+        "versions": [
+          "0.16.0-r0",
+          "0.17.0-r0",
+          "0.17.0-r1",
+          "0.17.0-r2",
+          "0.17.0-r3",
+          "0.17.0-r4",
+          "0.17.0-r5",
+          "0.18.0-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kserve-controller-fips-dev",
+          "purl": "pkg:apk/dhi/kserve-controller-fips-dev"
+        },
+        "versions": [
+          "0.16.0-r0",
+          "0.17.0-r0",
+          "0.17.0-r1",
+          "0.17.0-r2",
+          "0.17.0-r3",
+          "0.17.0-r4",
+          "0.17.0-r5",
+          "0.18.0-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kserve-controller-fips",
+          "purl": "pkg:apk/dhi/kserve-controller-fips"
+        },
+        "versions": [
+          "0.16.0-r0",
+          "0.17.0-r0",
+          "0.17.0-r1",
+          "0.17.0-r2",
+          "0.17.0-r3",
+          "0.17.0-r4",
+          "0.17.0-r5",
+          "0.18.0-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kserve-controller",
+          "purl": "pkg:apk/dhi/kserve-controller"
+        },
+        "versions": [
+          "0.16.0-r0",
+          "0.17.0-r0",
+          "0.17.0-r1",
+          "0.17.0-r2",
+          "0.17.0-r3",
+          "0.17.0-r4",
+          "0.17.0-r5",
+          "0.18.0-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kube-rbac-proxy-dev",
+          "purl": "pkg:apk/dhi/kube-rbac-proxy-dev"
+        },
+        "versions": [
+          "0.21.0-r0",
+          "0.21.0-r1",
+          "0.21.0-r2",
+          "0.21.1-r2",
+          "0.21.1-r3",
+          "0.21.2-r0",
+          "0.21.2-r1",
+          "0.21.2-r2",
+          "0.21.2-r3",
+          "0.22.0-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kube-rbac-proxy-fips-dev",
+          "purl": "pkg:apk/dhi/kube-rbac-proxy-fips-dev"
+        },
+        "versions": [
+          "0.21.0-r0",
+          "0.21.0-r1",
+          "0.21.0-r2",
+          "0.21.1-r2",
+          "0.21.1-r3",
+          "0.21.2-r0",
+          "0.21.2-r1",
+          "0.21.2-r2",
+          "0.21.2-r3",
+          "0.22.0-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kube-rbac-proxy-fips",
+          "purl": "pkg:apk/dhi/kube-rbac-proxy-fips"
+        },
+        "versions": [
+          "0.21.0-r0",
+          "0.21.0-r1",
+          "0.21.0-r2",
+          "0.21.1-r2",
+          "0.21.1-r3",
+          "0.21.2-r0",
+          "0.21.2-r1",
+          "0.21.2-r2",
+          "0.21.2-r3",
+          "0.22.0-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kube-rbac-proxy",
+          "purl": "pkg:apk/dhi/kube-rbac-proxy"
+        },
+        "versions": [
+          "0.21.0-r0",
+          "0.21.0-r1",
+          "0.21.0-r2",
+          "0.21.1-r2",
+          "0.21.1-r3",
+          "0.21.2-r0",
+          "0.21.2-r1",
+          "0.21.2-r2",
+          "0.21.2-r3",
+          "0.22.0-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kube-state-metrics-fips-dev",
+          "purl": "pkg:apk/dhi/kube-state-metrics-fips-dev"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "2.18.0-r0"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "2.18.0-r0",
+          "2.18.0-r1",
+          "2.18.0-r2",
+          "2.18.0-r3",
+          "2.18.0-r4",
+          "2.18.0-r5",
+          "2.18.0-r6",
+          "2.19.0-r0",
+          "2.19.0-r1",
+          "2.19.1-r0",
+          "2.19.1-r1",
+          "2.19.1-r2",
+          "2.19.1-r3",
+          "2.19.1-r4",
+          "2.20.0-r0",
+          "2.20.0-r1",
+          "2.20.0-r10",
+          "2.20.0-r11",
+          "2.20.0-r12",
+          "2.20.0-r13",
+          "2.20.0-r14",
+          "2.20.0-r2",
+          "2.20.0-r3",
+          "2.20.0-r4",
+          "2.20.0-r5",
+          "2.20.0-r6",
+          "2.20.0-r7",
+          "2.20.0-r8",
+          "2.20.0-r9",
+          "2.21.0-r0",
+          "2.21.0-r1",
+          "2.21.0-r2",
+          "2.21.0-r3"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kube-state-metrics-fips",
+          "purl": "pkg:apk/dhi/kube-state-metrics-fips"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "2.18.0-r0"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "2.18.0-r0",
+          "2.18.0-r1",
+          "2.18.0-r2",
+          "2.18.0-r3",
+          "2.18.0-r4",
+          "2.18.0-r5",
+          "2.18.0-r6",
+          "2.19.0-r0",
+          "2.19.0-r1",
+          "2.19.1-r0",
+          "2.19.1-r1",
+          "2.19.1-r2",
+          "2.19.1-r3",
+          "2.19.1-r4",
+          "2.20.0-r0",
+          "2.20.0-r1",
+          "2.20.0-r10",
+          "2.20.0-r11",
+          "2.20.0-r12",
+          "2.20.0-r13",
+          "2.20.0-r14",
+          "2.20.0-r2",
+          "2.20.0-r3",
+          "2.20.0-r4",
+          "2.20.0-r5",
+          "2.20.0-r6",
+          "2.20.0-r7",
+          "2.20.0-r8",
+          "2.20.0-r9",
+          "2.21.0-r0",
+          "2.21.0-r1",
+          "2.21.0-r2",
+          "2.21.0-r3"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kube-webhook-certgen-dev",
+          "purl": "pkg:apk/dhi/kube-webhook-certgen-dev"
+        },
+        "versions": [
+          "1.7.8-r0",
+          "1.7.8-r1",
+          "1.7.8-r2",
+          "1.7.8-r3",
+          "1.7.9-r0",
+          "1.8.0-r0",
+          "1.8.0-r1",
+          "1.8.1-r0",
+          "1.8.1-r1",
+          "1.8.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kube-webhook-certgen-fips-dev",
+          "purl": "pkg:apk/dhi/kube-webhook-certgen-fips-dev"
+        },
+        "versions": [
+          "1.7.8-r0",
+          "1.7.8-r1",
+          "1.7.8-r2",
+          "1.7.8-r3",
+          "1.7.9-r0",
+          "1.8.0-r0",
+          "1.8.0-r1",
+          "1.8.1-r0",
+          "1.8.1-r1",
+          "1.8.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kube-webhook-certgen-fips",
+          "purl": "pkg:apk/dhi/kube-webhook-certgen-fips"
+        },
+        "versions": [
+          "1.7.8-r0",
+          "1.7.8-r1",
+          "1.7.8-r2",
+          "1.7.8-r3",
+          "1.7.9-r0",
+          "1.8.0-r0",
+          "1.8.0-r1",
+          "1.8.1-r0",
+          "1.8.1-r1",
+          "1.8.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kube-webhook-certgen",
+          "purl": "pkg:apk/dhi/kube-webhook-certgen"
+        },
+        "versions": [
+          "1.7.8-r0",
+          "1.7.8-r1",
+          "1.7.8-r2",
+          "1.7.8-r3",
+          "1.7.9-r0",
+          "1.8.0-r0",
+          "1.8.0-r1",
+          "1.8.1-r0",
+          "1.8.1-r1",
+          "1.8.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kubectl-fips",
+          "purl": "pkg:apk/dhi/kubectl-fips"
+        },
+        "versions": [
+          "1.33.10-r0",
+          "1.33.10-r1",
+          "1.33.11-r0",
+          "1.33.7-r0",
+          "1.33.9-r0",
+          "1.33.9-r1",
+          "1.33.9-r2"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kubectl",
+          "purl": "pkg:apk/dhi/kubectl"
+        },
+        "versions": [
+          "1.33.10-r0",
+          "1.33.10-r1",
+          "1.33.11-r0",
+          "1.33.7-r0",
+          "1.33.9-r0",
+          "1.33.9-r1",
+          "1.33.9-r2"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kubevirt-dev",
+          "purl": "pkg:apk/dhi/kubevirt-dev"
+        },
+        "versions": [
+          "1.6.5-r0",
+          "1.7.3-r0",
+          "1.8.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kubevirt-fips-dev",
+          "purl": "pkg:apk/dhi/kubevirt-fips-dev"
+        },
+        "versions": [
+          "1.6.5-r0",
+          "1.7.3-r0",
+          "1.8.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kubevirt-fips",
+          "purl": "pkg:apk/dhi/kubevirt-fips"
+        },
+        "versions": [
+          "1.6.5-r0",
+          "1.7.3-r0",
+          "1.8.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kubevirt",
+          "purl": "pkg:apk/dhi/kubevirt"
+        },
+        "versions": [
+          "1.6.5-r0",
+          "1.7.3-r0",
+          "1.8.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-background-controller-dev",
+          "purl": "pkg:apk/dhi/kyverno-background-controller-dev"
+        },
+        "versions": [
+          "1.15.3-r0",
+          "1.16.3-r0",
+          "1.16.4-r0",
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-background-controller-fips-dev",
+          "purl": "pkg:apk/dhi/kyverno-background-controller-fips-dev"
+        },
+        "versions": [
+          "1.15.3-r0",
+          "1.16.3-r0",
+          "1.16.4-r0",
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-background-controller-fips",
+          "purl": "pkg:apk/dhi/kyverno-background-controller-fips"
+        },
+        "versions": [
+          "1.15.3-r0",
+          "1.16.3-r0",
+          "1.16.4-r0",
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-background-controller",
+          "purl": "pkg:apk/dhi/kyverno-background-controller"
+        },
+        "versions": [
+          "1.15.3-r0",
+          "1.16.3-r0",
+          "1.16.4-r0",
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-cleanup-controller-dev",
+          "purl": "pkg:apk/dhi/kyverno-cleanup-controller-dev"
+        },
+        "versions": [
+          "1.15.3-r0",
+          "1.16.3-r0",
+          "1.16.4-r0",
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-cleanup-controller-fips-dev",
+          "purl": "pkg:apk/dhi/kyverno-cleanup-controller-fips-dev"
+        },
+        "versions": [
+          "1.15.3-r0",
+          "1.16.3-r0",
+          "1.16.4-r0",
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-cleanup-controller-fips",
+          "purl": "pkg:apk/dhi/kyverno-cleanup-controller-fips"
+        },
+        "versions": [
+          "1.15.3-r0",
+          "1.16.3-r0",
+          "1.16.4-r0",
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-cleanup-controller",
+          "purl": "pkg:apk/dhi/kyverno-cleanup-controller"
+        },
+        "versions": [
+          "1.15.3-r0",
+          "1.16.3-r0",
+          "1.16.4-r0",
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-cli-dev",
+          "purl": "pkg:apk/dhi/kyverno-cli-dev"
+        },
+        "versions": [
+          "1.15.3-r0",
+          "1.16.3-r0",
+          "1.16.4-r0",
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-cli-fips-dev",
+          "purl": "pkg:apk/dhi/kyverno-cli-fips-dev"
+        },
+        "versions": [
+          "1.15.3-r0",
+          "1.16.3-r0",
+          "1.16.4-r0",
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-cli-fips",
+          "purl": "pkg:apk/dhi/kyverno-cli-fips"
+        },
+        "versions": [
+          "1.15.3-r0",
+          "1.16.3-r0",
+          "1.16.4-r0",
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-cli",
+          "purl": "pkg:apk/dhi/kyverno-cli"
+        },
+        "versions": [
+          "1.15.3-r0",
+          "1.16.3-r0",
+          "1.16.4-r0",
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-dev",
+          "purl": "pkg:apk/dhi/kyverno-dev"
+        },
+        "versions": [
+          "1.15.3-r0",
+          "1.16.3-r0",
+          "1.16.4-r0",
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-fips-dev",
+          "purl": "pkg:apk/dhi/kyverno-fips-dev"
+        },
+        "versions": [
+          "1.15.3-r0",
+          "1.16.3-r0",
+          "1.16.4-r0",
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-fips",
+          "purl": "pkg:apk/dhi/kyverno-fips"
+        },
+        "versions": [
+          "1.15.3-r0",
+          "1.16.3-r0",
+          "1.16.4-r0",
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-init-dev",
+          "purl": "pkg:apk/dhi/kyverno-init-dev"
+        },
+        "versions": [
+          "1.15.3-r0",
+          "1.16.3-r0",
+          "1.16.4-r0",
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-init-fips-dev",
+          "purl": "pkg:apk/dhi/kyverno-init-fips-dev"
+        },
+        "versions": [
+          "1.15.3-r0",
+          "1.16.3-r0",
+          "1.16.4-r0",
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-init-fips",
+          "purl": "pkg:apk/dhi/kyverno-init-fips"
+        },
+        "versions": [
+          "1.15.3-r0",
+          "1.16.3-r0",
+          "1.16.4-r0",
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-init",
+          "purl": "pkg:apk/dhi/kyverno-init"
+        },
+        "versions": [
+          "1.15.3-r0",
+          "1.16.3-r0",
+          "1.16.4-r0",
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-readiness-checker-dev",
+          "purl": "pkg:apk/dhi/kyverno-readiness-checker-dev"
+        },
+        "versions": [
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-readiness-checker-fips-dev",
+          "purl": "pkg:apk/dhi/kyverno-readiness-checker-fips-dev"
+        },
+        "versions": [
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-readiness-checker-fips",
+          "purl": "pkg:apk/dhi/kyverno-readiness-checker-fips"
+        },
+        "versions": [
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-readiness-checker",
+          "purl": "pkg:apk/dhi/kyverno-readiness-checker"
+        },
+        "versions": [
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-reports-controller-dev",
+          "purl": "pkg:apk/dhi/kyverno-reports-controller-dev"
+        },
+        "versions": [
+          "1.15.3-r0",
+          "1.16.3-r0",
+          "1.16.4-r0",
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-reports-controller-fips-dev",
+          "purl": "pkg:apk/dhi/kyverno-reports-controller-fips-dev"
+        },
+        "versions": [
+          "1.15.3-r0",
+          "1.16.3-r0",
+          "1.16.4-r0",
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-reports-controller-fips",
+          "purl": "pkg:apk/dhi/kyverno-reports-controller-fips"
+        },
+        "versions": [
+          "1.15.3-r0",
+          "1.16.3-r0",
+          "1.16.4-r0",
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno-reports-controller",
+          "purl": "pkg:apk/dhi/kyverno-reports-controller"
+        },
+        "versions": [
+          "1.15.3-r0",
+          "1.16.3-r0",
+          "1.16.4-r0",
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "kyverno",
+          "purl": "pkg:apk/dhi/kyverno"
+        },
+        "versions": [
+          "1.15.3-r0",
+          "1.16.3-r0",
+          "1.16.4-r0",
+          "1.17.1-r0",
+          "1.17.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "livenessprobe-dev",
+          "purl": "pkg:apk/dhi/livenessprobe-dev"
+        },
+        "versions": [
+          "2.18.0-r0",
+          "2.18.0-r1",
+          "2.18.0-r2",
+          "2.18.0-r3",
+          "2.18.0-r4",
+          "2.18.0-r5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "livenessprobe-fips-dev",
+          "purl": "pkg:apk/dhi/livenessprobe-fips-dev"
+        },
+        "versions": [
+          "2.18.0-r0",
+          "2.18.0-r1",
+          "2.18.0-r2",
+          "2.18.0-r3",
+          "2.18.0-r4",
+          "2.18.0-r5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "livenessprobe-fips",
+          "purl": "pkg:apk/dhi/livenessprobe-fips"
+        },
+        "versions": [
+          "2.18.0-r0",
+          "2.18.0-r1",
+          "2.18.0-r2",
+          "2.18.0-r3",
+          "2.18.0-r4",
+          "2.18.0-r5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "livenessprobe",
+          "purl": "pkg:apk/dhi/livenessprobe"
+        },
+        "versions": [
+          "2.18.0-r0",
+          "2.18.0-r1",
+          "2.18.0-r2",
+          "2.18.0-r3",
+          "2.18.0-r4",
+          "2.18.0-r5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "metrics-server-fips-dev",
+          "purl": "pkg:apk/dhi/metrics-server-fips-dev"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0.8.1-r0"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "0.8.1-r0",
+          "0.8.1-r1",
+          "0.8.1-r10",
+          "0.8.1-r11",
+          "0.8.1-r12",
+          "0.8.1-r2",
+          "0.8.1-r3",
+          "0.8.1-r4",
+          "0.8.1-r5",
+          "0.8.1-r6",
+          "0.8.1-r7",
+          "0.8.1-r8",
+          "0.8.1-r9",
+          "0.9.0-r0",
+          "0.9.0-r1",
+          "0.9.0-r10",
+          "0.9.0-r11",
+          "0.9.0-r12",
+          "0.9.0-r2",
+          "0.9.0-r3",
+          "0.9.0-r4",
+          "0.9.0-r5",
+          "0.9.0-r6",
+          "0.9.0-r7",
+          "0.9.0-r8",
+          "0.9.0-r9",
+          "0.9.1-r0",
+          "0.9.1-r1",
+          "0.9.1-r2",
+          "0.9.1-r3",
+          "0.9.1-r4",
+          "0.9.1-r5",
+          "0.9.1-r6",
+          "0.9.1-r7",
+          "0.9.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "metrics-server-fips",
+          "purl": "pkg:apk/dhi/metrics-server-fips"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0.8.1-r0"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "0.8.1-r0",
+          "0.8.1-r1",
+          "0.8.1-r10",
+          "0.8.1-r11",
+          "0.8.1-r12",
+          "0.8.1-r2",
+          "0.8.1-r3",
+          "0.8.1-r4",
+          "0.8.1-r5",
+          "0.8.1-r6",
+          "0.8.1-r7",
+          "0.8.1-r8",
+          "0.8.1-r9",
+          "0.9.0-r0",
+          "0.9.0-r1",
+          "0.9.0-r10",
+          "0.9.0-r11",
+          "0.9.0-r12",
+          "0.9.0-r2",
+          "0.9.0-r3",
+          "0.9.0-r4",
+          "0.9.0-r5",
+          "0.9.0-r6",
+          "0.9.0-r7",
+          "0.9.0-r8",
+          "0.9.0-r9",
+          "0.9.1-r0",
+          "0.9.1-r1",
+          "0.9.1-r2",
+          "0.9.1-r3",
+          "0.9.1-r4",
+          "0.9.1-r5",
+          "0.9.1-r6",
+          "0.9.1-r7",
+          "0.9.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "minio-els",
+          "purl": "pkg:apk/dhi/minio-els"
+        },
+        "versions": [
+          "0.20251015.172955-r5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.24",
+          "name": "minio-els",
+          "purl": "pkg:apk/dhi/minio-els"
+        },
+        "versions": [
+          "0.20251015.172955-r5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "minio",
+          "purl": "pkg:apk/dhi/minio"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0.20251015.172955-r5"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "0.20251015.172955-r5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.24",
+          "name": "minio",
+          "purl": "pkg:apk/dhi/minio"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0.20251015.172955-r5"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "0.20251015.172955-r5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "node-exporter-dev",
+          "purl": "pkg:apk/dhi/node-exporter-dev"
+        },
+        "versions": [
+          "1.10.2-r0",
+          "1.10.2-r1",
+          "1.10.2-r2",
+          "1.10.2-r3",
+          "1.11.0-r0",
+          "1.11.1-r1",
+          "1.11.1-r2"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "node-exporter-fips-dev",
+          "purl": "pkg:apk/dhi/node-exporter-fips-dev"
+        },
+        "versions": [
+          "1.10.2-r0",
+          "1.10.2-r1",
+          "1.10.2-r2",
+          "1.10.2-r3",
+          "1.11.0-r0",
+          "1.11.1-r1",
+          "1.11.1-r2"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "node-exporter-fips",
+          "purl": "pkg:apk/dhi/node-exporter-fips"
+        },
+        "versions": [
+          "1.10.2-r0",
+          "1.10.2-r1",
+          "1.10.2-r2",
+          "1.10.2-r3",
+          "1.11.0-r0",
+          "1.11.1-r1",
+          "1.11.1-r2"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "node-exporter",
+          "purl": "pkg:apk/dhi/node-exporter"
+        },
+        "versions": [
+          "1.10.2-r0",
+          "1.10.2-r1",
+          "1.10.2-r2",
+          "1.10.2-r3",
+          "1.11.0-r0",
+          "1.11.1-r1",
+          "1.11.1-r2"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "notation-dev",
+          "purl": "pkg:apk/dhi/notation-dev"
+        },
+        "versions": [
+          "1.3.2-r0",
+          "1.3.2-r1",
+          "1.3.2-r2",
+          "1.3.2-r3",
+          "1.3.2-r4",
+          "1.3.2-r5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "notation-fips-dev",
+          "purl": "pkg:apk/dhi/notation-fips-dev"
+        },
+        "versions": [
+          "1.3.2-r0",
+          "1.3.2-r1",
+          "1.3.2-r2",
+          "1.3.2-r3",
+          "1.3.2-r4",
+          "1.3.2-r5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "notation-fips",
+          "purl": "pkg:apk/dhi/notation-fips"
+        },
+        "versions": [
+          "1.3.2-r0",
+          "1.3.2-r1",
+          "1.3.2-r2",
+          "1.3.2-r3",
+          "1.3.2-r4",
+          "1.3.2-r5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "notation",
+          "purl": "pkg:apk/dhi/notation"
+        },
+        "versions": [
+          "1.3.2-r0",
+          "1.3.2-r1",
+          "1.3.2-r2",
+          "1.3.2-r3",
+          "1.3.2-r4",
+          "1.3.2-r5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "objectstorage-sidecar-dev",
+          "purl": "pkg:apk/dhi/objectstorage-sidecar-dev"
+        },
+        "versions": [
+          "0.2.2-r0",
+          "0.2.2-r1",
+          "0.2.2-r2",
+          "0.2.2-r3",
+          "0.2.2-r4",
+          "0.2.2-r5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "objectstorage-sidecar-fips-dev",
+          "purl": "pkg:apk/dhi/objectstorage-sidecar-fips-dev"
+        },
+        "versions": [
+          "0.2.2-r0",
+          "0.2.2-r1",
+          "0.2.2-r2",
+          "0.2.2-r3",
+          "0.2.2-r4",
+          "0.2.2-r5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "objectstorage-sidecar-fips",
+          "purl": "pkg:apk/dhi/objectstorage-sidecar-fips"
+        },
+        "versions": [
+          "0.2.2-r0",
+          "0.2.2-r1",
+          "0.2.2-r2",
+          "0.2.2-r3",
+          "0.2.2-r4",
+          "0.2.2-r5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "objectstorage-sidecar",
+          "purl": "pkg:apk/dhi/objectstorage-sidecar"
+        },
+        "versions": [
+          "0.2.2-r0",
+          "0.2.2-r1",
+          "0.2.2-r2",
+          "0.2.2-r3",
+          "0.2.2-r4",
+          "0.2.2-r5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "oras-dev",
+          "purl": "pkg:apk/dhi/oras-dev"
+        },
+        "versions": [
+          "1.3.0-r0",
+          "1.3.1-r0",
+          "1.3.1-r1",
+          "1.3.1-r2",
+          "1.3.1-r3",
+          "1.3.2-r0",
+          "1.3.2-r1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "oras-fips-dev",
+          "purl": "pkg:apk/dhi/oras-fips-dev"
+        },
+        "versions": [
+          "1.3.0-r0",
+          "1.3.1-r0",
+          "1.3.1-r1",
+          "1.3.1-r2",
+          "1.3.1-r3",
+          "1.3.2-r0",
+          "1.3.2-r1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "oras-fips",
+          "purl": "pkg:apk/dhi/oras-fips"
+        },
+        "versions": [
+          "1.3.0-r0",
+          "1.3.1-r0",
+          "1.3.1-r1",
+          "1.3.1-r2",
+          "1.3.1-r3",
+          "1.3.2-r0",
+          "1.3.2-r1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "oras",
+          "purl": "pkg:apk/dhi/oras"
+        },
+        "versions": [
+          "1.3.0-r0",
+          "1.3.1-r0",
+          "1.3.1-r1",
+          "1.3.1-r2",
+          "1.3.1-r3",
+          "1.3.2-r0",
+          "1.3.2-r1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "pushgateway-dev",
+          "purl": "pkg:apk/dhi/pushgateway-dev"
+        },
+        "versions": [
+          "1.11.2-r0",
+          "1.11.2-r1",
+          "1.11.2-r2",
+          "1.11.2-r3",
+          "1.11.2-r4",
+          "1.11.2-r5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "pushgateway-fips-dev",
+          "purl": "pkg:apk/dhi/pushgateway-fips-dev"
+        },
+        "versions": [
+          "1.11.2-r0",
+          "1.11.2-r1",
+          "1.11.2-r2",
+          "1.11.2-r3",
+          "1.11.2-r4",
+          "1.11.2-r5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "pushgateway-fips",
+          "purl": "pkg:apk/dhi/pushgateway-fips"
+        },
+        "versions": [
+          "1.11.2-r0",
+          "1.11.2-r1",
+          "1.11.2-r2",
+          "1.11.2-r3",
+          "1.11.2-r4",
+          "1.11.2-r5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "pushgateway",
+          "purl": "pkg:apk/dhi/pushgateway"
+        },
+        "versions": [
+          "1.11.2-r0",
+          "1.11.2-r1",
+          "1.11.2-r2",
+          "1.11.2-r3",
+          "1.11.2-r4",
+          "1.11.2-r5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "regctl-dev",
+          "purl": "pkg:apk/dhi/regctl-dev"
+        },
+        "versions": [
+          "0.11.2-r0",
+          "0.11.2-r1",
+          "0.11.2-r2",
+          "0.11.2-r3",
+          "0.11.2-r4",
+          "0.11.3-r0",
+          "0.11.3-r1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "regctl-fips-dev",
+          "purl": "pkg:apk/dhi/regctl-fips-dev"
+        },
+        "versions": [
+          "0.11.2-r0",
+          "0.11.2-r1",
+          "0.11.2-r2",
+          "0.11.2-r3",
+          "0.11.2-r4",
+          "0.11.3-r0",
+          "0.11.3-r1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "regctl-fips",
+          "purl": "pkg:apk/dhi/regctl-fips"
+        },
+        "versions": [
+          "0.11.2-r0",
+          "0.11.2-r1",
+          "0.11.2-r2",
+          "0.11.2-r3",
+          "0.11.2-r4",
+          "0.11.3-r0",
+          "0.11.3-r1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "regctl",
+          "purl": "pkg:apk/dhi/regctl"
+        },
+        "versions": [
+          "0.11.2-r0",
+          "0.11.2-r1",
+          "0.11.2-r2",
+          "0.11.2-r3",
+          "0.11.2-r4",
+          "0.11.3-r0",
+          "0.11.3-r1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "runc-dev",
+          "purl": "pkg:apk/dhi/runc-dev"
+        },
+        "versions": [
+          "1.4.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "runc",
+          "purl": "pkg:apk/dhi/runc"
+        },
+        "versions": [
+          "1.4.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "scout-cli-fips-dev",
+          "purl": "pkg:apk/dhi/scout-cli-fips-dev"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "1.20.4-r1"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "1.20.4-r1",
+          "1.20.4-r2",
+          "1.20.4-r3",
+          "1.20.4-r4",
+          "1.21.0-r0",
+          "1.21.0-r1",
+          "1.21.0-r2",
+          "1.23.1-r0",
+          "1.23.1-r1",
+          "1.23.1-r10",
+          "1.23.1-r2",
+          "1.23.1-r3",
+          "1.23.1-r4",
+          "1.23.1-r5",
+          "1.23.1-r6",
+          "1.23.1-r7",
+          "1.23.1-r8",
+          "1.23.1-r9",
+          "1.26.0-r1",
+          "1.26.0-r2",
+          "1.26.0-r3",
+          "1.26.0-r4",
+          "1.29.0-r0",
+          "1.30.0-r0",
+          "1.30.0-r1",
+          "1.30.0-r2"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "scout-cli-fips",
+          "purl": "pkg:apk/dhi/scout-cli-fips"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "1.20.4-r1"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "1.20.4-r1",
+          "1.20.4-r2",
+          "1.20.4-r3",
+          "1.20.4-r4",
+          "1.21.0-r0",
+          "1.21.0-r1",
+          "1.21.0-r2",
+          "1.23.1-r0",
+          "1.23.1-r1",
+          "1.23.1-r10",
+          "1.23.1-r2",
+          "1.23.1-r3",
+          "1.23.1-r4",
+          "1.23.1-r5",
+          "1.23.1-r6",
+          "1.23.1-r7",
+          "1.23.1-r8",
+          "1.23.1-r9",
+          "1.26.0-r1",
+          "1.26.0-r2",
+          "1.26.0-r3",
+          "1.26.0-r4",
+          "1.29.0-r0",
+          "1.30.0-r0",
+          "1.30.0-r1",
+          "1.30.0-r2"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "syft-dev",
+          "purl": "pkg:apk/dhi/syft-dev"
+        },
+        "versions": [
+          "1.42.1-r0",
+          "1.42.1-r1",
+          "1.42.2-r1",
+          "1.42.2-r2",
+          "1.42.2-r3",
+          "1.42.2-r5",
+          "1.42.3-r0",
+          "1.42.3-r1",
+          "1.42.4-r0",
+          "1.42.4-r1",
+          "1.43.0-r0",
+          "1.44.0-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "syft-fips-dev",
+          "purl": "pkg:apk/dhi/syft-fips-dev"
+        },
+        "versions": [
+          "1.42.1-r0",
+          "1.42.1-r1",
+          "1.42.2-r1",
+          "1.42.2-r2",
+          "1.42.2-r3",
+          "1.42.2-r5",
+          "1.42.3-r0",
+          "1.42.3-r1",
+          "1.42.4-r0",
+          "1.42.4-r1",
+          "1.43.0-r0",
+          "1.44.0-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "syft-fips",
+          "purl": "pkg:apk/dhi/syft-fips"
+        },
+        "versions": [
+          "1.42.1-r0",
+          "1.42.1-r1",
+          "1.42.2-r1",
+          "1.42.2-r2",
+          "1.42.2-r3",
+          "1.42.2-r5",
+          "1.42.3-r0",
+          "1.42.3-r1",
+          "1.42.4-r0",
+          "1.42.4-r1",
+          "1.43.0-r0",
+          "1.44.0-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "syft",
+          "purl": "pkg:apk/dhi/syft"
+        },
+        "versions": [
+          "1.42.1-r0",
+          "1.42.1-r1",
+          "1.42.2-r1",
+          "1.42.2-r2",
+          "1.42.2-r3",
+          "1.42.2-r5",
+          "1.42.3-r0",
+          "1.42.3-r1",
+          "1.42.4-r0",
+          "1.42.4-r1",
+          "1.43.0-r0",
+          "1.44.0-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "trigger-dev-4",
+          "purl": "pkg:apk/dhi/trigger-dev-4"
+        },
+        "versions": [
+          "4.9.3-r0",
+          "4.9.3-r1",
+          "4.9.4-r0",
+          "4.9.5-r0",
+          "4.9.7-r0",
+          "4.9.7-r1",
+          "4.9.7-r2"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.24",
+          "name": "trigger-dev-4",
+          "purl": "pkg:apk/dhi/trigger-dev-4"
+        },
+        "versions": [
+          "4.9.3-r0",
+          "4.9.3-r1",
+          "4.9.4-r0",
+          "4.9.5-r0",
+          "4.9.7-r0",
+          "4.9.7-r1",
+          "4.9.7-r2"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "trivy-fips-dev",
+          "purl": "pkg:apk/dhi/trivy-fips-dev"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0.69.1-r0"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "0.69.1-r0",
+          "0.69.2-r0",
+          "0.69.3-r0",
+          "0.69.3-r1",
+          "0.69.3-r2",
+          "0.69.3-r3",
+          "0.69.3-r4",
+          "0.69.3-r5",
+          "0.69.3-r6",
+          "0.69.3-r7",
+          "0.70.0-r0",
+          "0.70.0-r1",
+          "0.70.0-r2",
+          "0.70.0-r3",
+          "0.70.0-r4",
+          "0.70.0-r5",
+          "0.70.0-r6",
+          "0.71.0-r0",
+          "0.71.0-r1",
+          "0.71.2-r0",
+          "0.71.2-r1",
+          "0.71.2-r2",
+          "0.71.2-r3",
+          "0.73.0-r0",
+          "0.73.0-r2",
+          "0.74.0-r0",
+          "0.74.0-r1",
+          "0.74.0-r10",
+          "0.74.0-r11",
+          "0.74.0-r12",
+          "0.74.0-r2",
+          "0.74.0-r3",
+          "0.74.0-r4",
+          "0.74.0-r5",
+          "0.74.0-r6",
+          "0.74.0-r7",
+          "0.74.0-r8",
+          "0.74.0-r9",
+          "0.77.0-r0",
+          "0.77.0-r1",
+          "0.77.0-r2"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "trivy-fips",
+          "purl": "pkg:apk/dhi/trivy-fips"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0.69.1-r0"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "0.69.1-r0",
+          "0.69.2-r0",
+          "0.69.3-r0",
+          "0.69.3-r1",
+          "0.69.3-r2",
+          "0.69.3-r3",
+          "0.69.3-r4",
+          "0.69.3-r5",
+          "0.69.3-r6",
+          "0.69.3-r7",
+          "0.70.0-r0",
+          "0.70.0-r1",
+          "0.70.0-r2",
+          "0.70.0-r3",
+          "0.70.0-r4",
+          "0.70.0-r5",
+          "0.70.0-r6",
+          "0.71.0-r0",
+          "0.71.0-r1",
+          "0.71.2-r0",
+          "0.71.2-r1",
+          "0.71.2-r2",
+          "0.71.2-r3",
+          "0.73.0-r0",
+          "0.73.0-r2",
+          "0.74.0-r0",
+          "0.74.0-r1",
+          "0.74.0-r10",
+          "0.74.0-r11",
+          "0.74.0-r12",
+          "0.74.0-r2",
+          "0.74.0-r3",
+          "0.74.0-r4",
+          "0.74.0-r5",
+          "0.74.0-r6",
+          "0.74.0-r7",
+          "0.74.0-r8",
+          "0.74.0-r9",
+          "0.77.0-r0",
+          "0.77.0-r1",
+          "0.77.0-r2"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "trufflehog-dev",
+          "purl": "pkg:apk/dhi/trufflehog-dev"
+        },
+        "versions": [
+          "3.93.4-r0",
+          "3.93.5-r0",
+          "3.93.6-r0",
+          "3.93.7-r0",
+          "3.93.8-r0",
+          "3.93.8-r1",
+          "3.93.8-r2",
+          "3.93.8-r3",
+          "3.94.0-r0",
+          "3.94.1-r0",
+          "3.94.2-r0",
+          "3.94.2-r1",
+          "3.94.3-r0",
+          "3.94.3-r1",
+          "3.94.3-r2",
+          "3.95.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "trufflehog-fips-dev",
+          "purl": "pkg:apk/dhi/trufflehog-fips-dev"
+        },
+        "versions": [
+          "3.93.4-r0",
+          "3.93.5-r0",
+          "3.93.6-r0",
+          "3.93.7-r0",
+          "3.93.8-r0",
+          "3.93.8-r1",
+          "3.93.8-r2",
+          "3.93.8-r3",
+          "3.94.0-r0",
+          "3.94.1-r0",
+          "3.94.2-r0",
+          "3.94.2-r1",
+          "3.94.3-r0",
+          "3.94.3-r1",
+          "3.94.3-r2",
+          "3.95.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "trufflehog-fips",
+          "purl": "pkg:apk/dhi/trufflehog-fips"
+        },
+        "versions": [
+          "3.93.4-r0",
+          "3.93.5-r0",
+          "3.93.6-r0",
+          "3.93.7-r0",
+          "3.93.8-r0",
+          "3.93.8-r1",
+          "3.93.8-r2",
+          "3.93.8-r3",
+          "3.94.0-r0",
+          "3.94.1-r0",
+          "3.94.2-r0",
+          "3.94.2-r1",
+          "3.94.3-r0",
+          "3.94.3-r1",
+          "3.94.3-r2",
+          "3.95.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "trufflehog",
+          "purl": "pkg:apk/dhi/trufflehog"
+        },
+        "versions": [
+          "3.93.4-r0",
+          "3.93.5-r0",
+          "3.93.6-r0",
+          "3.93.7-r0",
+          "3.93.8-r0",
+          "3.93.8-r1",
+          "3.93.8-r2",
+          "3.93.8-r3",
+          "3.94.0-r0",
+          "3.94.1-r0",
+          "3.94.2-r0",
+          "3.94.2-r1",
+          "3.94.3-r0",
+          "3.94.3-r1",
+          "3.94.3-r2",
+          "3.95.2-r0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "vpa-updater-dev",
+          "purl": "pkg:apk/dhi/vpa-updater-dev"
+        },
+        "versions": [
+          "1.6.0-r0",
+          "1.6.0-r1",
+          "1.6.0-r2",
+          "1.6.0-r3",
+          "1.6.0-r4"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "vpa-updater-fips-dev",
+          "purl": "pkg:apk/dhi/vpa-updater-fips-dev"
+        },
+        "versions": [
+          "1.6.0-r0",
+          "1.6.0-r1",
+          "1.6.0-r2",
+          "1.6.0-r3",
+          "1.6.0-r4"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "vpa-updater-fips",
+          "purl": "pkg:apk/dhi/vpa-updater-fips"
+        },
+        "versions": [
+          "1.6.0-r0",
+          "1.6.0-r1",
+          "1.6.0-r2",
+          "1.6.0-r3",
+          "1.6.0-r4"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.23",
+          "name": "vpa-updater",
+          "purl": "pkg:apk/dhi/vpa-updater"
+        },
+        "versions": [
+          "1.6.0-r0",
+          "1.6.0-r1",
+          "1.6.0-r2",
+          "1.6.0-r3",
+          "1.6.0-r4"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "build-dev",
+          "purl": "pkg:deb/dhi/build-dev"
+        },
+        "versions": [
+          "2.13.0-1",
+          "2.14.0-0",
+          "2.15.0-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "build-fips-dev",
+          "purl": "pkg:deb/dhi/build-fips-dev"
+        },
+        "versions": [
+          "2.13.0-1",
+          "2.14.0-0",
+          "2.15.0-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "build-fips",
+          "purl": "pkg:deb/dhi/build-fips"
+        },
+        "versions": [
+          "2.13.0-1",
+          "2.14.0-0",
+          "2.15.0-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "build",
+          "purl": "pkg:deb/dhi/build"
+        },
+        "versions": [
+          "2.13.0-1",
+          "2.14.0-0",
+          "2.15.0-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "cert-manager-controller-dev",
+          "purl": "pkg:deb/dhi/cert-manager-controller-dev"
+        },
+        "versions": [
+          "1.20.2-1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "cert-manager-controller-fips-dev",
+          "purl": "pkg:deb/dhi/cert-manager-controller-fips-dev"
+        },
+        "versions": [
+          "1.20.2-1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "cert-manager-controller-fips",
+          "purl": "pkg:deb/dhi/cert-manager-controller-fips"
+        },
+        "versions": [
+          "1.20.2-1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "cert-manager-controller",
+          "purl": "pkg:deb/dhi/cert-manager-controller"
+        },
+        "versions": [
+          "1.20.2-1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "cilium-operator-dev",
+          "purl": "pkg:deb/dhi/cilium-operator-dev"
+        },
+        "versions": [
+          "1.19.1-5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "cilium-operator-fips-dev",
+          "purl": "pkg:deb/dhi/cilium-operator-fips-dev"
+        },
+        "versions": [
+          "1.19.1-5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "cilium-operator-fips",
+          "purl": "pkg:deb/dhi/cilium-operator-fips"
+        },
+        "versions": [
+          "1.19.1-5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "cilium-operator",
+          "purl": "pkg:deb/dhi/cilium-operator"
+        },
+        "versions": [
+          "1.19.1-5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "delve-dev",
+          "purl": "pkg:deb/dhi/delve-dev"
+        },
+        "versions": [
+          "1.26.2-1",
+          "1.26.3-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "delve-fips-dev",
+          "purl": "pkg:deb/dhi/delve-fips-dev"
+        },
+        "versions": [
+          "1.26.2-1",
+          "1.26.3-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "delve-fips",
+          "purl": "pkg:deb/dhi/delve-fips"
+        },
+        "versions": [
+          "1.26.2-1",
+          "1.26.3-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "delve",
+          "purl": "pkg:deb/dhi/delve"
+        },
+        "versions": [
+          "1.26.2-1",
+          "1.26.3-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "docker-cli-scout-cli-fips",
+          "purl": "pkg:deb/dhi/docker-cli-scout-cli-fips"
+        },
+        "versions": [
+          "1.20.4-1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "docker-cli-scout-cli",
+          "purl": "pkg:deb/dhi/docker-cli-scout-cli"
+        },
+        "versions": [
+          "1.20.4-1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "gosu-dev",
+          "purl": "pkg:deb/dhi/gosu-dev"
+        },
+        "versions": [
+          "1.19-1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "grype-dev",
+          "purl": "pkg:deb/dhi/grype-dev"
+        },
+        "versions": [
+          "0.111.0-1",
+          "0.111.1-0",
+          "0.112.0-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "grype-fips-dev",
+          "purl": "pkg:deb/dhi/grype-fips-dev"
+        },
+        "versions": [
+          "0.111.0-1",
+          "0.111.1-0",
+          "0.112.0-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "grype-fips",
+          "purl": "pkg:deb/dhi/grype-fips"
+        },
+        "versions": [
+          "0.111.0-1",
+          "0.111.1-0",
+          "0.112.0-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "grype",
+          "purl": "pkg:deb/dhi/grype"
+        },
+        "versions": [
+          "0.111.0-1",
+          "0.111.1-0",
+          "0.112.0-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "helm-dev",
+          "purl": "pkg:deb/dhi/helm-dev"
+        },
+        "versions": [
+          "3.20.2-1",
+          "4.1.4-1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "helm-fips-dev",
+          "purl": "pkg:deb/dhi/helm-fips-dev"
+        },
+        "versions": [
+          "3.20.2-1",
+          "4.1.4-1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "helm-fips",
+          "purl": "pkg:deb/dhi/helm-fips"
+        },
+        "versions": [
+          "3.20.2-1",
+          "4.1.4-1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "helm",
+          "purl": "pkg:deb/dhi/helm"
+        },
+        "versions": [
+          "3.20.2-1",
+          "4.1.4-1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kserve-controller-dev",
+          "purl": "pkg:deb/dhi/kserve-controller-dev"
+        },
+        "versions": [
+          "0.17.0-5",
+          "0.18.0-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kserve-controller-fips-dev",
+          "purl": "pkg:deb/dhi/kserve-controller-fips-dev"
+        },
+        "versions": [
+          "0.17.0-5",
+          "0.18.0-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kserve-controller-fips",
+          "purl": "pkg:deb/dhi/kserve-controller-fips"
+        },
+        "versions": [
+          "0.17.0-5",
+          "0.18.0-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kserve-controller",
+          "purl": "pkg:deb/dhi/kserve-controller"
+        },
+        "versions": [
+          "0.17.0-5",
+          "0.18.0-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kube-rbac-proxy-dev",
+          "purl": "pkg:deb/dhi/kube-rbac-proxy-dev"
+        },
+        "versions": [
+          "0.21.2-2",
+          "0.21.2-3",
+          "0.22.0-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kube-rbac-proxy-fips-dev",
+          "purl": "pkg:deb/dhi/kube-rbac-proxy-fips-dev"
+        },
+        "versions": [
+          "0.21.2-2",
+          "0.21.2-3",
+          "0.22.0-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kube-rbac-proxy-fips",
+          "purl": "pkg:deb/dhi/kube-rbac-proxy-fips"
+        },
+        "versions": [
+          "0.21.2-2",
+          "0.21.2-3",
+          "0.22.0-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kube-rbac-proxy",
+          "purl": "pkg:deb/dhi/kube-rbac-proxy"
+        },
+        "versions": [
+          "0.21.2-2",
+          "0.21.2-3",
+          "0.22.0-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kube-state-metrics-fips-dev",
+          "purl": "pkg:deb/dhi/kube-state-metrics-fips-dev"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "2.18.0-5"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "2.18.0-5",
+          "2.18.0-6",
+          "2.19.0-0",
+          "2.19.0-1",
+          "2.19.1-0",
+          "2.19.1-1",
+          "2.19.1-2",
+          "2.19.1-3",
+          "2.19.1-4",
+          "2.20.0-0",
+          "2.20.0-1",
+          "2.20.0-10",
+          "2.20.0-11",
+          "2.20.0-12",
+          "2.20.0-13",
+          "2.20.0-14",
+          "2.20.0-2",
+          "2.20.0-3",
+          "2.20.0-4",
+          "2.20.0-5",
+          "2.20.0-6",
+          "2.20.0-7",
+          "2.20.0-8",
+          "2.20.0-9",
+          "2.21.0-0",
+          "2.21.0-1",
+          "2.21.0-2",
+          "2.21.0-3"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kube-state-metrics-fips",
+          "purl": "pkg:deb/dhi/kube-state-metrics-fips"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "2.18.0-5"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "2.18.0-5",
+          "2.18.0-6",
+          "2.19.0-0",
+          "2.19.0-1",
+          "2.19.1-0",
+          "2.19.1-1",
+          "2.19.1-2",
+          "2.19.1-3",
+          "2.19.1-4",
+          "2.20.0-0",
+          "2.20.0-1",
+          "2.20.0-10",
+          "2.20.0-11",
+          "2.20.0-12",
+          "2.20.0-13",
+          "2.20.0-14",
+          "2.20.0-2",
+          "2.20.0-3",
+          "2.20.0-4",
+          "2.20.0-5",
+          "2.20.0-6",
+          "2.20.0-7",
+          "2.20.0-8",
+          "2.20.0-9",
+          "2.21.0-0",
+          "2.21.0-1",
+          "2.21.0-2",
+          "2.21.0-3"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kube-webhook-certgen-dev",
+          "purl": "pkg:deb/dhi/kube-webhook-certgen-dev"
+        },
+        "versions": [
+          "1.8.1-1",
+          "1.8.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kube-webhook-certgen-fips-dev",
+          "purl": "pkg:deb/dhi/kube-webhook-certgen-fips-dev"
+        },
+        "versions": [
+          "1.8.1-1",
+          "1.8.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kube-webhook-certgen-fips",
+          "purl": "pkg:deb/dhi/kube-webhook-certgen-fips"
+        },
+        "versions": [
+          "1.8.1-1",
+          "1.8.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kube-webhook-certgen",
+          "purl": "pkg:deb/dhi/kube-webhook-certgen"
+        },
+        "versions": [
+          "1.8.1-1",
+          "1.8.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kubevirt-dev",
+          "purl": "pkg:deb/dhi/kubevirt-dev"
+        },
+        "versions": [
+          "1.6.5-0",
+          "1.7.3-0",
+          "1.8.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kubevirt-fips-dev",
+          "purl": "pkg:deb/dhi/kubevirt-fips-dev"
+        },
+        "versions": [
+          "1.6.5-0",
+          "1.7.3-0",
+          "1.8.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kubevirt-fips",
+          "purl": "pkg:deb/dhi/kubevirt-fips"
+        },
+        "versions": [
+          "1.6.5-0",
+          "1.7.3-0",
+          "1.8.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kubevirt",
+          "purl": "pkg:deb/dhi/kubevirt"
+        },
+        "versions": [
+          "1.6.5-0",
+          "1.7.3-0",
+          "1.8.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-background-controller-dev",
+          "purl": "pkg:deb/dhi/kyverno-background-controller-dev"
+        },
+        "versions": [
+          "1.15.3-0",
+          "1.16.3-0",
+          "1.16.4-0",
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-background-controller-fips-dev",
+          "purl": "pkg:deb/dhi/kyverno-background-controller-fips-dev"
+        },
+        "versions": [
+          "1.15.3-0",
+          "1.16.3-0",
+          "1.16.4-0",
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-background-controller-fips",
+          "purl": "pkg:deb/dhi/kyverno-background-controller-fips"
+        },
+        "versions": [
+          "1.15.3-0",
+          "1.16.3-0",
+          "1.16.4-0",
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-background-controller",
+          "purl": "pkg:deb/dhi/kyverno-background-controller"
+        },
+        "versions": [
+          "1.15.3-0",
+          "1.16.3-0",
+          "1.16.4-0",
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-cleanup-controller-dev",
+          "purl": "pkg:deb/dhi/kyverno-cleanup-controller-dev"
+        },
+        "versions": [
+          "1.15.3-0",
+          "1.16.3-0",
+          "1.16.4-0",
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-cleanup-controller-fips-dev",
+          "purl": "pkg:deb/dhi/kyverno-cleanup-controller-fips-dev"
+        },
+        "versions": [
+          "1.15.3-0",
+          "1.16.3-0",
+          "1.16.4-0",
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-cleanup-controller-fips",
+          "purl": "pkg:deb/dhi/kyverno-cleanup-controller-fips"
+        },
+        "versions": [
+          "1.15.3-0",
+          "1.16.3-0",
+          "1.16.4-0",
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-cleanup-controller",
+          "purl": "pkg:deb/dhi/kyverno-cleanup-controller"
+        },
+        "versions": [
+          "1.15.3-0",
+          "1.16.3-0",
+          "1.16.4-0",
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-cli-dev",
+          "purl": "pkg:deb/dhi/kyverno-cli-dev"
+        },
+        "versions": [
+          "1.15.3-0",
+          "1.16.3-0",
+          "1.16.4-0",
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-cli-fips-dev",
+          "purl": "pkg:deb/dhi/kyverno-cli-fips-dev"
+        },
+        "versions": [
+          "1.15.3-0",
+          "1.16.3-0",
+          "1.16.4-0",
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-cli-fips",
+          "purl": "pkg:deb/dhi/kyverno-cli-fips"
+        },
+        "versions": [
+          "1.15.3-0",
+          "1.16.3-0",
+          "1.16.4-0",
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-cli",
+          "purl": "pkg:deb/dhi/kyverno-cli"
+        },
+        "versions": [
+          "1.15.3-0",
+          "1.16.3-0",
+          "1.16.4-0",
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-dev",
+          "purl": "pkg:deb/dhi/kyverno-dev"
+        },
+        "versions": [
+          "1.15.3-0",
+          "1.16.3-0",
+          "1.16.4-0",
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-fips-dev",
+          "purl": "pkg:deb/dhi/kyverno-fips-dev"
+        },
+        "versions": [
+          "1.15.3-0",
+          "1.16.3-0",
+          "1.16.4-0",
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-fips",
+          "purl": "pkg:deb/dhi/kyverno-fips"
+        },
+        "versions": [
+          "1.15.3-0",
+          "1.16.3-0",
+          "1.16.4-0",
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-init-dev",
+          "purl": "pkg:deb/dhi/kyverno-init-dev"
+        },
+        "versions": [
+          "1.15.3-0",
+          "1.16.3-0",
+          "1.16.4-0",
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-init-fips-dev",
+          "purl": "pkg:deb/dhi/kyverno-init-fips-dev"
+        },
+        "versions": [
+          "1.15.3-0",
+          "1.16.3-0",
+          "1.16.4-0",
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-init-fips",
+          "purl": "pkg:deb/dhi/kyverno-init-fips"
+        },
+        "versions": [
+          "1.15.3-0",
+          "1.16.3-0",
+          "1.16.4-0",
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-init",
+          "purl": "pkg:deb/dhi/kyverno-init"
+        },
+        "versions": [
+          "1.15.3-0",
+          "1.16.3-0",
+          "1.16.4-0",
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-readiness-checker-dev",
+          "purl": "pkg:deb/dhi/kyverno-readiness-checker-dev"
+        },
+        "versions": [
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-readiness-checker-fips-dev",
+          "purl": "pkg:deb/dhi/kyverno-readiness-checker-fips-dev"
+        },
+        "versions": [
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-readiness-checker-fips",
+          "purl": "pkg:deb/dhi/kyverno-readiness-checker-fips"
+        },
+        "versions": [
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-readiness-checker",
+          "purl": "pkg:deb/dhi/kyverno-readiness-checker"
+        },
+        "versions": [
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-reports-controller-dev",
+          "purl": "pkg:deb/dhi/kyverno-reports-controller-dev"
+        },
+        "versions": [
+          "1.15.3-0",
+          "1.16.3-0",
+          "1.16.4-0",
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-reports-controller-fips-dev",
+          "purl": "pkg:deb/dhi/kyverno-reports-controller-fips-dev"
+        },
+        "versions": [
+          "1.15.3-0",
+          "1.16.3-0",
+          "1.16.4-0",
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-reports-controller-fips",
+          "purl": "pkg:deb/dhi/kyverno-reports-controller-fips"
+        },
+        "versions": [
+          "1.15.3-0",
+          "1.16.3-0",
+          "1.16.4-0",
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno-reports-controller",
+          "purl": "pkg:deb/dhi/kyverno-reports-controller"
+        },
+        "versions": [
+          "1.15.3-0",
+          "1.16.3-0",
+          "1.16.4-0",
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "kyverno",
+          "purl": "pkg:deb/dhi/kyverno"
+        },
+        "versions": [
+          "1.15.3-0",
+          "1.16.3-0",
+          "1.16.4-0",
+          "1.17.1-0",
+          "1.17.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "livenessprobe-dev",
+          "purl": "pkg:deb/dhi/livenessprobe-dev"
+        },
+        "versions": [
+          "2.18.0-5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "livenessprobe-fips-dev",
+          "purl": "pkg:deb/dhi/livenessprobe-fips-dev"
+        },
+        "versions": [
+          "2.18.0-5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "livenessprobe-fips",
+          "purl": "pkg:deb/dhi/livenessprobe-fips"
+        },
+        "versions": [
+          "2.18.0-5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "livenessprobe",
+          "purl": "pkg:deb/dhi/livenessprobe"
+        },
+        "versions": [
+          "2.18.0-5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "metrics-server-fips-dev",
+          "purl": "pkg:deb/dhi/metrics-server-fips-dev"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0.8.1-6"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "0.8.1-10",
+          "0.8.1-11",
+          "0.8.1-12",
+          "0.8.1-6",
+          "0.8.1-7",
+          "0.8.1-8",
+          "0.8.1-9",
+          "0.9.0-0",
+          "0.9.0-1",
+          "0.9.0-10",
+          "0.9.0-11",
+          "0.9.0-12",
+          "0.9.0-2",
+          "0.9.0-3",
+          "0.9.0-4",
+          "0.9.0-5",
+          "0.9.0-6",
+          "0.9.0-7",
+          "0.9.0-8",
+          "0.9.0-9",
+          "0.9.1-0",
+          "0.9.1-1",
+          "0.9.1-2",
+          "0.9.1-3",
+          "0.9.1-4",
+          "0.9.1-5",
+          "0.9.1-6",
+          "0.9.1-7",
+          "0.9.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "metrics-server-fips",
+          "purl": "pkg:deb/dhi/metrics-server-fips"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0.8.1-6"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "0.8.1-10",
+          "0.8.1-11",
+          "0.8.1-12",
+          "0.8.1-6",
+          "0.8.1-7",
+          "0.8.1-8",
+          "0.8.1-9",
+          "0.9.0-0",
+          "0.9.0-1",
+          "0.9.0-10",
+          "0.9.0-11",
+          "0.9.0-12",
+          "0.9.0-2",
+          "0.9.0-3",
+          "0.9.0-4",
+          "0.9.0-5",
+          "0.9.0-6",
+          "0.9.0-7",
+          "0.9.0-8",
+          "0.9.0-9",
+          "0.9.1-0",
+          "0.9.1-1",
+          "0.9.1-2",
+          "0.9.1-3",
+          "0.9.1-4",
+          "0.9.1-5",
+          "0.9.1-6",
+          "0.9.1-7",
+          "0.9.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "minio-els",
+          "purl": "pkg:deb/dhi/minio-els"
+        },
+        "versions": [
+          "0.20251015.172955-5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "minio",
+          "purl": "pkg:deb/dhi/minio"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0.20251015.172955-5"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "0.20251015.172955-5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "node-exporter-dev",
+          "purl": "pkg:deb/dhi/node-exporter-dev"
+        },
+        "versions": [
+          "1.11.1-2"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "node-exporter-fips-dev",
+          "purl": "pkg:deb/dhi/node-exporter-fips-dev"
+        },
+        "versions": [
+          "1.11.1-2"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "node-exporter-fips",
+          "purl": "pkg:deb/dhi/node-exporter-fips"
+        },
+        "versions": [
+          "1.11.1-2"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "node-exporter",
+          "purl": "pkg:deb/dhi/node-exporter"
+        },
+        "versions": [
+          "1.11.1-2"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "notation-dev",
+          "purl": "pkg:deb/dhi/notation-dev"
+        },
+        "versions": [
+          "1.3.2-5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "notation-fips-dev",
+          "purl": "pkg:deb/dhi/notation-fips-dev"
+        },
+        "versions": [
+          "1.3.2-5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "notation-fips",
+          "purl": "pkg:deb/dhi/notation-fips"
+        },
+        "versions": [
+          "1.3.2-5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "notation",
+          "purl": "pkg:deb/dhi/notation"
+        },
+        "versions": [
+          "1.3.2-5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "objectstorage-sidecar-dev",
+          "purl": "pkg:deb/dhi/objectstorage-sidecar-dev"
+        },
+        "versions": [
+          "0.2.2-5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "objectstorage-sidecar-fips-dev",
+          "purl": "pkg:deb/dhi/objectstorage-sidecar-fips-dev"
+        },
+        "versions": [
+          "0.2.2-5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "objectstorage-sidecar-fips",
+          "purl": "pkg:deb/dhi/objectstorage-sidecar-fips"
+        },
+        "versions": [
+          "0.2.2-5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "objectstorage-sidecar",
+          "purl": "pkg:deb/dhi/objectstorage-sidecar"
+        },
+        "versions": [
+          "0.2.2-5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "oras-dev",
+          "purl": "pkg:deb/dhi/oras-dev"
+        },
+        "versions": [
+          "1.3.2-1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "oras-fips-dev",
+          "purl": "pkg:deb/dhi/oras-fips-dev"
+        },
+        "versions": [
+          "1.3.2-1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "oras-fips",
+          "purl": "pkg:deb/dhi/oras-fips"
+        },
+        "versions": [
+          "1.3.2-1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "oras",
+          "purl": "pkg:deb/dhi/oras"
+        },
+        "versions": [
+          "1.3.2-1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "pushgateway-dev",
+          "purl": "pkg:deb/dhi/pushgateway-dev"
+        },
+        "versions": [
+          "1.11.2-5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "pushgateway-fips-dev",
+          "purl": "pkg:deb/dhi/pushgateway-fips-dev"
+        },
+        "versions": [
+          "1.11.2-5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "pushgateway-fips",
+          "purl": "pkg:deb/dhi/pushgateway-fips"
+        },
+        "versions": [
+          "1.11.2-5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "pushgateway",
+          "purl": "pkg:deb/dhi/pushgateway"
+        },
+        "versions": [
+          "1.11.2-5"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "regctl-dev",
+          "purl": "pkg:deb/dhi/regctl-dev"
+        },
+        "versions": [
+          "0.11.3-1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "regctl-fips-dev",
+          "purl": "pkg:deb/dhi/regctl-fips-dev"
+        },
+        "versions": [
+          "0.11.3-1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "regctl-fips",
+          "purl": "pkg:deb/dhi/regctl-fips"
+        },
+        "versions": [
+          "0.11.3-1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "regctl",
+          "purl": "pkg:deb/dhi/regctl"
+        },
+        "versions": [
+          "0.11.3-1"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "runc-dev",
+          "purl": "pkg:deb/dhi/runc-dev"
+        },
+        "versions": [
+          "1.4.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "runc",
+          "purl": "pkg:deb/dhi/runc"
+        },
+        "versions": [
+          "1.4.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "scout-cli-fips-dev",
+          "purl": "pkg:deb/dhi/scout-cli-fips-dev"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "1.20.4-1"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "1.20.4-1",
+          "1.20.4-2",
+          "1.20.4-3",
+          "1.20.4-4",
+          "1.21.0-0",
+          "1.21.0-1",
+          "1.21.0-2",
+          "1.23.1-0",
+          "1.23.1-1",
+          "1.23.1-10",
+          "1.23.1-2",
+          "1.23.1-3",
+          "1.23.1-4",
+          "1.23.1-5",
+          "1.23.1-6",
+          "1.23.1-7",
+          "1.23.1-8",
+          "1.23.1-9",
+          "1.26.0-1",
+          "1.26.0-2",
+          "1.26.0-3",
+          "1.26.0-4",
+          "1.29.0-0",
+          "1.30.0-0",
+          "1.30.0-1",
+          "1.30.0-2"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "scout-cli-fips",
+          "purl": "pkg:deb/dhi/scout-cli-fips"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "1.20.4-1"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "1.20.4-1",
+          "1.20.4-2",
+          "1.20.4-3",
+          "1.20.4-4",
+          "1.21.0-0",
+          "1.21.0-1",
+          "1.21.0-2",
+          "1.23.1-0",
+          "1.23.1-1",
+          "1.23.1-10",
+          "1.23.1-2",
+          "1.23.1-3",
+          "1.23.1-4",
+          "1.23.1-5",
+          "1.23.1-6",
+          "1.23.1-7",
+          "1.23.1-8",
+          "1.23.1-9",
+          "1.26.0-1",
+          "1.26.0-2",
+          "1.26.0-3",
+          "1.26.0-4",
+          "1.29.0-0",
+          "1.30.0-0",
+          "1.30.0-1",
+          "1.30.0-2"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "syft-dev",
+          "purl": "pkg:deb/dhi/syft-dev"
+        },
+        "versions": [
+          "1.42.4-1",
+          "1.43.0-0",
+          "1.44.0-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "syft-fips-dev",
+          "purl": "pkg:deb/dhi/syft-fips-dev"
+        },
+        "versions": [
+          "1.42.4-1",
+          "1.43.0-0",
+          "1.44.0-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "syft-fips",
+          "purl": "pkg:deb/dhi/syft-fips"
+        },
+        "versions": [
+          "1.42.4-1",
+          "1.43.0-0",
+          "1.44.0-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "syft",
+          "purl": "pkg:deb/dhi/syft"
+        },
+        "versions": [
+          "1.42.4-1",
+          "1.43.0-0",
+          "1.44.0-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "trigger-dev-4",
+          "purl": "pkg:deb/dhi/trigger-dev-4"
+        },
+        "versions": [
+          "4.9.3-0",
+          "4.9.3-1",
+          "4.9.4-0",
+          "4.9.5-0",
+          "4.9.7-0",
+          "4.9.7-1",
+          "4.9.7-2"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "trivy-fips-dev",
+          "purl": "pkg:deb/dhi/trivy-fips-dev"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0.69.3-7"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "0.69.3-7",
+          "0.70.0-0",
+          "0.70.0-1",
+          "0.70.0-2",
+          "0.70.0-3",
+          "0.70.0-4",
+          "0.70.0-5",
+          "0.70.0-6",
+          "0.71.0-0",
+          "0.71.0-1",
+          "0.71.2-0",
+          "0.71.2-1",
+          "0.71.2-2",
+          "0.71.2-3",
+          "0.73.0-0",
+          "0.73.0-2",
+          "0.74.0-0",
+          "0.74.0-1",
+          "0.74.0-10",
+          "0.74.0-11",
+          "0.74.0-12",
+          "0.74.0-2",
+          "0.74.0-3",
+          "0.74.0-4",
+          "0.74.0-5",
+          "0.74.0-6",
+          "0.74.0-7",
+          "0.74.0-8",
+          "0.74.0-9",
+          "0.77.0-0",
+          "0.77.0-1",
+          "0.77.0-2"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "trivy-fips",
+          "purl": "pkg:deb/dhi/trivy-fips"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0.69.3-7"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "0.69.3-7",
+          "0.70.0-0",
+          "0.70.0-1",
+          "0.70.0-2",
+          "0.70.0-3",
+          "0.70.0-4",
+          "0.70.0-5",
+          "0.70.0-6",
+          "0.71.0-0",
+          "0.71.0-1",
+          "0.71.2-0",
+          "0.71.2-1",
+          "0.71.2-2",
+          "0.71.2-3",
+          "0.73.0-0",
+          "0.73.0-2",
+          "0.74.0-0",
+          "0.74.0-1",
+          "0.74.0-10",
+          "0.74.0-11",
+          "0.74.0-12",
+          "0.74.0-2",
+          "0.74.0-3",
+          "0.74.0-4",
+          "0.74.0-5",
+          "0.74.0-6",
+          "0.74.0-7",
+          "0.74.0-8",
+          "0.74.0-9",
+          "0.77.0-0",
+          "0.77.0-1",
+          "0.77.0-2"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "trufflehog-dev",
+          "purl": "pkg:deb/dhi/trufflehog-dev"
+        },
+        "versions": [
+          "3.94.3-2",
+          "3.95.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "trufflehog-fips-dev",
+          "purl": "pkg:deb/dhi/trufflehog-fips-dev"
+        },
+        "versions": [
+          "3.94.3-2",
+          "3.95.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "trufflehog-fips",
+          "purl": "pkg:deb/dhi/trufflehog-fips"
+        },
+        "versions": [
+          "3.94.3-2",
+          "3.95.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "trufflehog",
+          "purl": "pkg:deb/dhi/trufflehog"
+        },
+        "versions": [
+          "3.94.3-2",
+          "3.95.2-0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "vpa-updater-dev",
+          "purl": "pkg:deb/dhi/vpa-updater-dev"
+        },
+        "versions": [
+          "1.6.0-4"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "vpa-updater-fips-dev",
+          "purl": "pkg:deb/dhi/vpa-updater-fips-dev"
+        },
+        "versions": [
+          "1.6.0-4"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "vpa-updater-fips",
+          "purl": "pkg:deb/dhi/vpa-updater-fips"
+        },
+        "versions": [
+          "1.6.0-4"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "vpa-updater",
+          "purl": "pkg:deb/dhi/vpa-updater"
+        },
+        "versions": [
+          "1.6.0-4"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      }
+    ],
+    "references": [
+      {
+        "type": "ADVISORY",
+        "url": "https://scout.docker.com/v/DHI-eof4-tiws-iput-tc7a"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-39836"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://pkg.go.dev/vuln/GO-2026-4971"
+      },
+      {
+        "type": "FIX",
+        "url": "https://go.dev/cl/775320"
+      },
+      {
+        "type": "WEB",
+        "url": "https://groups.google.com/g/golang-announce/c/qcCIEXso47M"
+      },
+      {
+        "type": "WEB",
+        "url": "https://go.dev/issue/79006"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://errata.almalinux.org/8/ALSA-2026-22112.html"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://access.redhat.com/errata/RHSA-2026:22112"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://errata.almalinux.org/9/ALSA-2026-22121.html"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://access.redhat.com/errata/RHSA-2026:22121"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://security.alpinelinux.org/vuln/CVE-2026-39836"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://security-tracker.debian.org/tracker/CVE-2026-39836"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://linux.oracle.com/cve/ELSA-2026-22112.html"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-22112.html"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://linux.oracle.com/cve/ELSA-2026-22120.html"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-22120.html"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://linux.oracle.com/cve/ELSA-2026-22121.html"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-22121.html"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://errata.rockylinux.org/RLSA-2026:22112"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://errata.rockylinux.org/RLSA-2026:22120"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://errata.rockylinux.org/RLSA-2026:22121"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://ubuntu.com/security/CVE-2026-39836"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "http://people.ubuntu.com/~ubuntu-security/cve/CVE-2026-39836"
+      }
+    ],
+    "database_specific": {
+      "coverage": "partial",
+      "coverage_exclusions": [
+        "legacy_package_image_owner"
+      ]
+    },
+    "containers": {
+      "cna": {
+        "x_gcve": [
+          {
+            "vulnId": "dhi-eof4-tiws-iput-tc7a",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.8.0",
+    "id": "DHI-df4f-se2t-utd2-5mnn",
+    "modified": "2026-12-26T05:01:34Z",
+    "published": "2026-11-30T23:15:27Z",
+    "upstream": [
+      "CVE-2026-66900"
+    ],
+    "summary": "A heap out-of-bounds write vulnerability was found in QEMU's virtio-net RSC (Receive Segment Coalescing)…",
+    "details": "A heap out-of-bounds write vulnerability was found in QEMU's virtio-net RSC (Receive Segment Coalescing) implementation. A mismatch between the IP length field used for bounds checking and the actual buffer write offset allows a guest to overflow the coalescing buffer when a second packet is coalesced with a padded first packet.",
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:N/I:N/A:H"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "qemu",
+          "purl": "pkg:deb/dhi/qemu"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "1:10.0.13+ds-0+deb13u1+dhi10"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "1:10.0.11+ds-0+deb13u1+dhi0",
+          "1:10.0.11+ds-0+deb13u1+dhi1",
+          "1:10.0.11+ds-0+deb13u1+dhi2",
+          "1:10.0.13+ds-0+deb13u1",
+          "1:10.0.13+ds-0+deb13u1+dhi2",
+          "1:10.0.13+ds-0+deb13u1+dhi3",
+          "1:10.0.13+ds-0+deb13u1+dhi4",
+          "1:10.0.13+ds-0+deb13u1+dhi5",
+          "1:10.0.13+ds-0+deb13u1+dhi6",
+          "1:10.0.13+ds-0+deb13u1+dhi7",
+          "1:10.0.13+ds-0+deb13u1+dhi8",
+          "1:10.0.13+ds-0+deb13u1+dhi9",
+          "1:10.0.8+ds-0+deb13u1+dhi0",
+          "1:10.0.8+ds-0+deb13u1+dhi1",
+          "1:10.0.8+ds-0+deb13u1+dhi3",
+          "1:10.0.8+ds-0+deb13u1dhi0"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      }
+    ],
+    "references": [
+      {
+        "type": "ADVISORY",
+        "url": "https://scout.docker.com/v/DHI-df4f-se2t-utd2-5mnn"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66900"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://alas.aws.amazon.com/AL2023/ALAS-2026-3241.html"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-93834"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84788"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-81627"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-77913"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-66900"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-66899"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-63322"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-63321"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-63320"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-63110"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-61476"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-61402"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-50624"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-18054"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-17588"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://security-tracker.debian.org/tracker/CVE-2026-66900"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://linux.oracle.com/cve/ELSA-2026-500640.html"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-500640.html"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://linux.oracle.com/cve/ELSA-2026-500647.html"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://linux.oracle.com/errata/ELSA-2026-500647.html"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://ubuntu.com/security/CVE-2026-66900"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "http://people.ubuntu.com/~ubuntu-security/cve/CVE-2026-66900"
+      }
+    ],
+    "containers": {
+      "cna": {
+        "x_gcve": [
+          {
+            "vulnId": "dhi-df4f-se2t-utd2-5mnn",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.8.0",
+    "id": "DHI-keoj-mxdd-t3rb-zxas",
+    "modified": "2026-12-26T04:59:42Z",
+    "published": "2026-11-12T02:04:07Z",
+    "upstream": [
+      "CVE-2026-73273"
+    ],
+    "summary": "Gitea's Maven upload handler reads checksum uploads entirely into memory and returns before enforcing package-size…",
+    "details": "Gitea's Maven upload handler reads checksum uploads entirely into memory and returns before enforcing package-size quotas. An authenticated user with package-publish permission can submit an oversized body to a checksum endpoint despite legitimate checksum values being at most 128 bytes. This bypasses the upload quota on that path and can exhaust server memory.",
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.24",
+          "name": "gitea-dev",
+          "purl": "pkg:apk/dhi/gitea-dev"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "1.27.3-r0"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "1.26.4-r1",
+          "1.27.0-r1",
+          "1.27.0-r2",
+          "1.27.1-r0",
+          "1.27.1-r1",
+          "1.27.1-r2",
+          "1.27.1-r3",
+          "1.27.2-r0",
+          "1.27.2-r1",
+          "1.27.2-r2",
+          "1.27.2-r3",
+          "1.27.2-r4"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.24",
+          "name": "gitea-fips-dev",
+          "purl": "pkg:apk/dhi/gitea-fips-dev"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "1.27.3-r0"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "1.26.4-r1",
+          "1.27.0-r1",
+          "1.27.0-r2",
+          "1.27.1-r0",
+          "1.27.1-r1",
+          "1.27.1-r2",
+          "1.27.1-r3",
+          "1.27.2-r0",
+          "1.27.2-r1",
+          "1.27.2-r2",
+          "1.27.2-r3",
+          "1.27.2-r4"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.24",
+          "name": "gitea-fips",
+          "purl": "pkg:apk/dhi/gitea-fips"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "1.27.3-r0"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "1.26.4-r1",
+          "1.27.0-r1",
+          "1.27.0-r2",
+          "1.27.1-r0",
+          "1.27.1-r1",
+          "1.27.1-r2",
+          "1.27.1-r3",
+          "1.27.2-r0",
+          "1.27.2-r1",
+          "1.27.2-r2",
+          "1.27.2-r3",
+          "1.27.2-r4"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      },
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Alpine:3.24",
+          "name": "gitea",
+          "purl": "pkg:apk/dhi/gitea"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "1.27.3-r0"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "1.26.4-r1",
+          "1.27.0-r1",
+          "1.27.0-r2",
+          "1.27.1-r0",
+          "1.27.1-r1",
+          "1.27.1-r2",
+          "1.27.1-r3",
+          "1.27.2-r0",
+          "1.27.2-r1",
+          "1.27.2-r2",
+          "1.27.2-r3",
+          "1.27.2-r4"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      }
+    ],
+    "references": [
+      {
+        "type": "ADVISORY",
+        "url": "https://scout.docker.com/v/DHI-keoj-mxdd-t3rb-zxas"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73273"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://security.alpinelinux.org/vuln/CVE-2026-73273"
+      }
+    ],
+    "containers": {
+      "cna": {
+        "x_gcve": [
+          {
+            "vulnId": "dhi-keoj-mxdd-t3rb-zxas",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  }
+]
