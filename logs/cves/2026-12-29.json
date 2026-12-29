@@ -1,0 +1,2997 @@
+[Tue Dec 29 01:37:56 UTC 2026] Latest CVEs:
+[
+  {
+    "id": "PYSEC-2025-19",
+    "modified": "2027-07-09T15:54:00+00:00",
+    "published": "2025-03-03T19:15:34+00:00",
+    "aliases": [
+      "CVE-2025-1889",
+      "GHSA-769v-p64c-89pr"
+    ],
+    "details": "picklescan before 0.0.22 only considers standard pickle file extensions in the scope for its vulnerability scan. An attacker could craft a malicious model that uses Pickle and include a malicious pickle file with a non-standard file extension. Because the malicious pickle file inclusion is not considered as part of the scope of picklescan, the file would pass security checks and appear to be safe, when it could instead prove to be problematic.",
+    "affected": [
+      {
+        "package": {
+          "ecosystem": "PyPI",
+          "name": "picklescan",
+          "purl": "pkg:pypi/picklescan"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "0.0.22"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "0.0.1",
+          "0.0.10",
+          "0.0.11",
+          "0.0.12",
+          "0.0.13",
+          "0.0.14",
+          "0.0.15",
+          "0.0.16",
+          "0.0.17",
+          "0.0.18",
+          "0.0.19",
+          "0.0.2",
+          "0.0.20",
+          "0.0.21",
+          "0.0.3",
+          "0.0.4",
+          "0.0.5",
+          "0.0.6",
+          "0.0.7",
+          "0.0.8",
+          "0.0.9"
+        ]
+      }
+    ],
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      }
+    ],
+    "references": [
+      {
+        "type": "EVIDENCE",
+        "url": "https://sites.google.com/sonatype.com/vulnerabilities/cve-2025-1889"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://github.com/advisories/GHSA-769v-p64c-89pr"
+      }
+    ],
+    "containers": {
+      "cna": {
+        "x_gcve": [
+          {
+            "vulnId": "pysec-2025-19",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "PYSEC-2024-115",
+    "details": "A vulnerability in the GraphCypherQAChain class of langchain-ai/langchain-community version 0.2.5 allows for SQL injection through prompt injection. This vulnerability can lead to unauthorized data manipulation, data exfiltration, denial of service (DoS) by deleting all data, breaches in multi-tenant security environments, and data integrity issues. Attackers can create, update, or delete nodes and relationships without proper authorization, extract sensitive data, disrupt services, access data across different tenants, and compromise the integrity of the database.",
+    "aliases": [
+      "CVE-2024-8309",
+      "GHSA-45pg-36p6-83v9"
+    ],
+    "modified": "2027-07-09T15:45:00Z",
+    "published": "2024-11-05T16:04:14Z",
+    "references": [
+      {
+        "type": "EVIDENCE",
+        "url": "https://huntr.com/bounties/8f4ad910-7fdc-4089-8f0a-b5df5f32e7c5"
+      },
+      {
+        "type": "WEB",
+        "url": "https://huntr.com/bounties/8f4ad910-7fdc-4089-8f0a-b5df5f32e7c5"
+      },
+      {
+        "type": "FIX",
+        "url": "https://github.com/langchain-ai/langchain/commit/c2a3021bb0c5f54649d380b42a0684ca5778c255"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://github.com/advisories/GHSA-45pg-36p6-83v9"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "name": "langchain-community",
+          "ecosystem": "PyPI",
+          "purl": "pkg:pypi/langchain-community"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0.2.0"
+              },
+              {
+                "fixed": "0.3.0"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "0.2.0",
+          "0.2.1",
+          "0.2.2",
+          "0.2.3",
+          "0.2.4",
+          "0.2.5",
+          "0.2.6",
+          "0.2.7",
+          "0.2.9",
+          "0.2.10",
+          "0.2.11",
+          "0.2.12",
+          "0.2.13",
+          "0.2.15",
+          "0.2.16",
+          "0.2.17",
+          "0.2.18",
+          "0.2.14",
+          "0.3.0.dev1",
+          "0.3.0.dev2",
+          "0.2.19"
+        ]
+      }
+    ],
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      }
+    ],
+    "containers": {
+      "cna": {
+        "x_gcve": [
+          {
+            "vulnId": "pysec-2024-115",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "schema_version": "1.8.0",
+    "id": "DHI-ucvh-skiw-g6kw-airz",
+    "modified": "2026-12-29T00:52:59Z",
+    "published": "2026-12-24T23:17:10Z",
+    "upstream": [
+      "CVE-2026-159503"
+    ],
+    "summary": "SQLite 3.13.0 before 3.55.0 built with the session extension contains a heap buffer over-read in…",
+    "details": "SQLite 3.13.0 before 3.55.0 built with the session extension contains a heap buffer over-read in sqlite3changeset_finalize() caused by a stale column count after allocation failure. Attackers can supply a changeset whose second table header declares more columns than the first to crash the process or free invalid pointers under memory pressure.",
+    "severity": [
+      {
+        "type": "CVSS_V4",
+        "score": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "ecosystem": "Docker Hardened Images:Debian:13",
+          "name": "sqlite3",
+          "purl": "pkg:deb/dhi/sqlite3"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {
+                "introduced": "0"
+              },
+              {
+                "fixed": "3.46.1-7+deb13u2+dhi11"
+              }
+            ]
+          }
+        ],
+        "versions": [
+          "3.46.1-7+deb13u1+dhi0",
+          "3.46.1-7+deb13u1+dhi1",
+          "3.46.1-7+deb13u1+dhi2",
+          "3.46.1-7+deb13u1dhi0",
+          "3.46.1-7+deb13u2+dhi0",
+          "3.46.1-7+deb13u2+dhi1",
+          "3.46.1-7+deb13u2+dhi10",
+          "3.46.1-7+deb13u2+dhi2",
+          "3.46.1-7+deb13u2+dhi3",
+          "3.46.1-7+deb13u2+dhi4",
+          "3.46.1-7+deb13u2+dhi5",
+          "3.46.1-7+deb13u2+dhi6",
+          "3.46.1-7+deb13u2+dhi7",
+          "3.46.1-7+deb13u2+dhi8",
+          "3.46.1-7+deb13u2+dhi9"
+        ],
+        "database_specific": {
+          "owner_kind": "HSP"
+        }
+      }
+    ],
+    "references": [
+      {
+        "type": "ADVISORY",
+        "url": "https://scout.docker.com/v/DHI-ucvh-skiw-g6kw-airz"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159503"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://security-tracker.debian.org/tracker/CVE-2026-159503"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "https://ubuntu.com/security/CVE-2026-159503"
+      },
+      {
+        "type": "ADVISORY",
+        "url": "http://people.ubuntu.com/~ubuntu-security/cve/CVE-2026-159503"
+      },
+      {
+        "type": "FIX",
+        "url": "https://github.com/sqlite/sqlite/commit/5e030c441d3597354f053180532a46970a401b77"
+      }
+    ],
+    "database_specific": {
+      "coverage": "partial",
+      "coverage_exclusions": [
+        "legacy_package_image_owner"
+      ]
+    },
+    "containers": {
+      "cna": {
+        "x_gcve": [
+          {
+            "vulnId": "dhi-ucvh-skiw-g6kw-airz",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "document": {
+      "aggregate_severity": {
+        "namespace": "https://access.redhat.com/security/updates/classification/",
+        "text": "Important"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+        "text": "Copyright © Red Hat, Inc. All rights reserved.",
+        "tlp": {
+          "label": "WHITE",
+          "url": "https://www.first.org/tlp/"
+        }
+      },
+      "lang": "en",
+      "notes": [
+        {
+          "category": "summary",
+          "text": "An update for delve is now available for Red Hat Enterprise Linux 10.2 Extended Update Support.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+          "title": "Topic"
+        },
+        {
+          "category": "general",
+          "text": "Delve is a debugger for the Go programming language. The goal of the project is to provide a simple, full featured debugging tool for Go. Delve should be easy to invoke and easy to use. Chances are if you're using a debugger, things aren't going your way. With that in mind, Delve should stay out of your way as much as possible.\n\nSecurity Fix(es):\n\n* net/http: golang: golang: Denial of Service via crafted HTTP Range headers (CVE-2026-78667)\n\n* crypto/tls: golang: crypto/tls: Denial of Service via multiple ECH outer extension references (CVE-2026-97031)\n\n* net/textproto: mime/multipart: golang: golang: Denial of Service via memory limit bypass in multipart form parsing (CVE-2026-94440)\n\n* net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames (CVE-2026-78669)\n\n* crypto/x509: golang: crypto/x509: Man-in-the-middle attacks via untrusted intermediate certificates (CVE-2026-111943)\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.",
+          "title": "Details"
+        },
+        {
+          "category": "legal_disclaimer",
+          "text": "This content is licensed under the Creative Commons Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/). If you distribute this content, or a modified version of it, you must provide attribution to Red Hat Inc. and provide a link to the original.",
+          "title": "Terms of Use"
+        }
+      ],
+      "publisher": {
+        "category": "vendor",
+        "contact_details": "https://access.redhat.com/security/team/contact/",
+        "issuing_authority": "Red Hat Product Security is responsible for vulnerability handling across all Red Hat products and services.",
+        "name": "Red Hat Product Security",
+        "namespace": "https://www.redhat.com"
+      },
+      "references": [
+        {
+          "category": "self",
+          "summary": "https://access.redhat.com/errata/RHSA-2026:95519",
+          "url": "https://access.redhat.com/errata/RHSA-2026:95519"
+        },
+        {
+          "category": "external",
+          "summary": "https://access.redhat.com/security/updates/classification/#important",
+          "url": "https://access.redhat.com/security/updates/classification/#important"
+        },
+        {
+          "category": "external",
+          "summary": "2548334",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548334"
+        },
+        {
+          "category": "external",
+          "summary": "2548336",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548336"
+        },
+        {
+          "category": "external",
+          "summary": "2548341",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548341"
+        },
+        {
+          "category": "external",
+          "summary": "2548344",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548344"
+        },
+        {
+          "category": "external",
+          "summary": "2556068",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2556068"
+        },
+        {
+          "category": "self",
+          "summary": "Canonical URL",
+          "url": "https://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_95519.json"
+        }
+      ],
+      "title": "Red Hat Security Advisory: delve security update",
+      "tracking": {
+        "current_release_date": "2026-12-29T00:51:32+00:00",
+        "generator": {
+          "date": "2026-12-29T00:51:32+00:00",
+          "engine": {
+            "name": "Red Hat SDEngine",
+            "version": "5.6.0"
+          }
+        },
+        "id": "RHSA-2026:95519",
+        "initial_release_date": "2026-11-05T12:32:05+00:00",
+        "revision_history": [
+          {
+            "date": "2026-11-05T12:32:05+00:00",
+            "number": "1",
+            "summary": "Initial version"
+          },
+          {
+            "date": "2026-11-05T12:32:05+00:00",
+            "number": "2",
+            "summary": "Last updated version"
+          },
+          {
+            "date": "2026-12-29T00:51:32+00:00",
+            "number": "3",
+            "summary": "Last generated version"
+          }
+        ],
+        "status": "final",
+        "version": "3"
+      }
+    },
+    "product_tree": {
+      "branches": [
+        {
+          "branches": [
+            {
+              "branches": [
+                {
+                  "category": "product_name",
+                  "name": "Red Hat Enterprise Linux AppStream (v. 10)",
+                  "product": {
+                    "name": "Red Hat Enterprise Linux AppStream (v. 10)",
+                    "product_id": "AppStream-10.2.Z",
+                    "product_identification_helper": {
+                      "cpe": "cpe:/o:redhat:enterprise_linux:10.2"
+                    }
+                  }
+                }
+              ],
+              "category": "product_family",
+              "name": "Red Hat Enterprise Linux"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "delve-0:1.26.1-3.el10_2.src",
+                  "product": {
+                    "name": "delve-0:1.26.1-3.el10_2.src",
+                    "product_id": "delve-0:1.26.1-3.el10_2.src",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/delve@1.26.1-3.el10_2?arch=src"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "src"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "delve-0:1.26.1-3.el10_2.aarch64",
+                  "product": {
+                    "name": "delve-0:1.26.1-3.el10_2.aarch64",
+                    "product_id": "delve-0:1.26.1-3.el10_2.aarch64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/delve@1.26.1-3.el10_2?arch=aarch64"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "delve-debugsource-0:1.26.1-3.el10_2.aarch64",
+                  "product": {
+                    "name": "delve-debugsource-0:1.26.1-3.el10_2.aarch64",
+                    "product_id": "delve-debugsource-0:1.26.1-3.el10_2.aarch64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/delve-debugsource@1.26.1-3.el10_2?arch=aarch64"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "delve-debuginfo-0:1.26.1-3.el10_2.aarch64",
+                  "product": {
+                    "name": "delve-debuginfo-0:1.26.1-3.el10_2.aarch64",
+                    "product_id": "delve-debuginfo-0:1.26.1-3.el10_2.aarch64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/delve-debuginfo@1.26.1-3.el10_2?arch=aarch64"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "aarch64"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "delve-0:1.26.1-3.el10_2.ppc64le",
+                  "product": {
+                    "name": "delve-0:1.26.1-3.el10_2.ppc64le",
+                    "product_id": "delve-0:1.26.1-3.el10_2.ppc64le",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/delve@1.26.1-3.el10_2?arch=ppc64le"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "delve-debugsource-0:1.26.1-3.el10_2.ppc64le",
+                  "product": {
+                    "name": "delve-debugsource-0:1.26.1-3.el10_2.ppc64le",
+                    "product_id": "delve-debugsource-0:1.26.1-3.el10_2.ppc64le",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/delve-debugsource@1.26.1-3.el10_2?arch=ppc64le"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "delve-debuginfo-0:1.26.1-3.el10_2.ppc64le",
+                  "product": {
+                    "name": "delve-debuginfo-0:1.26.1-3.el10_2.ppc64le",
+                    "product_id": "delve-debuginfo-0:1.26.1-3.el10_2.ppc64le",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/delve-debuginfo@1.26.1-3.el10_2?arch=ppc64le"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "ppc64le"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "delve-0:1.26.1-3.el10_2.x86_64",
+                  "product": {
+                    "name": "delve-0:1.26.1-3.el10_2.x86_64",
+                    "product_id": "delve-0:1.26.1-3.el10_2.x86_64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/delve@1.26.1-3.el10_2?arch=x86_64"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "delve-debugsource-0:1.26.1-3.el10_2.x86_64",
+                  "product": {
+                    "name": "delve-debugsource-0:1.26.1-3.el10_2.x86_64",
+                    "product_id": "delve-debugsource-0:1.26.1-3.el10_2.x86_64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/delve-debugsource@1.26.1-3.el10_2?arch=x86_64"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "delve-debuginfo-0:1.26.1-3.el10_2.x86_64",
+                  "product": {
+                    "name": "delve-debuginfo-0:1.26.1-3.el10_2.x86_64",
+                    "product_id": "delve-debuginfo-0:1.26.1-3.el10_2.x86_64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/delve-debuginfo@1.26.1-3.el10_2?arch=x86_64"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "x86_64"
+            }
+          ],
+          "category": "vendor",
+          "name": "Red Hat"
+        }
+      ],
+      "relationships": [
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "delve-0:1.26.1-3.el10_2.aarch64 as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.aarch64"
+          },
+          "product_reference": "delve-0:1.26.1-3.el10_2.aarch64",
+          "relates_to_product_reference": "AppStream-10.2.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "delve-0:1.26.1-3.el10_2.ppc64le as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.ppc64le"
+          },
+          "product_reference": "delve-0:1.26.1-3.el10_2.ppc64le",
+          "relates_to_product_reference": "AppStream-10.2.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "delve-0:1.26.1-3.el10_2.src as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.src"
+          },
+          "product_reference": "delve-0:1.26.1-3.el10_2.src",
+          "relates_to_product_reference": "AppStream-10.2.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "delve-0:1.26.1-3.el10_2.x86_64 as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.x86_64"
+          },
+          "product_reference": "delve-0:1.26.1-3.el10_2.x86_64",
+          "relates_to_product_reference": "AppStream-10.2.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "delve-debuginfo-0:1.26.1-3.el10_2.aarch64 as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.aarch64"
+          },
+          "product_reference": "delve-debuginfo-0:1.26.1-3.el10_2.aarch64",
+          "relates_to_product_reference": "AppStream-10.2.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "delve-debuginfo-0:1.26.1-3.el10_2.ppc64le as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.ppc64le"
+          },
+          "product_reference": "delve-debuginfo-0:1.26.1-3.el10_2.ppc64le",
+          "relates_to_product_reference": "AppStream-10.2.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "delve-debuginfo-0:1.26.1-3.el10_2.x86_64 as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.x86_64"
+          },
+          "product_reference": "delve-debuginfo-0:1.26.1-3.el10_2.x86_64",
+          "relates_to_product_reference": "AppStream-10.2.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "delve-debugsource-0:1.26.1-3.el10_2.aarch64 as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.aarch64"
+          },
+          "product_reference": "delve-debugsource-0:1.26.1-3.el10_2.aarch64",
+          "relates_to_product_reference": "AppStream-10.2.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "delve-debugsource-0:1.26.1-3.el10_2.ppc64le as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.ppc64le"
+          },
+          "product_reference": "delve-debugsource-0:1.26.1-3.el10_2.ppc64le",
+          "relates_to_product_reference": "AppStream-10.2.Z"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "delve-debugsource-0:1.26.1-3.el10_2.x86_64 as a component of Red Hat Enterprise Linux AppStream (v. 10)",
+            "product_id": "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.x86_64"
+          },
+          "product_reference": "delve-debugsource-0:1.26.1-3.el10_2.x86_64",
+          "relates_to_product_reference": "AppStream-10.2.Z"
+        }
+      ]
+    },
+    "vulnerabilities": [
+      {
+        "cve": "CVE-2026-78667",
+        "cwe": {
+          "id": "CWE-770",
+          "name": "Allocation of Resources Without Limits or Throttling"
+        },
+        "discovery_date": "2026-10-08T23:00:51.418048+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2548334"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in the Go net/http package. A remote attacker can cause a Denial of Service (DoS) by sending an HTTP request containing a Range header with a large number of small byte ranges. When the server processes these ranges while serving content, it consumes an excessive amount of CPU resources, rendering the application unresponsive to legitimate users.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "net/http: golang: golang: Denial of Service via crafted HTTP Range headers",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This vulnerability is rated with an Important severity for Red Hat products because an unauthenticated remote attacker can exhaust server compute resources over the network, leading to a complete service outage. Across Red Hat enterprise environments, Go is widely deployed in container runtimes, monitoring daemons, and OpenShift infrastructure components. However, exploitation is restricted to applications that actively listen on the network and serve content using standard library HTTP handlers that process multi-range requests. CLI utilities and server components that do not handle byte-range requests from untrusted clients remain unaffected.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.aarch64",
+            "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.ppc64le",
+            "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.src",
+            "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.x86_64",
+            "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.aarch64",
+            "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.ppc64le",
+            "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.x86_64",
+            "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.aarch64",
+            "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.ppc64le",
+            "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-78667"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2548334",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548334"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-78667",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-78667"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-78667",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78667"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/847309",
+            "url": "https://go.dev/cl/847309"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/81858",
+            "url": "https://go.dev/issue/81858"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI",
+            "url": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-6609",
+            "url": "https://pkg.go.dev/vuln/GO-2026-6609"
+          }
+        ],
+        "release_date": "2026-10-08T22:53:59.148000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-05T12:32:05+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.src",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:95519"
+          },
+          {
+            "category": "workaround",
+            "details": "Mitigation for this issue is either not available or the currently available options do not meet the Red Hat Product Security criteria comprising ease of use and deployment, applicability to widespread installation base, or stability.",
+            "product_ids": [
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.src",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.x86_64"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.src",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "net/http: golang: golang: Denial of Service via crafted HTTP Range headers"
+      },
+      {
+        "cve": "CVE-2026-78669",
+        "cwe": {
+          "id": "CWE-770",
+          "name": "Allocation of Resources Without Limits or Throttling"
+        },
+        "discovery_date": "2026-10-08T23:01:28.964317+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2548344"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in the Go net/http package. This flaw allows a remote attacker to cause a Denial of Service (DoS) by triggering excessive CPU consumption on an affected client or server. By opening a large number of HTTP/2 streams and repeatedly sending small configuration (SETTINGS) frames that modify window sizes, an attacker forces the system into intensive state processing. This resource exhaustion degrades performance and can render the service unresponsive.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "A flaw was found in the Go net/http package and the golang.org/x/net/http2 module. A malicious HTTP/2 peer can cause excessive CPU consumption by opening a large number of HTTP/2 streams and then sending many small SETTINGS frames containing SETTINGS_INITIAL_WINDOW_SIZE values. Each SETTINGS frame forces the server or client to iterate over all open streams to adjust their flow-control windows, resulting in quadratic CPU usage and denial of service.\n\nThis vulnerability affects all Go programs that serve or consume HTTP/2 traffic using net/http or golang.org/x/net/http2.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.aarch64",
+            "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.ppc64le",
+            "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.src",
+            "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.x86_64",
+            "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.aarch64",
+            "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.ppc64le",
+            "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.x86_64",
+            "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.aarch64",
+            "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.ppc64le",
+            "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-78669"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2548344",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548344"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-78669",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-78669"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-78669",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78669"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/847186",
+            "url": "https://go.dev/cl/847186"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/847308",
+            "url": "https://go.dev/cl/847308"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/81742",
+            "url": "https://go.dev/issue/81742"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI",
+            "url": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs",
+            "url": "https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-6611",
+            "url": "https://pkg.go.dev/vuln/GO-2026-6611"
+          }
+        ],
+        "release_date": "2026-10-08T22:53:59.530000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-05T12:32:05+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.src",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:95519"
+          },
+          {
+            "category": "workaround",
+            "details": "In case you consume HTTP2, upgrade to a patched version of the http module.\n\nVerify:\n```\ngo version\ngo list -m golang.org/x/net\ngovulncheck ./...\n```",
+            "product_ids": [
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.src",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.x86_64"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.src",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames"
+      },
+      {
+        "cve": "CVE-2026-94440",
+        "cwe": {
+          "id": "CWE-770",
+          "name": "Allocation of Resources Without Limits or Throttling"
+        },
+        "discovery_date": "2026-10-08T23:01:17.316758+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2548341"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in the mime/multipart and net/textproto packages in Go. A remote attacker could exploit this vulnerability by submitting a crafted multipart form request that bypasses configured memory limits when the remaining boundary limit is small. This issue allows the application to read an arbitrarily long line into memory, leading to excessive resource consumption and a Denial of Service (DoS).",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "net/textproto: mime/multipart: golang: golang: Denial of Service via memory limit bypass in multipart form parsing",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This vulnerability is rated as having a Moderate severity for Red Hat products because, while an unauthenticated remote attacker can trigger excessive memory consumption leading to a denial of service, exploitation cannot lead to code execution or information disclosure. The issue specifically threatens Go-based services and daemons that accept and process incoming multipart HTTP form payloads. Applications built with Go that do not expose web interfaces or parse multipart request streams are unaffected by this flaw.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.aarch64",
+            "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.ppc64le",
+            "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.src",
+            "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.x86_64",
+            "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.aarch64",
+            "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.ppc64le",
+            "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.x86_64",
+            "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.aarch64",
+            "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.ppc64le",
+            "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-94440"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2548341",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548341"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-94440",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-94440"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-94440",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94440"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/847307",
+            "url": "https://go.dev/cl/847307"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/81741",
+            "url": "https://go.dev/issue/81741"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI",
+            "url": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-6608",
+            "url": "https://pkg.go.dev/vuln/GO-2026-6608"
+          }
+        ],
+        "release_date": "2026-10-08T22:53:58.959000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-05T12:32:05+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.src",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:95519"
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.src",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Moderate"
+          }
+        ],
+        "title": "net/textproto: mime/multipart: golang: golang: Denial of Service via memory limit bypass in multipart form parsing"
+      },
+      {
+        "cve": "CVE-2026-97031",
+        "cwe": {
+          "id": "CWE-770",
+          "name": "Allocation of Resources Without Limits or Throttling"
+        },
+        "discovery_date": "2026-10-08T23:00:59.284728+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2548336"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in crypto/tls. A remote attacker can trigger this vulnerability by sending a specially crafted packet containing multiple Encrypted Client Hello (ECH) outer extension references to a server. Processing these unauthorized references leads to excessive memory consumption, causing a Denial of Service (DoS) through server crashes or unresponsiveness.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "crypto/tls: golang: crypto/tls: Denial of Service via multiple ECH outer extension references",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This vulnerability is rated as an Important severity flaw because an unauthenticated remote attacker can trigger memory exhaustion and crash server processes without requiring privileges or user interaction. Go applications that terminate TLS connections and accept Encrypted Client Hello configurations are vulnerable to resource amplification during the initial handshake. While the flaw does not facilitate arbitrary code execution or compromise data confidentiality, the resulting denial of service can disrupt critical network services.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.aarch64",
+            "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.ppc64le",
+            "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.src",
+            "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.x86_64",
+            "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.aarch64",
+            "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.ppc64le",
+            "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.x86_64",
+            "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.aarch64",
+            "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.ppc64le",
+            "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-97031"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2548336",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548336"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-97031",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-97031"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-97031",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97031"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/847312",
+            "url": "https://go.dev/cl/847312"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/81855",
+            "url": "https://go.dev/issue/81855"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI",
+            "url": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-6607",
+            "url": "https://pkg.go.dev/vuln/GO-2026-6607"
+          }
+        ],
+        "release_date": "2026-10-08T22:53:58.775000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-05T12:32:05+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.src",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:95519"
+          },
+          {
+            "category": "workaround",
+            "details": "Mitigation for this issue is either not available or the currently available options do not meet the Red Hat Product Security criteria comprising ease of use and deployment, applicability to widespread installation base, or stability.",
+            "product_ids": [
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.src",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.x86_64"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.src",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "crypto/tls: golang: crypto/tls: Denial of Service via multiple ECH outer extension references"
+      },
+      {
+        "cve": "CVE-2026-111943",
+        "cwe": {
+          "id": "CWE-295",
+          "name": "Improper Certificate Validation"
+        },
+        "discovery_date": "2026-10-20T09:38:36.160000+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2556068"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in Go's crypto/x509 package. The certificate verification process fails to block trust in intermediate certificates associated with a compromised Certificate Authority (CA). A remote attacker presenting a certificate signed by these intermediate authorities can impersonate legitimate servers during secure connections. This flaw can enable an attacker to conduct a man-in-the-middle (MitM) attack to intercept or alter confidential communications.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "crypto/x509: golang: crypto/x509: Man-in-the-middle attacks via untrusted intermediate certificates",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This vulnerability is rated Important because Go applications validating TLS certificates could accept unauthorized certificates issued by distrusted intermediate Certificate Authorities, potentially compromising the integrity and confidentiality of secure network communications. Any Go-based client or server relying on standard certificate verification may be exposed to man-in-the-middle attacks if an attacker intercepts traffic using certificates derived from these intermediate keys. Exploitation requires specific network positioning and certificates generated by the untrusted intermediate authorities, limiting opportunistic widespread abuse.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.aarch64",
+            "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.ppc64le",
+            "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.src",
+            "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.x86_64",
+            "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.aarch64",
+            "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.ppc64le",
+            "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.x86_64",
+            "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.aarch64",
+            "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.ppc64le",
+            "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-111943"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2556068",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2556068"
+          },
+          {
+            "category": "external",
+            "summary": "RHSB-2026-012",
+            "url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-012"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-111943",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-111943"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-111943",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111943"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/golang/go/issues/82345",
+            "url": "https://github.com/golang/go/issues/82345"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-nuts/c/K22sG2AYnKU",
+            "url": "https://groups.google.com/g/golang-nuts/c/K22sG2AYnKU"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-6809",
+            "url": "https://pkg.go.dev/vuln/GO-2026-6809"
+          }
+        ],
+        "release_date": "2026-10-20T02:00:00+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-05T12:32:05+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.src",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:95519"
+          },
+          {
+            "category": "workaround",
+            "details": "See the security bulletin for a detailed mitigation procedure.",
+            "product_ids": [
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.src",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.x86_64"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "HIGH",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "NONE",
+              "baseScore": 6.8,
+              "baseSeverity": "MEDIUM",
+              "confidentialityImpact": "HIGH",
+              "integrityImpact": "HIGH",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "REQUIRED",
+              "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N",
+              "version": "3.1"
+            },
+            "products": [
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.src",
+              "AppStream-10.2.Z:delve-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debuginfo-0:1.26.1-3.el10_2.x86_64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.aarch64",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.ppc64le",
+              "AppStream-10.2.Z:delve-debugsource-0:1.26.1-3.el10_2.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "crypto/x509: golang: crypto/x509: Man-in-the-middle attacks via untrusted intermediate certificates"
+      }
+    ],
+    "containers": {
+      "cna": {
+        "x_gcve": [
+          {
+            "vulnId": "rhsa-2026:95519",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "document": {
+      "aggregate_severity": {
+        "namespace": "https://access.redhat.com/security/updates/classification/",
+        "text": "Important"
+      },
+      "category": "csaf_security_advisory",
+      "csaf_version": "2.0",
+      "distribution": {
+        "text": "Copyright © Red Hat, Inc. All rights reserved.",
+        "tlp": {
+          "label": "WHITE",
+          "url": "https://www.first.org/tlp/"
+        }
+      },
+      "lang": "en",
+      "notes": [
+        {
+          "category": "summary",
+          "text": "An update for osbuild-composer is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On.\n\nRed Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the References section.",
+          "title": "Topic"
+        },
+        {
+          "category": "general",
+          "text": "A service for building customized OS artifacts, such as VM images and OSTree commits, that uses osbuild under the hood. Besides building images for local usage, it can also upload images directly to cloud.  It is compatible with composer-cli and cockpit-composer clients.\n\nSecurity Fix(es):\n\n* google.golang.org/grpc: gRPC-Go: Denial of Service via malformed RPC requests (CVE-2026-84445)\n\n* net/http: golang: golang: Denial of Service via crafted HTTP Range headers (CVE-2026-78667)\n\n* crypto/tls: golang: crypto/tls: Denial of Service via multiple ECH outer extension references (CVE-2026-97031)\n\n* net/textproto: mime/multipart: golang: golang: Denial of Service via memory limit bypass in multipart form parsing (CVE-2026-94440)\n\n* net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames (CVE-2026-78669)\n\nFor more details about the security issue(s), including the impact, a CVSS score, acknowledgments, and other related information, refer to the CVE page(s) listed in the References section.",
+          "title": "Details"
+        },
+        {
+          "category": "legal_disclaimer",
+          "text": "This content is licensed under the Creative Commons Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/). If you distribute this content, or a modified version of it, you must provide attribution to Red Hat Inc. and provide a link to the original.",
+          "title": "Terms of Use"
+        }
+      ],
+      "publisher": {
+        "category": "vendor",
+        "contact_details": "https://access.redhat.com/security/team/contact/",
+        "issuing_authority": "Red Hat Product Security is responsible for vulnerability handling across all Red Hat products and services.",
+        "name": "Red Hat Product Security",
+        "namespace": "https://www.redhat.com"
+      },
+      "references": [
+        {
+          "category": "self",
+          "summary": "https://access.redhat.com/errata/RHSA-2026:99758",
+          "url": "https://access.redhat.com/errata/RHSA-2026:99758"
+        },
+        {
+          "category": "external",
+          "summary": "https://access.redhat.com/security/updates/classification/#important",
+          "url": "https://access.redhat.com/security/updates/classification/#important"
+        },
+        {
+          "category": "external",
+          "summary": "2533175",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2533175"
+        },
+        {
+          "category": "external",
+          "summary": "2548334",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548334"
+        },
+        {
+          "category": "external",
+          "summary": "2548336",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548336"
+        },
+        {
+          "category": "external",
+          "summary": "2548341",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548341"
+        },
+        {
+          "category": "external",
+          "summary": "2548344",
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548344"
+        },
+        {
+          "category": "self",
+          "summary": "Canonical URL",
+          "url": "https://security.access.redhat.com/data/csaf/v2/advisories/2026/rhsa-2026_99758.json"
+        }
+      ],
+      "title": "Red Hat Security Advisory: osbuild-composer security update",
+      "tracking": {
+        "current_release_date": "2026-12-29T00:51:31+00:00",
+        "generator": {
+          "date": "2026-12-29T00:51:31+00:00",
+          "engine": {
+            "name": "Red Hat SDEngine",
+            "version": "5.6.0"
+          }
+        },
+        "id": "RHSA-2026:99758",
+        "initial_release_date": "2026-11-12T19:13:43+00:00",
+        "revision_history": [
+          {
+            "date": "2026-11-12T19:13:43+00:00",
+            "number": "1",
+            "summary": "Initial version"
+          },
+          {
+            "date": "2026-11-12T19:13:43+00:00",
+            "number": "2",
+            "summary": "Last updated version"
+          },
+          {
+            "date": "2026-12-29T00:51:31+00:00",
+            "number": "3",
+            "summary": "Last generated version"
+          }
+        ],
+        "status": "final",
+        "version": "3"
+      }
+    },
+    "product_tree": {
+      "branches": [
+        {
+          "branches": [
+            {
+              "branches": [
+                {
+                  "category": "product_name",
+                  "name": "Red Hat Enterprise Linux AppStream AUS (v.8.6)",
+                  "product": {
+                    "name": "Red Hat Enterprise Linux AppStream AUS (v.8.6)",
+                    "product_id": "AppStream-8.6.0.Z.AUS",
+                    "product_identification_helper": {
+                      "cpe": "cpe:/a:redhat:rhel_aus:8.6::appstream"
+                    }
+                  }
+                },
+                {
+                  "category": "product_name",
+                  "name": "Red Hat Enterprise Linux AppStream EUS EXTENSION (v.8.6)",
+                  "product": {
+                    "name": "Red Hat Enterprise Linux AppStream EUS EXTENSION (v.8.6)",
+                    "product_id": "AppStream-8.6.0.Z.EUS.EXTENSION",
+                    "product_identification_helper": {
+                      "cpe": "cpe:/a:redhat:rhel_eus_long_life:8.6::appstream"
+                    }
+                  }
+                }
+              ],
+              "category": "product_family",
+              "name": "Red Hat Enterprise Linux"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "osbuild-composer-0:46.3-12.el8_6.src",
+                  "product": {
+                    "name": "osbuild-composer-0:46.3-12.el8_6.src",
+                    "product_id": "osbuild-composer-0:46.3-12.el8_6.src",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/osbuild-composer@46.3-12.el8_6?arch=src"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "src"
+            },
+            {
+              "branches": [
+                {
+                  "category": "product_version",
+                  "name": "osbuild-composer-0:46.3-12.el8_6.x86_64",
+                  "product": {
+                    "name": "osbuild-composer-0:46.3-12.el8_6.x86_64",
+                    "product_id": "osbuild-composer-0:46.3-12.el8_6.x86_64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/osbuild-composer@46.3-12.el8_6?arch=x86_64"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+                  "product": {
+                    "name": "osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+                    "product_id": "osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/osbuild-composer-core@46.3-12.el8_6?arch=x86_64"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+                  "product": {
+                    "name": "osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+                    "product_id": "osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/osbuild-composer-dnf-json@46.3-12.el8_6?arch=x86_64"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+                  "product": {
+                    "name": "osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+                    "product_id": "osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/osbuild-composer-worker@46.3-12.el8_6?arch=x86_64"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+                  "product": {
+                    "name": "osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+                    "product_id": "osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/osbuild-composer-debugsource@46.3-12.el8_6?arch=x86_64"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+                  "product": {
+                    "name": "osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+                    "product_id": "osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/osbuild-composer-core-debuginfo@46.3-12.el8_6?arch=x86_64"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+                  "product": {
+                    "name": "osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+                    "product_id": "osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/osbuild-composer-debuginfo@46.3-12.el8_6?arch=x86_64"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+                  "product": {
+                    "name": "osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+                    "product_id": "osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/osbuild-composer-tests-debuginfo@46.3-12.el8_6?arch=x86_64"
+                    }
+                  }
+                },
+                {
+                  "category": "product_version",
+                  "name": "osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64",
+                  "product": {
+                    "name": "osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64",
+                    "product_id": "osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64",
+                    "product_identification_helper": {
+                      "purl": "pkg:rpm/redhat/osbuild-composer-worker-debuginfo@46.3-12.el8_6?arch=x86_64"
+                    }
+                  }
+                }
+              ],
+              "category": "architecture",
+              "name": "x86_64"
+            }
+          ],
+          "category": "vendor",
+          "name": "Red Hat"
+        }
+      ],
+      "relationships": [
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "osbuild-composer-0:46.3-12.el8_6.src as a component of Red Hat Enterprise Linux AppStream AUS (v.8.6)",
+            "product_id": "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.src"
+          },
+          "product_reference": "osbuild-composer-0:46.3-12.el8_6.src",
+          "relates_to_product_reference": "AppStream-8.6.0.Z.AUS"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "osbuild-composer-0:46.3-12.el8_6.x86_64 as a component of Red Hat Enterprise Linux AppStream AUS (v.8.6)",
+            "product_id": "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.x86_64"
+          },
+          "product_reference": "osbuild-composer-0:46.3-12.el8_6.x86_64",
+          "relates_to_product_reference": "AppStream-8.6.0.Z.AUS"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "osbuild-composer-core-0:46.3-12.el8_6.x86_64 as a component of Red Hat Enterprise Linux AppStream AUS (v.8.6)",
+            "product_id": "AppStream-8.6.0.Z.AUS:osbuild-composer-core-0:46.3-12.el8_6.x86_64"
+          },
+          "product_reference": "osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+          "relates_to_product_reference": "AppStream-8.6.0.Z.AUS"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64 as a component of Red Hat Enterprise Linux AppStream AUS (v.8.6)",
+            "product_id": "AppStream-8.6.0.Z.AUS:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64"
+          },
+          "product_reference": "osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+          "relates_to_product_reference": "AppStream-8.6.0.Z.AUS"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64 as a component of Red Hat Enterprise Linux AppStream AUS (v.8.6)",
+            "product_id": "AppStream-8.6.0.Z.AUS:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64"
+          },
+          "product_reference": "osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+          "relates_to_product_reference": "AppStream-8.6.0.Z.AUS"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64 as a component of Red Hat Enterprise Linux AppStream AUS (v.8.6)",
+            "product_id": "AppStream-8.6.0.Z.AUS:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64"
+          },
+          "product_reference": "osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+          "relates_to_product_reference": "AppStream-8.6.0.Z.AUS"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64 as a component of Red Hat Enterprise Linux AppStream AUS (v.8.6)",
+            "product_id": "AppStream-8.6.0.Z.AUS:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64"
+          },
+          "product_reference": "osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+          "relates_to_product_reference": "AppStream-8.6.0.Z.AUS"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64 as a component of Red Hat Enterprise Linux AppStream AUS (v.8.6)",
+            "product_id": "AppStream-8.6.0.Z.AUS:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64"
+          },
+          "product_reference": "osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+          "relates_to_product_reference": "AppStream-8.6.0.Z.AUS"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "osbuild-composer-worker-0:46.3-12.el8_6.x86_64 as a component of Red Hat Enterprise Linux AppStream AUS (v.8.6)",
+            "product_id": "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-0:46.3-12.el8_6.x86_64"
+          },
+          "product_reference": "osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+          "relates_to_product_reference": "AppStream-8.6.0.Z.AUS"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64 as a component of Red Hat Enterprise Linux AppStream AUS (v.8.6)",
+            "product_id": "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64"
+          },
+          "product_reference": "osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64",
+          "relates_to_product_reference": "AppStream-8.6.0.Z.AUS"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "osbuild-composer-0:46.3-12.el8_6.src as a component of Red Hat Enterprise Linux AppStream EUS EXTENSION (v.8.6)",
+            "product_id": "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.src"
+          },
+          "product_reference": "osbuild-composer-0:46.3-12.el8_6.src",
+          "relates_to_product_reference": "AppStream-8.6.0.Z.EUS.EXTENSION"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "osbuild-composer-0:46.3-12.el8_6.x86_64 as a component of Red Hat Enterprise Linux AppStream EUS EXTENSION (v.8.6)",
+            "product_id": "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.x86_64"
+          },
+          "product_reference": "osbuild-composer-0:46.3-12.el8_6.x86_64",
+          "relates_to_product_reference": "AppStream-8.6.0.Z.EUS.EXTENSION"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "osbuild-composer-core-0:46.3-12.el8_6.x86_64 as a component of Red Hat Enterprise Linux AppStream EUS EXTENSION (v.8.6)",
+            "product_id": "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-0:46.3-12.el8_6.x86_64"
+          },
+          "product_reference": "osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+          "relates_to_product_reference": "AppStream-8.6.0.Z.EUS.EXTENSION"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64 as a component of Red Hat Enterprise Linux AppStream EUS EXTENSION (v.8.6)",
+            "product_id": "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64"
+          },
+          "product_reference": "osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+          "relates_to_product_reference": "AppStream-8.6.0.Z.EUS.EXTENSION"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64 as a component of Red Hat Enterprise Linux AppStream EUS EXTENSION (v.8.6)",
+            "product_id": "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64"
+          },
+          "product_reference": "osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+          "relates_to_product_reference": "AppStream-8.6.0.Z.EUS.EXTENSION"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64 as a component of Red Hat Enterprise Linux AppStream EUS EXTENSION (v.8.6)",
+            "product_id": "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64"
+          },
+          "product_reference": "osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+          "relates_to_product_reference": "AppStream-8.6.0.Z.EUS.EXTENSION"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64 as a component of Red Hat Enterprise Linux AppStream EUS EXTENSION (v.8.6)",
+            "product_id": "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64"
+          },
+          "product_reference": "osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+          "relates_to_product_reference": "AppStream-8.6.0.Z.EUS.EXTENSION"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64 as a component of Red Hat Enterprise Linux AppStream EUS EXTENSION (v.8.6)",
+            "product_id": "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64"
+          },
+          "product_reference": "osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+          "relates_to_product_reference": "AppStream-8.6.0.Z.EUS.EXTENSION"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "osbuild-composer-worker-0:46.3-12.el8_6.x86_64 as a component of Red Hat Enterprise Linux AppStream EUS EXTENSION (v.8.6)",
+            "product_id": "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-0:46.3-12.el8_6.x86_64"
+          },
+          "product_reference": "osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+          "relates_to_product_reference": "AppStream-8.6.0.Z.EUS.EXTENSION"
+        },
+        {
+          "category": "default_component_of",
+          "full_product_name": {
+            "name": "osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64 as a component of Red Hat Enterprise Linux AppStream EUS EXTENSION (v.8.6)",
+            "product_id": "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64"
+          },
+          "product_reference": "osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64",
+          "relates_to_product_reference": "AppStream-8.6.0.Z.EUS.EXTENSION"
+        }
+      ]
+    },
+    "vulnerabilities": [
+      {
+        "cve": "CVE-2026-78667",
+        "cwe": {
+          "id": "CWE-770",
+          "name": "Allocation of Resources Without Limits or Throttling"
+        },
+        "discovery_date": "2026-10-08T23:00:51.418048+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2548334"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in the Go net/http package. A remote attacker can cause a Denial of Service (DoS) by sending an HTTP request containing a Range header with a large number of small byte ranges. When the server processes these ranges while serving content, it consumes an excessive amount of CPU resources, rendering the application unresponsive to legitimate users.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "net/http: golang: golang: Denial of Service via crafted HTTP Range headers",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This vulnerability is rated with an Important severity for Red Hat products because an unauthenticated remote attacker can exhaust server compute resources over the network, leading to a complete service outage. Across Red Hat enterprise environments, Go is widely deployed in container runtimes, monitoring daemons, and OpenShift infrastructure components. However, exploitation is restricted to applications that actively listen on the network and serve content using standard library HTTP handlers that process multi-range requests. CLI utilities and server components that do not handle byte-range requests from untrusted clients remain unaffected.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.src",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.src",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-78667"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2548334",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548334"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-78667",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-78667"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-78667",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78667"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/847309",
+            "url": "https://go.dev/cl/847309"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/81858",
+            "url": "https://go.dev/issue/81858"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI",
+            "url": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-6609",
+            "url": "https://pkg.go.dev/vuln/GO-2026-6609"
+          }
+        ],
+        "release_date": "2026-10-08T22:53:59.148000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-12T19:13:43+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:99758"
+          },
+          {
+            "category": "workaround",
+            "details": "Mitigation for this issue is either not available or the currently available options do not meet the Red Hat Product Security criteria comprising ease of use and deployment, applicability to widespread installation base, or stability.",
+            "product_ids": [
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "net/http: golang: golang: Denial of Service via crafted HTTP Range headers"
+      },
+      {
+        "cve": "CVE-2026-78669",
+        "cwe": {
+          "id": "CWE-770",
+          "name": "Allocation of Resources Without Limits or Throttling"
+        },
+        "discovery_date": "2026-10-08T23:01:28.964317+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2548344"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in the Go net/http package. This flaw allows a remote attacker to cause a Denial of Service (DoS) by triggering excessive CPU consumption on an affected client or server. By opening a large number of HTTP/2 streams and repeatedly sending small configuration (SETTINGS) frames that modify window sizes, an attacker forces the system into intensive state processing. This resource exhaustion degrades performance and can render the service unresponsive.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "A flaw was found in the Go net/http package and the golang.org/x/net/http2 module. A malicious HTTP/2 peer can cause excessive CPU consumption by opening a large number of HTTP/2 streams and then sending many small SETTINGS frames containing SETTINGS_INITIAL_WINDOW_SIZE values. Each SETTINGS frame forces the server or client to iterate over all open streams to adjust their flow-control windows, resulting in quadratic CPU usage and denial of service.\n\nThis vulnerability affects all Go programs that serve or consume HTTP/2 traffic using net/http or golang.org/x/net/http2.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.src",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.src",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-78669"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2548344",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548344"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-78669",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-78669"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-78669",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78669"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/847186",
+            "url": "https://go.dev/cl/847186"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/847308",
+            "url": "https://go.dev/cl/847308"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/81742",
+            "url": "https://go.dev/issue/81742"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI",
+            "url": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs",
+            "url": "https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-6611",
+            "url": "https://pkg.go.dev/vuln/GO-2026-6611"
+          }
+        ],
+        "release_date": "2026-10-08T22:53:59.530000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-12T19:13:43+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:99758"
+          },
+          {
+            "category": "workaround",
+            "details": "In case you consume HTTP2, upgrade to a patched version of the http module.\n\nVerify:\n```\ngo version\ngo list -m golang.org/x/net\ngovulncheck ./...\n```",
+            "product_ids": [
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames"
+      },
+      {
+        "cve": "CVE-2026-84445",
+        "cwe": {
+          "id": "CWE-125",
+          "name": "Out-of-bounds Read"
+        },
+        "discovery_date": "2026-09-14T16:22:17.356407+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2533175"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in gRPC-Go. Servers created with xds.NewGRPCServer() can be exploited by a remote client sending a malformed RPC request that lacks the required :authority or Host headers. This can trigger an index-out-of-bounds panic, leading to the termination of the entire server process and a Denial of Service (DoS). In some deployments, this attack can be unauthenticated.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "google.golang.org/grpc: gRPC-Go: Denial of Service via malformed RPC requests",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This vulnerability is rated as an Important severity impact because an unauthenticated remote client can crash the host daemon, causing an immediate denial of service across exposed endpoints. The issue specifically threatens deployments utilizing xDS-managed gRPC servers, as requests that omit standard routing authority parameters cause the application to crash on an unhandled slice lookup. Standard gRPC server implementations that do not configure xDS control plane routing are not susceptible to this failure mode. Furthermore, in environments enforcing mutual transport layer security (mTLS), successful transport authentication is required before reaching the vulnerable routing stage, restricting potential exploitation to authenticated peers.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.src",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.src",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-84445"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2533175",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2533175"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-84445",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-84445"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-84445",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84445"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/grpc/grpc-go/commit/3822494d8ea03b992c089fd2a195f041762fffb7",
+            "url": "https://github.com/grpc/grpc-go/commit/3822494d8ea03b992c089fd2a195f041762fffb7"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/grpc/grpc-go/commit/8668b69c167df908b6b3666dcbf40992b9e932a4",
+            "url": "https://github.com/grpc/grpc-go/commit/8668b69c167df908b6b3666dcbf40992b9e932a4"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/grpc/grpc-go/commit/93e31b48545e2a8aaeb6e06b47fb249f94e6297f",
+            "url": "https://github.com/grpc/grpc-go/commit/93e31b48545e2a8aaeb6e06b47fb249f94e6297f"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/grpc/grpc-go/issues/9354",
+            "url": "https://github.com/grpc/grpc-go/issues/9354"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/grpc/grpc-go/pull/9365",
+            "url": "https://github.com/grpc/grpc-go/pull/9365"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/grpc/grpc-go/pull/9366",
+            "url": "https://github.com/grpc/grpc-go/pull/9366"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/grpc/grpc-go/pull/9367",
+            "url": "https://github.com/grpc/grpc-go/pull/9367"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/grpc/grpc-go/releases/tag/v1.82.2",
+            "url": "https://github.com/grpc/grpc-go/releases/tag/v1.82.2"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/grpc/grpc-go/releases/tag/v1.83.2",
+            "url": "https://github.com/grpc/grpc-go/releases/tag/v1.83.2"
+          },
+          {
+            "category": "external",
+            "summary": "https://github.com/grpc/grpc-go/security/advisories/GHSA-2v4p-qf9q-27wj",
+            "url": "https://github.com/grpc/grpc-go/security/advisories/GHSA-2v4p-qf9q-27wj"
+          }
+        ],
+        "release_date": "2026-09-14T16:11:41.401000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-12T19:13:43+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:99758"
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "google.golang.org/grpc: gRPC-Go: Denial of Service via malformed RPC requests"
+      },
+      {
+        "cve": "CVE-2026-94440",
+        "cwe": {
+          "id": "CWE-770",
+          "name": "Allocation of Resources Without Limits or Throttling"
+        },
+        "discovery_date": "2026-10-08T23:01:17.316758+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2548341"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in the mime/multipart and net/textproto packages in Go. A remote attacker could exploit this vulnerability by submitting a crafted multipart form request that bypasses configured memory limits when the remaining boundary limit is small. This issue allows the application to read an arbitrarily long line into memory, leading to excessive resource consumption and a Denial of Service (DoS).",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "net/textproto: mime/multipart: golang: golang: Denial of Service via memory limit bypass in multipart form parsing",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This vulnerability is rated as having a Moderate severity for Red Hat products because, while an unauthenticated remote attacker can trigger excessive memory consumption leading to a denial of service, exploitation cannot lead to code execution or information disclosure. The issue specifically threatens Go-based services and daemons that accept and process incoming multipart HTTP form payloads. Applications built with Go that do not expose web interfaces or parse multipart request streams are unaffected by this flaw.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.src",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.src",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-94440"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2548341",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548341"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-94440",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-94440"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-94440",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94440"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/847307",
+            "url": "https://go.dev/cl/847307"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/81741",
+            "url": "https://go.dev/issue/81741"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI",
+            "url": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-6608",
+            "url": "https://pkg.go.dev/vuln/GO-2026-6608"
+          }
+        ],
+        "release_date": "2026-10-08T22:53:58.959000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-12T19:13:43+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:99758"
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Moderate"
+          }
+        ],
+        "title": "net/textproto: mime/multipart: golang: golang: Denial of Service via memory limit bypass in multipart form parsing"
+      },
+      {
+        "cve": "CVE-2026-97031",
+        "cwe": {
+          "id": "CWE-770",
+          "name": "Allocation of Resources Without Limits or Throttling"
+        },
+        "discovery_date": "2026-10-08T23:00:59.284728+00:00",
+        "ids": [
+          {
+            "system_name": "Red Hat Bugzilla ID",
+            "text": "2548336"
+          }
+        ],
+        "notes": [
+          {
+            "category": "description",
+            "text": "A flaw was found in crypto/tls. A remote attacker can trigger this vulnerability by sending a specially crafted packet containing multiple Encrypted Client Hello (ECH) outer extension references to a server. Processing these unauthorized references leads to excessive memory consumption, causing a Denial of Service (DoS) through server crashes or unresponsiveness.",
+            "title": "Vulnerability description"
+          },
+          {
+            "category": "summary",
+            "text": "crypto/tls: golang: crypto/tls: Denial of Service via multiple ECH outer extension references",
+            "title": "Vulnerability summary"
+          },
+          {
+            "category": "other",
+            "text": "This vulnerability is rated as an Important severity flaw because an unauthenticated remote attacker can trigger memory exhaustion and crash server processes without requiring privileges or user interaction. Go applications that terminate TLS connections and accept Encrypted Client Hello configurations are vulnerable to resource amplification during the initial handshake. While the flaw does not facilitate arbitrary code execution or compromise data confidentiality, the resulting denial of service can disrupt critical network services.",
+            "title": "Statement"
+          },
+          {
+            "category": "general",
+            "text": "The CVSS score(s) listed for this vulnerability do not reflect the associated product's status, and are included for informational purposes to better understand the severity of this vulnerability.",
+            "title": "CVSS score applicability"
+          }
+        ],
+        "product_status": {
+          "fixed": [
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.src",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.src",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+            "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64"
+          ]
+        },
+        "references": [
+          {
+            "category": "self",
+            "summary": "Canonical URL",
+            "url": "https://access.redhat.com/security/cve/CVE-2026-97031"
+          },
+          {
+            "category": "external",
+            "summary": "RHBZ#2548336",
+            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2548336"
+          },
+          {
+            "category": "external",
+            "summary": "https://www.cve.org/CVERecord?id=CVE-2026-97031",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-97031"
+          },
+          {
+            "category": "external",
+            "summary": "https://nvd.nist.gov/vuln/detail/CVE-2026-97031",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97031"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/cl/847312",
+            "url": "https://go.dev/cl/847312"
+          },
+          {
+            "category": "external",
+            "summary": "https://go.dev/issue/81855",
+            "url": "https://go.dev/issue/81855"
+          },
+          {
+            "category": "external",
+            "summary": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI",
+            "url": "https://groups.google.com/g/golang-announce/c/U2fTuyDJznI"
+          },
+          {
+            "category": "external",
+            "summary": "https://pkg.go.dev/vuln/GO-2026-6607",
+            "url": "https://pkg.go.dev/vuln/GO-2026-6607"
+          }
+        ],
+        "release_date": "2026-10-08T22:53:58.775000+00:00",
+        "remediations": [
+          {
+            "category": "vendor_fix",
+            "date": "2026-11-12T19:13:43+00:00",
+            "details": "For details on how to apply this update, which includes the changes described in this advisory, refer to:\n\nhttps://access.redhat.com/articles/11258",
+            "product_ids": [
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64"
+            ],
+            "restart_required": {
+              "category": "none"
+            },
+            "url": "https://access.redhat.com/errata/RHSA-2026:99758"
+          },
+          {
+            "category": "workaround",
+            "details": "Mitigation for this issue is either not available or the currently available options do not meet the Red Hat Product Security criteria comprising ease of use and deployment, applicability to widespread installation base, or stability.",
+            "product_ids": [
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64"
+            ]
+          }
+        ],
+        "scores": [
+          {
+            "cvss_v3": {
+              "attackComplexity": "LOW",
+              "attackVector": "NETWORK",
+              "availabilityImpact": "HIGH",
+              "baseScore": 7.5,
+              "baseSeverity": "HIGH",
+              "confidentialityImpact": "NONE",
+              "integrityImpact": "NONE",
+              "privilegesRequired": "NONE",
+              "scope": "UNCHANGED",
+              "userInteraction": "NONE",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "version": "3.1"
+            },
+            "products": [
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.AUS:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.src",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-core-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-debugsource-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-dnf-json-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-tests-debuginfo-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-0:46.3-12.el8_6.x86_64",
+              "AppStream-8.6.0.Z.EUS.EXTENSION:osbuild-composer-worker-debuginfo-0:46.3-12.el8_6.x86_64"
+            ]
+          }
+        ],
+        "threats": [
+          {
+            "category": "impact",
+            "details": "Important"
+          }
+        ],
+        "title": "crypto/tls: golang: crypto/tls: Denial of Service via multiple ECH outer extension references"
+      }
+    ],
+    "containers": {
+      "cna": {
+        "x_gcve": [
+          {
+            "vulnId": "rhsa-2026:99758",
+            "recordType": "advisory"
+          }
+        ]
+      }
+    }
+  }
+]
